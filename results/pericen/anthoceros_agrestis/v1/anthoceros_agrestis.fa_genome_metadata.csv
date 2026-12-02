@@ -1,7 +1,0 @@
-"assembly.name","chromosome.name","size","is.chr","analysed_centromeric_Satellite_name","analysed_centromeric_Trash_name","Architecture","centromere_start","centromere_end","pericentromere_start","pericentromere_end","centromere_arrays_starts","centromere_arrays_ends"
-"anthoceros_agrestis.fa","AnagrOXF.S1",32347237,1,"","","",0,0,30940835,32347236,"",""
-"anthoceros_agrestis.fa","AnagrOXF.S2",26984862,1,"","","",0,0,100316,902839,"",""
-"anthoceros_agrestis.fa","AnagrOXF.S3",19988441,1,"","","",0,0,100445,1707555,"",""
-"anthoceros_agrestis.fa","AnagrOXF.S4",19242838,1,"","","",0,0,7052350,8261323,"",""
-"anthoceros_agrestis.fa","AnagrOXF.S5",14067467,1,"","","",0,0,13565058,14067466,"",""
-"anthoceros_agrestis.fa","AnagrOXF.S6",11771727,1,"","","",0,0,5030653,8250270,"",""

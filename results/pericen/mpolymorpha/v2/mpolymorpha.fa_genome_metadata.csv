@@ -1,9 +1,0 @@
-"assembly.name","chromosome.name","size","is.chr","analysed_centromeric_Satellite_name","analysed_centromeric_Trash_name","Architecture","centromere_start","centromere_end","pericentromere_start","pericentromere_end","centromere_arrays_starts","centromere_arrays_ends","pericentromere_contrast"
-"mpolymorpha.fa","2",33167028,1,"","","",0,0,14848031,25196657,"","",0.896771646482438
-"mpolymorpha.fa","4",31916942,1,"","","",0,0,16529550,20400193,"","",1.15604312587703
-"mpolymorpha.fa","1",31851985,1,"","","",0,0,30837793,31851985,"","",2.6860237309508
-"mpolymorpha.fa","5",31378154,1,"","","",0,0,1009148,2649010,"","",1.6120383899288
-"mpolymorpha.fa","3",29030296,1,"","","",0,0,17049540,28323739,"","",0.659460566993926
-"mpolymorpha.fa","6",27946994,1,"","","",0,0,20360949,24032594,"","",1.31394834411384
-"mpolymorpha.fa","7",24717246,1,"","","",0,0,3755625,4920159,"","",2.402628317235
-"mpolymorpha.fa","8",24713864,1,"","","",0,0,4604707,7111065,"","",1.7082535638919

@@ -1,6 +1,0 @@
-"assembly.name","chromosome.name","size","is.chr","analysed_centromeric_Satellite_name","analysed_centromeric_Trash_name","Architecture","centromere_start","centromere_end","pericentromere_start","pericentromere_end","centromere_arrays_starts","centromere_arrays_ends","pericentromere_contrast"
-"bdistachyon.fa","1",75690836,1,"CentBd","CentBd","",37679588,38755013,34608779,41885929,"37679588;37987512;38333973;38482140;38694940","37717940;38152780;38344196;38493197;38755013",3.08509690741745
-"bdistachyon.fa","2",60349883,1,"CentBd","CentBd","",29348541,30001439,18744149,34115918,"29348541","30001439",2.3882667394912
-"bdistachyon.fa","3",60360607,1,"CentBd","CentBd","",25293275,26065076,8981534,35730028,"25293275","26065076",1.79239150164892
-"bdistachyon.fa","4",49626907,1,"CentBd","CentBd","",20837422,21285592,7940306,39701526,"20837422","21285592",2.09184094807812
-"bdistachyon.fa","5",28722776,1,"CentBd","CentBd","",7565596,7626082,1071746,15249406,"7565596","7626082",2.35294452261052

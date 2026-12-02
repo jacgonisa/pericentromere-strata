@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pericentromere strata — datasets</title>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:'Segoe UI',Arial,sans-serif; background:#f5f5f5; color:#212121; display:flex; height:100vh; overflow:hidden; }
+a { color:#283593; }
+#sidebar { width:400px; min-width:300px; background:#fff; border-right:1px solid #e0e0e0; display:flex; flex-direction:column;
+  overflow:hidden; box-shadow:2px 0 8px rgba(0,0,0,.08); z-index:10; }
+#hdr { padding:14px 16px; background:linear-gradient(135deg,#1a237e,#283593); color:#fff; flex-shrink:0; }
+#hdr h1 { font-size:15px; font-weight:700; }
+#hdr p { font-size:10.5px; margin-top:3px; opacity:.8; line-height:1.4; }
+#hdr p a { color:#fff; }
+.stats { display:grid; grid-template-columns:repeat(4,1fr); gap:5px; margin-top:9px; }
+.stat { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.18); border-radius:6px; padding:5px 4px; text-align:center; }
+.stat b { display:block; font-size:13px; line-height:1; }
+.stat span { display:block; font-size:8.5px; opacity:.8; margin-top:2px; }
+.view-nav { display:grid; grid-template-columns:repeat(2,1fr); gap:4px; margin-top:9px; }
+.view-nav button { color:#fff; font-size:10.5px; border:1px solid rgba(255,255,255,.25); border-radius:5px; padding:5px 3px;
+  background:rgba(255,255,255,.09); cursor:pointer; }
+.view-nav button:hover, .view-nav button.active { background:rgba(255,255,255,.26); }
+#swrap { padding:8px 12px; flex-shrink:0; border-bottom:1px solid #eee; }
+#sbox { width:100%; padding:6px 10px; border:1px solid #bdbdbd; border-radius:20px; font-size:12px; outline:none; }
+#sbox:focus { border-color:#3949ab; }
+#scount { font-size:10px; color:#777; min-height:12px; padding:2px 10px 0; }
+#panel { flex:1; overflow-y:auto; }
+#ph { color:#757575; padding:18px 16px; font-size:11.5px; line-height:1.7; }
+#ph b { color:#1a237e; }
+.sp-header { padding:12px 14px 9px; background:#e8eaf6; border-bottom:2px solid #9fa8da; }
+.sp-header h2 { font-size:15px; font-style:italic; }
+.sp-header .sub { font-size:10.5px; color:#555; margin-top:3px; }
+.kv { display:grid; grid-template-columns:auto 1fr; gap:2px 10px; font-size:11px; margin-top:7px; }
+.kv .k { color:#666; } .kv .v { font-weight:600; }
+.section-title { padding:7px 14px 4px; font-size:10px; font-weight:700; color:#888; text-transform:uppercase; letter-spacing:.5px;
+  background:#fafafa; border-top:1px solid #eee; }
+.ds { padding:5px 14px; border-bottom:1px solid #f4f4f4; font-size:11.5px; display:grid; grid-template-columns:14px 1fr; gap:6px; }
+.ds .sw { width:10px; height:10px; border-radius:2px; margin-top:3px; }
+.ds .t { color:#555; font-size:10.5px; }
+.ds .a { font-weight:600; overflow-wrap:anywhere; }
+.ds .d { color:#777; font-size:10px; margin-top:1px; }
+.note { padding:8px 14px 14px; font-size:10px; color:#777; line-height:1.5; }
+#main { flex:1; position:relative; overflow:hidden; background:#fafafa; }
+#tree { position:absolute; inset:0; }
+#tree svg { width:100%; height:100%; }
+.tip { cursor:pointer; }
+.tip text { font-size:13px; font-style:italic; }
+.tip:hover text, .tip.sel text { font-weight:700; }
+.tip.dim { opacity:.25; }
+.cell { stroke:#fff; stroke-width:1.5; }
+.colhead { font-size:10.5px; fill:#555; }
+#legend { position:absolute; left:16px; bottom:14px; background:rgba(255,255,255,.95); border:1px solid #e0e0e0; border-radius:8px;
+  padding:8px 11px; font-size:10.5px; color:#444; display:flex; gap:14px; flex-wrap:wrap; max-width:calc(100% - 32px); }
+#legend .li { display:flex; align-items:center; gap:5px; }
+#legend .dot { width:10px; height:10px; border-radius:50%; }
+#tt { position:absolute; pointer-events:none; background:#263238; color:#fff; font-size:10.5px; padding:5px 8px; border-radius:4px;
+  display:none; max-width:340px; line-height:1.4; z-index:50; }
+#table { position:absolute; inset:0; overflow:auto; display:none; padding:14px 18px; }
+#table table { border-collapse:collapse; width:100%; font-size:11.5px; background:#fff; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+#table th { position:sticky; top:0; background:#e8eaf6; color:#1a237e; text-align:left; padding:6px 8px; font-size:10.5px; z-index:2; }
+#table td { padding:4px 8px; border-top:1px solid #f0f0f0; vertical-align:top; }
+#table td.sp { font-style:italic; white-space:nowrap; }
+#table tr.gen td { background:#fbfbf3; }
+#table .dl { float:right; font-size:11px; margin-bottom:8px; }
+.badge { display:inline-block; padding:0 6px; border-radius:3px; font-size:9.5px; color:#fff; }
+</style>
+</head>
+<body>
+<div id="sidebar">
+  <div id="hdr">
+    <h1>Pericentromere strata · datasets</h1>
+    <p>Every public dataset fetched and every file generated for <i>Walls and cores: pericentromeric strata</i>
+      (González Isa, Włodzimierz &amp; Henderson, New Phytologist, in prep.).
+      <a href="https://github.com/jacgonisa/pericentromere-strata">Code and data</a> ·
+      <a href="https://jacgonisa.github.io/pericentromere-strata-atlas/">profile atlas</a></p>
+    <div class="stats">
+      <div class="stat"><b id="st-g">–</b><span>genomes</span></div>
+      <div class="stat"><b id="st-f">–</b><span>datasets fetched</span></div>
+      <div class="stat"><b id="st-r">–</b><span>sequencing runs</span></div>
+      <div class="stat"><b id="st-o">–</b><span>files generated</span></div>
+    </div>
+    <div class="view-nav">
+      <button id="b-tree" class="active">Tree</button>
+      <button id="b-table">Table</button>
+    </div>
+  </div>
+  <div id="swrap"><input id="sbox" type="text" placeholder="Search species, accession or data type…"><div id="scount"></div></div>
+  <div id="panel"><div id="ph">
+    <b>Click a species</b> in the tree to see its datasets, with links to where each one lives: the archive
+    (NCBI, ENA, GEO, Zenodo, Figshare, Ensembl Plants, MaizeGDB, Phytozome, NGDC) for fetched data, and this repository
+    for the files made here.<br><br>
+    Squares show which data exist for each genome; hover a square for its accessions.
+    <b>Table</b> lists every row of <a href="https://github.com/jacgonisa/pericentromere-strata/blob/main/datasets.tsv">datasets.tsv</a>,
+    the file this page is built from.
+  </div></div>
+</div>
+<div id="main">
+  <div id="tree"></div>
+  <div id="legend"></div>
+  <div id="table"></div>
+  <div id="tt"></div>
+</div>
+<script>
+const REPO = "https://github.com/jacgonisa/pericentromere-strata";
+// topology from TimeTree 5 (data/supporting/timetree_review_species_tree.nwk); Aristolochia (magnoliid) and
+// Luzula (Poales) placed by family. Branch lengths are not drawn.
+const NEWICK = "((Chlorella_sorokiniana,Chlamydomonas_reinhardtii)Chlorophytes,((Anthoceros_agrestis,(Marchantia_polymorpha,Physcomitrium_patens))Bryophytes,(Aristolochia_fimbriata,((Solanum_lycopersicum,Solanum_tuberosum),((Brassica_rapa,(Arabidopsis_lyrata,Arabidopsis_thaliana)),(Rosa_canina,Ziziphus_jujuba)))Eudicots,(Luzula_sylvatica,(((Oryza_sativa,Oryza_australiensis),(Triticum_aestivum,Brachypodium_distachyon)),Zea_mays))Monocots)Angiosperms)Land_plants)Viridiplantae;";
+const CLADE = { Chlorophytes:"#00897B", Bryophytes:"#6B8E23", Magnoliid:"#B7791F", Eudicots:"#C2410C", Monocots:"#2563EB" };
+const COLS = [   // matrix columns: label, test on a dataset row, colour
+  ["Assembly",     r => r.kind==="fetched" && r.type==="assembly", "#455a64"],
+  ["Genes",        r => r.kind==="fetched" && /gene annotation|proteins/.test(r.type), "#1b9e77"],
+  ["TEs",          r => r.kind==="fetched" && r.type==="TE annotation", "#377eb8"],
+  ["CENH3",        r => /CENH3|input/.test(r.type), "#000000"],
+  ["H3K9me",       r => /H3K9me/.test(r.type), "#d95f02"],
+  ["H3K27me3",     r => /H3K27me3/.test(r.type), "#7570b3"],
+  ["H3K4me3",      r => /H3K4me3/.test(r.type), "#e7298a"],
+  ["Methylation",  r => /methylation/.test(r.type), "#8c510a"],
+  ["CEN coords",   r => r.kind==="fetched" && r.type==="centromere coordinates", "#e41a1c"],
+  ["Arrays",       r => r.kind==="generated" && r.type==="tandem-repeat arrays", "#5c6bc0"],
+  ["Centromeres",  r => r.kind==="generated" && r.type==="centromere intervals", "#5c6bc0"],
+  ["Profile",      r => r.kind==="generated" && /profile|window tracks/.test(r.type), "#5c6bc0"],
+  ["Calls",        r => r.kind==="generated" && r.type==="pericentromere calls", "#5c6bc0"],
+];
+const NGEN = 4;   // last NGEN columns are generated here
+let DATA = [], S1 = {}, SEL = null;
+
+function parseNewick(s) {
+  let i = 0;
+  function node() {
+    const n = { children: [] };
+    if (s[i] === "(") { i++; do { n.children.push(node()); } while (s[i++] === ","); }
+    let name = ""; while (i < s.length && !",();".includes(s[i])) name += s[i++];
+    n.name = name; return n;
+  }
+  return node();
+}
+function linkAcc(acc, link) {
+  const esc = t => t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+  if (!acc) return "";
+  const toks = acc.split(",").map(a => a.trim());
+  const auto = a => /^[SED]RR\d+$/.test(a) ? "https://www.ebi.ac.uk/ena/browser/view/" + a
+    : /^GC[AF]_\d+\.\d+$/.test(a) ? "https://www.ncbi.nlm.nih.gov/datasets/genome/" + a + "/"
+    : /^GS[EM]\d+$/.test(a) ? "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=" + a : null;
+  if (toks.every(a => auto(a)) && !link) return toks.map(a => `<a href="${auto(a)}" target="_blank">${a}</a>`).join(", ");
+  const url = !link ? null : /^https?:/.test(link) ? link : `${REPO}/${link.endsWith("/") ? "tree" : "blob"}/main/${link}`;
+  return url ? `<a href="${url}" target="_blank">${esc(acc)}</a>` : esc(acc);
+}
+const cladeOf = {};
+function tipName(n) { return n.data.name.replace(/_/g, " "); }
+
+Promise.all([d3.tsv("datasets.tsv"), d3.tsv("data/Table_S1.tsv")]).then(([ds, s1]) => {
+  DATA = ds; s1.forEach(r => S1[r.Species] = r);
+  const fetched = ds.filter(r => r.kind === "fetched");
+  d3.select("#st-g").text(new Set(ds.map(r => r.genome)).size);
+  d3.select("#st-f").text(fetched.length);
+  d3.select("#st-r").text(d3.sum(fetched, r => r.accession.split(",").filter(a => /^([SED]RR|CRR|GSM)\d+/.test(a.trim())).length));
+  d3.select("#st-o").text(new Set(ds.filter(r => r.kind === "generated").map(r => r.link)).size);
+  drawTree(); drawTable();
+  const q = new URLSearchParams(location.search).get("sp");
+  if (q && S1[q] !== undefined || DATA.some(r => r.species === q)) select(q);
+});
+
+function drawTree() {
+  const root = d3.hierarchy(parseNewick(NEWICK));
+  root.leaves().forEach(l => {
+    let c = "Magnoliid"; l.ancestors().forEach(a => { if (CLADE[a.data.name]) c = a.data.name; }); cladeOf[tipName(l)] = c;
+  });
+  const host = document.getElementById("tree"), W = host.clientWidth, H = host.clientHeight;
+  const nT = root.leaves().length, top = 120, rowH = Math.max(20, Math.min(32, (H - top - 80) / nT));
+  const treeW = Math.min(300, W * 0.3), labW = 210, cell = 22;
+  d3.cluster().size([rowH * (nT - 1), treeW]).separation(() => 1)(root);
+  const svg = d3.select(host).append("svg");
+  const g = svg.append("g");
+  svg.call(d3.zoom().scaleExtent([.4, 4]).on("zoom", e => g.attr("transform", e.transform)));
+  const x0 = 24, y0 = top;
+  // clade bands
+  Object.entries(CLADE).forEach(([c, col]) => {
+    const ys = root.leaves().filter(l => cladeOf[tipName(l)] === c).map(l => l.x);
+    if (!ys.length) return;
+    g.append("rect").attr("x", 0).attr("y", y0 + d3.min(ys) - rowH / 2).attr("width", x0 + treeW + labW + COLS.length * cell + 40)
+      .attr("height", d3.max(ys) - d3.min(ys) + rowH).attr("fill", col).attr("opacity", .07);
+  });
+  g.selectAll("path.l").data(root.links()).join("path").attr("fill", "none").attr("stroke", "#90a4ae").attr("stroke-width", 1.4)
+    .attr("d", d => `M${x0 + d.source.y},${y0 + d.source.x}V${y0 + d.target.x}H${x0 + d.target.y}`);
+  root.descendants().filter(d => d.children && CLADE[d.data.name]).forEach(d =>
+    g.append("text").attr("x", x0 + d.y - 4).attr("y", y0 + d.x - 5).attr("text-anchor", "end").attr("font-size", 10)
+      .attr("fill", CLADE[d.data.name]).attr("font-weight", 700).text(d.data.name));
+  // column heads
+  const cx = x0 + treeW + labW;
+  COLS.forEach(([lab], j) => g.append("text").attr("class", "colhead")
+    .attr("transform", `translate(${cx + j * cell + cell / 2 + (j >= COLS.length - NGEN ? 10 : 0)},${y0 - rowH / 2 - 6}) rotate(-50)`).text(lab));
+  g.append("text").attr("x", cx + (COLS.length - NGEN) * cell + 10).attr("y", y0 - rowH / 2 - 52).attr("font-size", 9.5)
+    .attr("fill", "#5c6bc0").attr("font-weight", 700).text("made here");
+  const tt = d3.select("#tt");
+  const tips = g.selectAll("g.tip").data(root.leaves()).join("g").attr("class", "tip")
+    .attr("transform", d => `translate(${x0 + d.y},${y0 + d.x})`).on("click", (e, d) => select(tipName(d)));
+  tips.append("text").attr("x", 8).attr("dy", ".35em").attr("fill", d => CLADE[cladeOf[tipName(d)]]).text(d => tipName(d));
+  tips.append("circle").attr("r", 3.5).attr("fill", d => CLADE[cladeOf[tipName(d)]]);
+  tips.each(function (d) {
+    const sp = tipName(d), rows = DATA.filter(r => r.species === sp);
+    COLS.forEach(([lab, test, col], j) => {
+      const hit = rows.filter(test);
+      d3.select(this).append("rect").attr("class", "cell")
+        .attr("x", cx - (x0 + d.y) + j * cell + (j >= COLS.length - NGEN ? 10 : 0)).attr("y", -cell / 2 + 2)
+        .attr("width", cell - 2).attr("height", cell - 4).attr("rx", 3)
+        .attr("fill", hit.length ? col : "#eceff1").attr("opacity", !hit.length ? 1 : hit.every(h => /approximate/.test(h.description)) ? .35 : .9)
+        .on("mousemove", e => {
+          const r = host.getBoundingClientRect();
+          tt.style("display", "block").style("left", (e.clientX - r.left + 12) + "px").style("top", (e.clientY - r.top + 12) + "px")
+            .html(`<b><i>${sp}</i> · ${lab}</b><br>` + (hit.length ? hit.map(h => `${h.type}: ${h.accession}`).join("<br>") : "none"));
+        }).on("mouseleave", () => tt.style("display", "none"));
+    });
+  });
+  // legend
+  d3.select("#legend").html(Object.entries(CLADE).map(([c, col]) => `<span class="li"><span class="dot" style="background:${col}"></span>${c}</span>`).join("")
+    + `<span class="li" style="color:#888">grey = none · pale = approximate centromere · scroll to zoom, drag to pan</span>`);
+  window._tips = tips;
+}
+
+function select(sp) {
+  SEL = sp; history.replaceState(null, "", "?sp=" + encodeURIComponent(sp));
+  window._tips.classed("sel", d => tipName(d) === sp);
+  const rows = DATA.filter(r => r.species === sp), s = S1[sp] || {}, col = CLADE[cladeOf[sp]] || "#333";
+  const colour = r => (COLS.find(([, t]) => t(r)) || [, , "#bbb"])[2];
+  const item = r => `<div class="ds"><div class="sw" style="background:${colour(r)}"></div><div><div class="t">${r.type}</div>
+    <div class="a">${linkAcc(r.accession, r.link)}</div>${r.description ? `<div class="d">${r.description}</div>` : ""}
+    ${r.used_for ? `<div class="d">used for: ${r.used_for}</div>` : ""}</div></div>`;
+  const kv = [["Mode", {sat: "satellite core", te: "satellite-free core", holo: "holocentric", "sat+te": "satellite and TE cores"}[s.Mode] || s.Mode],
+    ["Centromere interval", s["Centromere interval"]], ["Chromosomes called", s["Chromosomes called"]],
+    ["Pericentromere breadth", s["Breadth, median (IQR)"]], ["Wall contrast (Cohen's d)", s["Contrast d, median"]],
+    ["Core satellite share", s["Core satellite share"]]].filter(([, v]) => v && v !== "nan");
+  d3.select("#panel").html(`<div class="sp-header" style="border-color:${col}"><h2 style="color:${col}">${sp}</h2>
+    <div class="sub">${cladeOf[sp] || ""} · key <code>${rows[0] ? rows[0].genome : ""}</code></div>
+    <div class="kv">${kv.map(([k, v]) => `<span class="k">${k}</span><span class="v">${v}</span>`).join("")}</div></div>
+    <div class="section-title">Fetched · ${rows.filter(r => r.kind === "fetched").length}</div>${rows.filter(r => r.kind === "fetched").map(item).join("")}
+    <div class="section-title">Generated here · ${rows.filter(r => r.kind === "generated").length}</div>${rows.filter(r => r.kind === "generated").map(item).join("")}
+    <div class="note">Breadth and contrast are medians over chromosomes of the v2 calls (Table S1). Approximate centromere intervals
+      are drawn with open symbols in Fig. 3b.</div>`);
+}
+
+function drawTable() {
+  const order = {}; d3.hierarchy(parseNewick(NEWICK)).leaves().forEach((l, i) => order[l.data.name.replace(/_/g, " ")] = i);
+  const rows = DATA.slice().sort((a, b) => (order[a.species] - order[b.species]) || (a.kind < b.kind ? -1 : a.kind > b.kind ? 1 : 0));
+  d3.select("#table").html(`<a class="dl" href="datasets.tsv" download>download datasets.tsv</a><table><thead><tr>
+    <th>Species</th><th>Kind</th><th>Type</th><th>Accession / file</th><th>Description</th><th>Used for</th></tr></thead><tbody>
+    ${rows.map(r => `<tr class="${r.kind === "generated" ? "gen" : ""}" data-q="${(r.species + " " + r.genome + " " + r.type + " " + r.accession + " " + r.description).toLowerCase()}">
+      <td class="sp">${r.species}</td><td><span class="badge" style="background:${r.kind === "generated" ? "#5c6bc0" : "#90a4ae"}">${r.kind}</span></td>
+      <td>${r.type}</td><td>${linkAcc(r.accession, r.link)}</td><td>${r.description}</td><td>${r.used_for}</td></tr>`).join("")}</tbody></table>`);
+}
+
+d3.select("#b-tree").on("click", () => { d3.selectAll(".view-nav button").classed("active", false); d3.select("#b-tree").classed("active", true);
+  d3.select("#tree").style("display", null); d3.select("#legend").style("display", null); d3.select("#table").style("display", "none"); });
+d3.select("#b-table").on("click", () => { d3.selectAll(".view-nav button").classed("active", false); d3.select("#b-table").classed("active", true);
+  d3.select("#tree").style("display", "none"); d3.select("#legend").style("display", "none"); d3.select("#table").style("display", "block"); });
+d3.select("#sbox").on("input", function () {
+  const q = this.value.trim().toLowerCase();
+  if (!q) { window._tips.classed("dim", false); d3.selectAll("#table tbody tr").style("display", null); d3.select("#scount").text(""); return; }
+  const hitSp = new Set(DATA.filter(r => (r.species + " " + r.genome + " " + r.type + " " + r.accession + " " + r.description).toLowerCase().includes(q)).map(r => r.species));
+  window._tips.classed("dim", d => !hitSp.has(tipName(d)));
+  let n = 0; d3.selectAll("#table tbody tr").style("display", function () { const ok = this.dataset.q.includes(q); n += ok; return ok ? null : "none"; });
+  d3.select("#scount").text(`${hitSp.size} species · ${n} rows`);
+  if (hitSp.size === 1) select([...hitSp][0]);
+});
+</script>
+</body>
+</html>
