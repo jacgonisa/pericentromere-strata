@@ -113,6 +113,7 @@ long <- melt(w, id.vars = c("species", "x"),
              measure.vars = c("gene", "TE", "satellite", "methylation", "h3k9"),
              variable.name = "feature", value.name = "rel")
 long <- long[!(feature %in% c("satellite", "methylation", "h3k9") & rel <= 0)]
+long <- long[!(feature == "TE" & !species %in% d[feature == "TE", unique(species)])]   # no TE annotation (Chlorella): no transposon line
 long <- species_key[long, on = "species", nomatch = 0]
 long[, `:=`(px = PX0 + x * (PX1 - PX0), py = y + (rel - 0.5) * (BOX - 0.6))]
 feat_cols <- c(gene = "#1B9E77", TE = "#377EB8", satellite = "#E41A1C",

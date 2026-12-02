@@ -66,6 +66,9 @@ a { color:#283593; }
 #table tr.gen td { background:#fbfbf3; }
 #table .dl { float:right; font-size:11px; margin-bottom:8px; }
 .badge { display:inline-block; padding:0 6px; border-radius:3px; font-size:9.5px; color:#fff; }
+#prof .chips { display:flex; flex-wrap:wrap; gap:3px 10px; padding:2px 14px 0; font-size:10px; color:#444; }
+#prof .chips .li { display:flex; align-items:center; gap:4px; }
+#prof .note { padding-top:4px; }
 </style>
 </head>
 <body>
@@ -112,7 +115,7 @@ const CLADE = { Chlorophytes:"#00897B", Bryophytes:"#6B8E23", Magnoliid:"#B7791F
 const COLS = [   // matrix columns: label, test on a dataset row, colour
   ["Assembly",     r => r.kind==="fetched" && r.type==="assembly", "#455a64"],
   ["Genes",        r => r.kind==="fetched" && /gene annotation|proteins/.test(r.type), "#1b9e77"],
-  ["TEs",          r => r.kind==="fetched" && r.type==="TE annotation", "#377eb8"],
+  ["TEs",          r => r.type==="TE annotation", "#377eb8"],
   ["CENH3",        r => /CENH3|input/.test(r.type), "#000000"],
   ["H3K9me",       r => /H3K9me/.test(r.type), "#d95f02"],
   ["H3K27me3",     r => /H3K27me3/.test(r.type), "#7570b3"],
@@ -125,7 +128,14 @@ const COLS = [   // matrix columns: label, test on a dataset row, colour
   ["Calls",        r => r.kind==="generated" && r.type==="pericentromere calls", "#5c6bc0"],
 ];
 const NGEN = 4;   // last NGEN columns are generated here
-let DATA = [], S1 = {}, SEL = null;
+let DATA = [], S1 = {}, MET = {}, SEL = null;
+// telomere-to-centromere profile in the species card, processed as in Fig. 2 (code/figures/fig2.R)
+const PROFILE_FILE = { stuberosum_t2t: "stuberosum", zmays_t2t: "zmays" };
+const FEAT = [   // feature, label, colour, genomic (solid) or epigenomic (dashed)
+  ["gene", "Gene", "#1b9e77", 1], ["TE", "Transposon", "#377eb8", 1], ["satellite", "Satellite", "#e41a1c", 1],
+  ["CENH3", "CENH3", "#000000", 0], ["H3K9me1", "H3K9me1", "#e6ab02", 0], ["H3K9me2", "H3K9me2", "#d95f02", 0],
+  ["H3K27me3", "H3K27me3", "#7570b3", 0], ["H3K4me3", "H3K4me3", "#e7298a", 0],
+  ["mCG", "mCG", "#8c510a", 0], ["mCHG", "mCHG", "#bf812d", 0]];
 
 function parseNewick(s) {
   let i = 0;
@@ -151,13 +161,13 @@ function linkAcc(acc, link) {
 const cladeOf = {};
 function tipName(n) { return n.data.name.replace(/_/g, " "); }
 
-Promise.all([d3.tsv("datasets.tsv"), d3.tsv("data/Table_S1.tsv")]).then(([ds, s1]) => {
-  DATA = ds; s1.forEach(r => S1[r.Species] = r);
+Promise.all([d3.tsv("datasets.tsv"), d3.tsv("data/Table_S1.tsv"), d3.tsv("data/pericentromere_species_metrics.tsv")]).then(([ds, s1, met]) => {
+  DATA = ds; s1.forEach(r => S1[r.Species] = r); met.forEach(r => MET[r.species] = r);
   const fetched = ds.filter(r => r.kind === "fetched");
   d3.select("#st-g").text(new Set(ds.map(r => r.genome)).size);
   d3.select("#st-f").text(fetched.length);
   d3.select("#st-r").text(d3.sum(fetched, r => r.accession.split(",").filter(a => /^([SED]RR|CRR|GSM)\d+/.test(a.trim())).length));
-  d3.select("#st-o").text(new Set(ds.filter(r => r.kind === "generated").map(r => r.link)).size);
+  d3.select("#st-o").text(new Set(ds.filter(r => r.kind === "generated" && r.link).map(r => r.link)).size);
   drawTree(); drawTable();
   const q = new URLSearchParams(location.search).get("sp");
   if (q && S1[q] !== undefined || DATA.some(r => r.species === q)) select(q);
@@ -206,7 +216,7 @@ function drawTree() {
       d3.select(this).append("rect").attr("class", "cell")
         .attr("x", cx - (x0 + d.y) + j * cell + (j >= COLS.length - NGEN ? 10 : 0)).attr("y", -cell / 2 + 2)
         .attr("width", cell - 2).attr("height", cell - 4).attr("rx", 3)
-        .attr("fill", hit.length ? col : "#eceff1").attr("opacity", !hit.length ? 1 : hit.every(h => /approximate/.test(h.description)) ? .35 : .9)
+        .attr("fill", hit.length ? col : "#eceff1").attr("opacity", !hit.length ? 1 : hit.every(h => /approximate|proxy/.test(h.description)) ? .35 : .9)
         .on("mousemove", e => {
           const r = host.getBoundingClientRect();
           tt.style("display", "block").style("left", (e.clientX - r.left + 12) + "px").style("top", (e.clientY - r.top + 12) + "px")
@@ -216,7 +226,7 @@ function drawTree() {
   });
   // legend
   d3.select("#legend").html(Object.entries(CLADE).map(([c, col]) => `<span class="li"><span class="dot" style="background:${col}"></span>${c}</span>`).join("")
-    + `<span class="li" style="color:#888">grey = none · pale = approximate centromere · scroll to zoom, drag to pan</span>`);
+    + `<span class="li" style="color:#888">grey = none · pale = approximate centromere, or soft-masked repeats standing in for a TE annotation · scroll to zoom, drag to pan</span>`);
   window._tips = tips;
 }
 
@@ -235,10 +245,66 @@ function select(sp) {
   d3.select("#panel").html(`<div class="sp-header" style="border-color:${col}"><h2 style="color:${col}">${sp}</h2>
     <div class="sub">${cladeOf[sp] || ""} · key <code>${rows[0] ? rows[0].genome : ""}</code></div>
     <div class="kv">${kv.map(([k, v]) => `<span class="k">${k}</span><span class="v">${v}</span>`).join("")}</div></div>
+    <div class="section-title">Telomere → centromere profile</div><div id="prof"></div>
     <div class="section-title">Fetched · ${rows.filter(r => r.kind === "fetched").length}</div>${rows.filter(r => r.kind === "fetched").map(item).join("")}
     <div class="section-title">Generated here · ${rows.filter(r => r.kind === "generated").length}</div>${rows.filter(r => r.kind === "generated").map(item).join("")}
     <div class="note">Breadth and contrast are medians over chromosomes of the v2 calls (Table S1). Approximate centromere intervals
       are drawn with open symbols in Fig. 3b.</div>`);
+  if (rows[0]) drawProfile(rows[0].genome, rows);
+}
+
+function drawProfile(g, rows) {
+  const host = d3.select("#prof");
+  if (g === "luzula") {   // holocentric: no telomere-to-centromere axis; show the array meta-profile of Fig. 2e
+    host.html(`<img src="figures/figure2/panels/Fig2e.png" alt="Luzula array meta-profile" style="width:100%;padding:6px 10px 0">
+      <div class="note">Holocentric, so there is no single centromere to fold on: each Lusy satellite array is treated as a
+      centromere unit, from 1 Mb into the flanking chromatin to the array core (Fig. 2e;
+      <a href="${REPO}/tree/main/data/supporting/luzula" target="_blank">window tracks</a>).</div>`);
+    return;
+  }
+  const f = PROFILE_FILE[g] || g;
+  // TE line: drop it when no TE source exists; say so when soft-masked repeats stand in for a TE annotation
+  const teRows = rows.filter(r => r.type === "TE annotation" && /profile/.test(r.used_for));
+  const teProxy = teRows.length && teRows.every(r => /proxy/.test(r.description));
+  d3.tsv(`data/profiles/${f}.tsv`).then(prof => {
+    if (!rows.length || SEL !== rows[0].species) return;   // a newer species was selected meanwhile
+    const series = [];
+    for (const [k, lab, col, gen] of FEAT) {
+      if (k === "TE" && !teRows.length) continue;
+      const rs = prof.filter(r => r.feature === k && +r.x >= 0.025).sort((a, b) => a.x - b.x);
+      if (!rs.length) continue;
+      let sc = d3.quantile(rs, 0.99, r => +r.value); if (!(sc > 0)) sc = 1;
+      if (k === "satellite") sc = Math.max(sc, 0.08);
+      const p = rs.map(r => ({ x: +r.x, r0: Math.min(Math.max(+r.value / sc, 0), 1) }));
+      p.forEach((q, i) => {   // 7-bin centred running mean; ends keep the raw value (data.table::frollmean)
+        const w = i >= 3 && i < p.length - 3 ? p.slice(i - 3, i + 4).map(z => z.r0).filter(Number.isFinite) : [];
+        q.r = w.length ? d3.mean(w) : q.r0;
+      });
+      series.push({ k, lab: k === "TE" && teProxy ? "Transposon (soft-mask proxy)" : lab, col, gen, p });
+    }
+    const W = 372, H = 168, m = { l: 26, r: 10, t: 16, b: 20 };
+    const x = d3.scaleLinear([0, 1], [m.l, W - m.r]), y = d3.scaleLinear([-0.03, 1.03], [H - m.b, m.t]);
+    const svg = host.html("").append("svg").attr("width", W).attr("height", H).style("display", "block").style("margin", "4px 6px 0");
+    const met = MET[g] || {}, xp = parseFloat(met.x_peri_median), dd = parseFloat(met.contrast_median);
+    if (Number.isFinite(xp)) svg.append("rect").attr("x", x(Math.max(xp, 0.025))).attr("y", m.t).attr("width", x(1) - x(Math.max(xp, 0.025)))
+      .attr("height", H - m.b - m.t).attr("fill", "#94A3B8").attr("opacity", .25);
+    const line = d3.line().defined(q => Number.isFinite(q.r)).x(q => x(q.x)).y(q => y(q.r));
+    series.slice().sort((a, b) => a.gen - b.gen).forEach(s => svg.append("path").attr("d", line(s.p)).attr("fill", "none")
+      .attr("stroke", s.col).attr("stroke-width", s.gen ? 1.8 : 1.3).attr("stroke-dasharray", s.gen ? null : "4 2"));
+    svg.append("g").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues([0, 1]).tickFormat(v => v ? "CEN" : "TEL").tickSizeOuter(0))
+      .call(a => a.selectAll("text").attr("font-size", 10));
+    svg.append("g").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues([0, 1]).tickSizeOuter(0))
+      .call(a => a.selectAll("text").attr("font-size", 10));
+    svg.append("text").attr("x", m.l).attr("y", 10).attr("font-size", 10).attr("fill", "#555")
+      .text(Number.isFinite(dd) ? `wall contrast d = ${dd.toFixed(1)}` : "");
+    const chips = series.map(s => `<span class="li"><span style="display:inline-block;width:14px;border-top:2px ${s.gen ? "solid" : "dashed"} ${s.col}"></span>${s.lab}</span>`)
+      .concat(Number.isFinite(xp) ? [`<span class="li"><span style="display:inline-block;width:12px;height:9px;background:#94A3B8;opacity:.5"></span>pericentromere (v2 call)</span>`] : []);
+    host.append("div").attr("class", "chips").html(chips.join(""));
+    host.append("div").attr("class", "note").html(`Mean over chromosome arms from telomere (TEL) to centromere (CEN); each feature scaled
+      to its 99th percentile and smoothed over 7 of 100 bins, as in Fig. 2. Grey: from the median pericentromere boundary to the centromere.
+      ${teRows.length ? "" : "No TE annotation exists for this genome, so there is no transposon line. "}Data:
+      <a href="${REPO}/blob/main/data/profiles/${f}.tsv" target="_blank">data/profiles/${f}.tsv</a>`);
+  }).catch(() => host.html(`<div class="note">No profile for this genome.</div>`));
 }
 
 function drawTable() {
