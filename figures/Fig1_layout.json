@@ -1,0 +1,4 @@
+{"panels_dir": "figures/panels",
+ "rows": [[["a", "Fig1a.svg"]],
+          [["b", "Fig1b.svg"], ["c", "Fig1c.svg"]],
+          [["d", "Fig1d.svg"]]]}

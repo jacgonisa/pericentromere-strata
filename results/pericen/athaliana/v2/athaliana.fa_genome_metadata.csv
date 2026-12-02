@@ -1,0 +1,6 @@
+"assembly.name","chromosome.name","size","is.chr","analysed_centromeric_Satellite_name","analysed_centromeric_Trash_name","Architecture","centromere_start","centromere_end","pericentromere_start","pericentromere_end","centromere_arrays_starts","centromere_arrays_ends","pericentromere_contrast"
+"athaliana.fa","Chr1",32540122,1,"CEN178","CEN178","",14841146,17128917,12390155,19830634,"14841146","17128917",4.32199181132962
+"athaliana.fa","Chr2",22217084,1,"CEN178","CEN178","",3826748,6045215,1349900,9786766,"3826748","6045215",3.26614102768734
+"athaliana.fa","Chr3",25743512,1,"CEN178","CEN178","",13597093,15734050,10421400,19425724,"13597093","15734050",4.62513465529076
+"athaliana.fa","Chr4",21578073,1,"CEN178","CEN178","",3024038,6977843,1670561,9104555,"3024038;4203813","3110585;6977843",3.54111736787067
+"athaliana.fa","Chr5",29480885,1,"CEN178","CEN178","",11829851,14550321,9765158,18386925,"11829851;14536847","14278342;14550321",4.01048244988685

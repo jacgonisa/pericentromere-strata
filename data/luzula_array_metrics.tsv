@@ -1,0 +1,15 @@
+metric	value
+n_arrays	297
+array_half_width_Mb_mean	0.1501
+array_half_width_Mb_median	0.1
+array_windows	894
+genome_windows	4311
+gene_mean_in_arrays	0.008104
+gene_mean_ge300kb_from_arrays	0.1886
+te_mean_in_arrays	0.07912
+te_mean_ge300kb_from_arrays	0.4402
+cenh3_mean_in_arrays	284.7
+cenh3_mean_ge300kb_from_arrays	219
+h3k9me2_mean_in_arrays	273.5
+h3k9me2_mean_ge300kb_from_arrays	221.3
+satcov_mean_in_top2pct_cenh3_windows	0.6868

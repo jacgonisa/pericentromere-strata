@@ -1,0 +1,19 @@
+requested_label	final_tree_tip	status	source	note
+Arabidopsis thaliana	Arabidopsis_thaliana	exact	TimeTree prune export	-
+Arabidopsis lyrata	Arabidopsis_lyrata	exact	TimeTree prune export	-
+Brassica rapa	Brassica_rapa	proxy_in_timetree	TimeTree prune export	TimeTree reported replacement with Brassica juncea, but exported Newick keeps requested label.
+Oryza sativa	Oryza_sativa	grafted	TimeTree pairwise API	TimeTree prune export omitted Oryza sativa as insufficient data; grafted as sister to Oryza australiensis using pairwise median 7.015 Mya, CI 5.55-7.5.
+Oryza australiensis	Oryza_australiensis	exact	TimeTree prune export	-
+Brachypodium distachyon	Brachypodium_distachyon	exact	TimeTree prune export	-
+Zea mays	Zea_mays	proxy_in_timetree	TimeTree prune export	TimeTree reported replacement with Zea diploperennis, but exported Newick keeps requested label.
+Triticum aestivum	Triticum_aestivum	proxy_in_timetree	TimeTree prune export	TimeTree reported replacement with Triticum monococcum, but exported Newick keeps requested label.
+Solanum lycopersicum	Solanum_lycopersicum	exact	TimeTree prune export	-
+Solanum tuberosum	Solanum_tuberosum	exact	TimeTree prune export	-
+Ziziphus jujuba	Ziziphus_jujuba	exact	TimeTree prune export	-
+Rosa canina	Rosa_canina	grafted	TimeTree pairwise API	Grafted as sister to Ziziphus jujuba using pairwise median 87.6298 Mya, CI 76.0-95.46924; NCBI taxid 74635 vs 326968.
+Chlamydomonas reinhardtii	Chlamydomonas_reinhardtii	exact	TimeTree prune export	-
+Chlorella sorokiniana	Chlorella_sorokiniana	grafted	TimeTree pairwise API	Grafted as sister to Chlamydomonas reinhardtii using pairwise median 827.49875 Mya, range 662.025-1000; NCBI taxid 3076/TimeTree taxon 75966 vs 3055.
+Physcomitrium patens	Physcomitrium_patens	exact	TimeTree prune export	-
+Marchantia polymorpha	Marchantia_polymorpha	proxy_in_timetree	TimeTree prune export	TimeTree reported replacement with Marchantia paleacea, but exported Newick keeps requested label.
+Anthoceros agrestis	Anthoceros_agrestis	grafted	TimeTree pairwise API	Grafted into bryophytes using TimeTree adjusted age 483.71844 Mya; NCBI taxid 41834. Pairwise medians: 479.80268 Mya vs Marchantia polymorpha and 487.63421 Mya vs Physcomitrium patens.
+Aristolochia fimbriata	Aristolochia_fimbriata	manual_graft	Manual graft on existing TimeTree chronogram	Magnoliid grafted as sister to the current monocot/eudicot node; branch length uses the calibrated angiosperm crown age already present in the TimeTree tree.
