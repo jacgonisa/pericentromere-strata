@@ -6,7 +6,7 @@ strip above each panel; rows are 1.5 mm apart; panels in a row are 5 mm apart (s
 
     python3 assemble_figure.py layout.json out_prefix
 layout.json:
-    {"panels_dir": "figures/Fig2/panels",
+    {"panels_dir": "figures/figure2/panels",
      "rows": [[["a", "Fig2a.svg"]],
               [["b", "Fig2b.svg"], ["c", "Fig2c.svg"]],
               [["", "Fig2c_part2.svg"]]]}          # "" = second part of the panel above, no letter

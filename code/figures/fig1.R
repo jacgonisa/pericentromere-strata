@@ -4,8 +4,8 @@
 #   b  idealised TEL->CEN profile (data/supporting/canonical_chromosome_simulated_profiles.tsv)        82 x 63 mm
 #   c  the two axes, one idealised profile per quadrant (data/supporting/canonical_quadrant_tel_to_cen_profiles.tsv)  82 x 63 mm
 #   d  how a window is scored (schematic) over Arabidopsis Chr1 (v2 window scores + call)  169 x 74 mm
-# Panels -> figures/panels/Fig1{a,b,c,d}.*; assembled by code/figures/assemble_figure.py with
-# figures/Fig1_layout.json. Arial 7 pt throughout, lines >= 0.5 pt, no titles/letters in panels.
+# Panels -> figures/figure1/panels/Fig1{a,b,c,d}.*; assembled by code/figures/assemble_figure.py with
+# code/figures/layout/Fig1.json. Arial 7 pt throughout, lines >= 0.5 pt, no titles/letters in panels.
 suppressMessages({ library(data.table); library(ggplot2); library(patchwork) })
 source("code/figures/theme.R")
 nature_fonts()

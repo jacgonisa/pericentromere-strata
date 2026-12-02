@@ -1,10 +1,9 @@
-# downloads and intermediates of code/tracks/, mapper and its outputs (code/calls/), figure panels
+# downloads and intermediates of code/tracks/, mapper and its outputs (code/calls/), assembled figure SVGs
 raw/
 scratch/
 external/
 results/
-figures/panels/
-figures/*.svg
+figures/figure*/Fig?.svg
 # sequence and alignment formats
 *.fa
 *.fasta

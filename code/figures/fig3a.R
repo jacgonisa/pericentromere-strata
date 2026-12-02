@@ -3,7 +3,7 @@
 # shaded + per-chromosome pericentromere breadth + wall contrast (Cohen's d).
 # Drawn in MILLIMETRE coordinates (1 unit = 1 mm) at the final size, 169 x H mm, so every text
 # element is placed by arithmetic and renders at 7 pt (species names 6 pt italic).
-# Output: figures/panels/Fig3a.{svg,pdf,png}
+# Output: figures/figure3/panels/Fig3a.{svg,pdf,png}
 suppressPackageStartupMessages({
   library(ape); library(data.table); library(ggplot2); library(ggtree)
 })

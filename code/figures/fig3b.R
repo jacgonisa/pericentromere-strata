@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 # Fig 3b (New Phytologist layout): the measured compass. Breadth vs core satellite share per species,
 # point size = wall contrast, at the final size (169 x 74 mm, legend right), 7 pt text, species names 6 pt italic, lines >= 0.5 pt.
-# Output: figures/panels/Fig3b.{svg,pdf,png}
+# Output: figures/figure3/panels/Fig3b.{svg,pdf,png}
 suppressMessages({ library(data.table); library(ggplot2); library(ggrepel) })
 source("code/figures/theme.R")
 nature_fonts()

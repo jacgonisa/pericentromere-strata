@@ -2,8 +2,8 @@
 # Fig 2 (New Phytologist version): six TEL->CEN genomes as standalone panels at final size,
 # plus a shared legend strip. Data logic (scaling, smoothing, v2 shading, Luzula array
 # meta-profile) follows the review's original Fig 2 panel script; only typography/size differ.
-# Panels -> figures/panels/Fig2{a..f}.svg, Fig2_legend.svg; assemble with
-#   python3 code/figures/assemble_figure.py figures/Fig2_layout.json figures/Fig2
+# Panels -> figures/figure2/panels/Fig2{a..f}.*, Fig2_legend.*; assemble with
+#   python3 code/figures/assemble_figure.py code/figures/layout/Fig2.json figures/figure2/Fig2
 suppressMessages({ library(data.table); library(ggplot2); library(ggnewscale); library(cowplot) })
 source("code/figures/theme.R"); nature_fonts()
 

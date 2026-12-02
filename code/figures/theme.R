@@ -100,9 +100,11 @@ save_nature <- function(plot, file, width = "double", height_mm, dpi = 300) {
 }
 
 # ── panel export for assembly ─────────────────────────────────────────────────────
-#' Save one panel at its FINAL size (mm) as SVG (editable text) + PDF + PNG under figures/panels/.
+#' Save one panel at its FINAL size (mm) as SVG (editable text) + PDF + PNG under figures/figureN/panels/
+#' (N from the panel name: "Fig2a" -> figures/figure2/panels/).
 #' No titles or panel letters inside panels: letters are added by code/figures/assemble_figure.py.
-save_panel <- function(plot, name, w_mm, h_mm, dir = "figures/panels") {
+save_panel <- function(plot, name, w_mm, h_mm,
+                       dir = file.path("figures", sub("^Fig(\\d+).*", "figure\\1", name), "panels")) {
   if (w_mm > 169) stop(sprintf("%s: width %.1f mm > 169", name, w_mm))
   dir.create(dir, showWarnings = FALSE, recursive = TRUE)
   f <- file.path(dir, name)

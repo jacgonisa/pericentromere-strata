@@ -15,7 +15,7 @@ root, Viridiplantae, 991.8 Mya) built from TimeTree 5 (https://timetree.org) as 
    *Oryza sativa* sister to *O. australiensis* (7.0 Mya), *Rosa canina* sister to *Ziziphus jujuba*
    (87.6 Mya), *Chlorella sorokiniana* sister to *Chlamydomonas reinhardtii* (827.5 Mya) and *Anthoceros
    agrestis* at the bryophyte crown (483.7 Mya).
-4. In `scripts/figures/fig3a.R`, *Aristolochia fimbriata* is added as a polytomy at the angiosperm crown
+4. In `code/figures/fig3a.R`, *Aristolochia fimbriata* is added as a polytomy at the angiosperm crown
    (magnoliid; the monocot–eudicot split), and *Beta vulgaris*, which has no pericentromere call, is
    dropped.
 
