@@ -3,10 +3,11 @@
 Code and data for González Isa J, Włodzimierz P, Henderson IR. *Walls and cores: pericentromeric strata as a
 measurable axis of plant chromosome evolution.* New Phytologist (Viewpoint), in preparation.
 
-**Datasets: https://jacgonisa.github.io/pericentromere-strata/**. An interactive tree of the 19 genomes, with
-every dataset we fetched (assemblies, annotations, ChIP-seq and methylation runs, each linked to its archive)
-and every file we generated (linked to this repository). The page is built from
-[`datasets.tsv`](datasets.tsv), which holds the same list as a table.
+**Website: https://jacgonisa.github.io/pericentromere-strata/**. An interactive tree of the 19 genomes: pick
+one for its telomere-to-centromere profile, its pericentromere call on each chromosome and every dataset behind
+it, from what we fetched (assemblies, annotations, ChIP-seq and methylation runs, each linked to its archive) to
+what we generated (linked to this repository). A compass view places the genomes as in Fig. 3b. The page reads
+[`datasets.tsv`](datasets.tsv) and the tables in `data/` directly, so it always shows the committed numbers.
 
 ```
 datasets.tsv     every dataset fetched and generated
