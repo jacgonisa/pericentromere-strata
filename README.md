@@ -10,9 +10,11 @@ and every file we generated (linked to this repository). The page is built from
 
 ```
 datasets.tsv     every dataset fetched and generated
-data/            pericentromere calls, Table S1, telomere-to-centromere profiles, centromeres, tandem-repeat arrays
+data/            pericentromere calls, Table S1, telomere-to-centromere profiles, centromeres,
+                 tandem-repeat arrays (TRASH, FasTAN), TE annotations made here
 figures/         figure1/, figure2/, figure3/: each figure (PDF, PNG) and its panels
 code/tracks/     genomes and epigenomes -> profiles, centromeres, tandem-repeat arrays
+code/annotation/ TRASH and EDTA runs -> tandem-repeat arrays, TE annotations
 code/calls/      pericentromere calls -> tables
 code/figures/    tables -> Figs 1-3
 ```

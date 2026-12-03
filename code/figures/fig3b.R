@@ -45,12 +45,12 @@ rep_common <- list(size = sz(6), family = FAMILY, fontface = "italic", min.segme
 lab_lo <- data.table(
   species = c("chlorella_sorokiniana", "creinhardtii", "anthoceros_agrestis", "mpolymorpha", "zjujuba", "ppatens",
               "rcanina", "oaustraliensis", "stuberosum_t2t", "slycopersicum", "taestivum"),
-  lx = c(0.005, 0.005, 0.005, 0.125, 0.17, 0.215, 0.52, 0.665, 0.58, 0.62, 0.75),
-  ly = c(0.225, 0.19, 0.155, 0.085, 0.20, 0.13, -0.045, 0.165, 0.10, -0.06, 0.09),
-  hj = c(0, 0, 0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5),
-  # segment start (NA = no leader: the label sits next to its point)
-  sx = c(NA, NA, 0.04, 0.125, 0.17, 0.205, NA, NA, 0.6, 0.65, 0.745),
-  sy = c(NA, NA, 0.14, 0.07, 0.185, 0.115, NA, NA, 0.087, -0.047, 0.077))
+  lx = c(0.005, 0.10, 0.005, 0.16, 0.20, 0.245, 0.53, 0.645, 0.58, 0.62, 0.75),
+  ly = c(-0.045, 0.20, 0.155, 0.07, 0.15, -0.04, 0.03, 0.165, 0.10, -0.06, 0.09),
+  hj = c(0, 0, 0, 0.5, 0.5, 1, 0.5, 0.5, 0.5, 0.5, 0.5),
+  # segment start (NA = no leader: the label sits next to its point). Re-placed 2026-12-03 for the TRASH-based calls.
+  sx = c(0.05, 0.10, 0.04, 0.125, 0.225, NA, 0.57, NA, 0.6, 0.65, 0.745),
+  sy = c(-0.027, 0.183, 0.14, 0.052, 0.132, NA, 0.03, NA, 0.087, -0.047, 0.077))
 lab_lo <- d[lab_lo, on = "species"]
 p <- ggplot(d, aes(peri_frac_median, core_sat_share)) +
   geom_rect(data = quad, aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax),

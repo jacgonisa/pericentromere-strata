@@ -4,7 +4,8 @@ pericentromere mapper (55_map_centromeric_regions_{cli,v2}.R; see code/calls/REA
 
   <out>/<sp>.fa.fai   chromosomes used by the tracks (windows.bed), from genome.fa.fai
   <out>/genes.gff3    gene spans from genes.bed, written as CDS rows
-  <out>/repeats.csv   FasTAN tandem arrays in TRASH column layout
+  <out>/repeats.csv   tandem arrays (--tan: TRASH, data/trash_arrays/; FasTAN, data/tandem_arrays/,
+                      for the genomes not yet run with TRASH) in TRASH column layout
                       (seqID,start,end,width,strand,class)
   <out>/te.gff3       --te gff:PATH  classified TE annotation (EDTA-style types)
                       --te softmask  soft-masked runs minus tandem arrays, typed
@@ -19,8 +20,9 @@ is the annotation already validated against each assembly by the tracks.
 ponytail: softmask is a pan-repeat proxy for LTRs (LTR-RTs dominate plant repeat
 content); check it against EDTA where both exist (maize) before trusting it.
 
-Usage:
-  code/calls/prep.py SP --te softmask --censat CEN178:170-186 [--minlen 1000]
+Usage (settings per genome in code/calls/species.tsv):
+  code/calls/prep.py SP --te softmask --censat CEN178:170-186 --tan data/trash_arrays/SP.bed.gz [--minlen 1000]
+  code/calls/prep.py SP --te gff:scratch/SP/te_edta.gff3.gz --te-chroms-only ...
 """
 import argparse, gzip, os, re, subprocess, sys
 from pathlib import Path
@@ -39,7 +41,9 @@ def main():
     ap.add_argument("--out", help="default results/pericen/<sp>/input")
     ap.add_argument("--te", required=True, help="gff:PATH | softmask | none")
     ap.add_argument("--genes", help="gene bed (default <dir>/genes.bed)")
-    ap.add_argument("--tan", help="FasTAN arrays bed (default data/tandem_arrays/<sp>.bed.gz, else <dir>/tan_arrays.bed)")
+    ap.add_argument("--tan", help="tandem arrays bed, plain or gzipped: chromosome, start, end, period (TRASH: "
+                                  "data/trash_arrays/<sp>.bed.gz; default data/tandem_arrays/<sp>.bed.gz, FasTAN, "
+                                  "else <dir>/tan_arrays.bed)")
     ap.add_argument("--censat", nargs="*", default=[],
                     help="NAME:LO-HI monomer-period band(s) of the centromeric satellite")
     ap.add_argument("--minlen", type=int, default=1000,
@@ -55,6 +59,9 @@ def main():
     ap.add_argument("--ltr-attr", help="retype TE gff rows: column 3 becomes LTR_retrotransposon "
                     "if column 9 matches this regex, else non_LTR_repeat (e.g. 'Class=RL' for "
                     "Wicker codes; '.' = count every TE as LTR, the softmask-like sensitivity test)")
+    ap.add_argument("--te-chroms-only", action="store_true",
+                    help="analyse only the chromosomes that carry rows in the --te gff (Rosa canina: the EDTA "
+                         "intact annotation of S27 covers 28 of its 35 chromosomes)")
     a = ap.parse_args()
 
     d = Path(a.dir) if a.dir else ROOT / "scratch" / a.sp
@@ -68,6 +75,14 @@ def main():
         if not chroms or chroms[-1] != c:
             if c not in chroms:
                 chroms.append(c)
+    if a.te_chroms_only:
+        if not a.te.startswith("gff:"):
+            sys.exit("--te-chroms-only needs --te gff:PATH")
+        te_chroms = {line.split("\t", 1)[0] for line in opener(a.te[4:]) if not line.startswith("#")}
+        dropped = [c for c in chroms if c not in te_chroms]
+        chroms = [c for c in chroms if c in te_chroms]
+        print(f"[{a.sp}] --te-chroms-only: {len(chroms)} chromosomes kept, {len(dropped)} without TE rows dropped: "
+              + " ".join(dropped))
     cset = set(chroms)
     sizes_src = d / "genome.fa.fai" if (d / "genome.fa.fai").exists() else d / "chrom.sizes"
     sizes = {}
@@ -167,7 +182,7 @@ def main():
                 flush()
         # subtract every tandem array (any length): those are scored as repeats, not LTRs
         tanbed = out / "tan_all.bed"
-        subprocess.run(f"awk 'BEGIN{{OFS=\"\\t\"}}{{print $1,$2,$3}}' {tan} | sort -k1,1 -k2,2n > {tanbed}",
+        subprocess.run(f"gzip -cdf {tan} | awk 'BEGIN{{OFS=\"\\t\"}}{{print $1,$2,$3}}' | sort -k1,1 -k2,2n > {tanbed}",
                        shell=True, check=True)
         res = subprocess.run(f"sort -k1,1 -k2,2n {runs} | bedtools subtract -a - -b {tanbed}",
                              shell=True, check=True, capture_output=True, text=True).stdout

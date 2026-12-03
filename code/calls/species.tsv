@@ -1,20 +1,20 @@
 sp	te	censat	mode	notes	prep_args
-athaliana	gff:scratch/athaliana/te.gff3.gz	CEN178:170-186	sat	EDTA TE (Col-CEN bundle); genome not softmasked
-alyrata	softmask	CEN180:165-182	sat	dominant periods 168 + 179 bp
-brapa	softmask	CentBr:170-182,CentBr:345-360	sat	CentBr monomer + dimer
-rcanina	softmask	CANR4:145-165	sat+te	CANR4 on univalents; ATHILA-centromere bivalents get the TE-mode call
-stuberosum_t2t	softmask	-	te	mixed satellite / repeatless centromeres
-slycopersicum	softmask	-	te	LTR (Tekay) centromeres, satellite-poor
-oaustraliensis	softmask	CentO:150-160	sat	CentO 155 bp
-osativa	softmask	CentO:150-168	sat	CentO 155/165 bp; 7.9 kb rDNA excluded by band
-zmays_t2t	softmask	CentC:150-160	sat	CentC 155/156 bp; knob180 excluded by band
+athaliana	gff:scratch/athaliana/te.gff3.gz	CEN178:170-186	sat	EDTA TE (Col-CEN bundle); genome not softmasked	--tan data/trash_arrays/athaliana.bed.gz
+alyrata	softmask	CEN180:165-182	sat	dominant periods 168 + 179 bp	--tan data/trash_arrays/alyrata.bed.gz
+brapa	softmask	CentBr:170-182,CentBr:345-360	sat	CentBr monomer + dimer	--tan data/trash_arrays/brapa.bed.gz
+rcanina	gff:scratch/rcanina/te_edta.gff3.gz	CANR4:145-165	sat+te	EDTA intact elements of S27 (from the authors), on the 28 of 35 chromosomes they cover (none on S1_h2); CANR4 on univalents; ATHILA-centromere bivalents get the TE-mode call	--te-chroms-only --tan data/trash_arrays/rcanina.bed.gz
+stuberosum_t2t	softmask	-	te	mixed satellite / repeatless centromeres	--tan data/trash_arrays/stuberosum_t2t.bed.gz
+slycopersicum	softmask	-	te	LTR (Tekay) centromeres, satellite-poor	--tan data/trash_arrays/slycopersicum.bed.gz
+oaustraliensis	softmask	CentO:150-160	sat	CentO 155 bp	--tan data/trash_arrays/oaustraliensis.bed.gz
+osativa	softmask	CentO:150-168	sat	CentO 155/165 bp; 7.9 kb rDNA excluded by band	--tan data/trash_arrays/osativa.bed.gz
+zmays_t2t	softmask	CentC:150-160	sat	CentC 155/156 bp; knob180 excluded by band	--tan data/trash_arrays/zmays_t2t.bed.gz
 taestivum	gff:scratch/taestivum/te.gff3.gz|Class=RL	-	te	RepeatMasker Wicker classes (RL* = LTR); genome not softmasked
-ppatens	softmask	-	te	bryophyte, no centromeric satellite
-mpolymorpha	softmask	-	te	bryophyte, no centromeric satellite
-creinhardtii	softmask	-	te	ZeppL-LINE centromeres
-chlorella_sorokiniana	none	-	te	no TE annotation; genome not softmasked
-luzula	softmask	Lusy1:120-128,Lusy2:170-178	holo	holocentric; Lusy1 124 bp, Lusy2 174 bp
-afimbriata	gff:raw/aristolochia_fimbriata/Afi_T2T.fa.mod.EDTA.TEanno.gff3	CEN34:30-38	sat	EDTA TE (T2T paper); CEN34 34/32 bp arrays; genome not softmasked; CEN34 arrays split into 1-kb pieces (TRASH-like rows; mapper drops clusters with <2 interior rows)
+ppatens	softmask	-	te	bryophyte, no centromeric satellite	--tan data/trash_arrays/ppatens.bed.gz
+mpolymorpha	softmask	-	te	bryophyte, no centromeric satellite	--tan data/trash_arrays/mpolymorpha.bed.gz
+creinhardtii	softmask	-	te	ZeppL-LINE centromeres	--tan data/trash_arrays/creinhardtii.bed.gz
+chlorella_sorokiniana	gff:scratch/chlorella_sorokiniana/te_edta.gff3.gz	-	te	EDTA 2.3.0 annotation made for this study (none published for this assembly)	--tan data/trash_arrays/chlorella_sorokiniana.bed.gz
+luzula	gff:scratch/luzula/te_edta.gff3.gz	Lusy1:120-128,Lusy2:170-178	holo	holocentric; Lusy1 124 bp, Lusy2 174 bp; TE = EDTA of the same assembly from the DToL centromere atlas (Zenodo 10.5281/zenodo.24087910)	--tan data/trash_arrays/luzula.bed.gz
+afimbriata	gff:raw/aristolochia_fimbriata/Afi_T2T.fa.mod.EDTA.TEanno.gff3	CEN34:30-38	sat	EDTA TE (T2T paper); CEN34 34/32 bp arrays; genome not softmasked; CEN34 arrays split into 1-kb pieces (TRASH-like rows; mapper drops clusters with <2 interior rows)	--tan data/trash_arrays/afimbriata.bed.gz
 anthoceros_agrestis	gff:raw/anthoceros_agrestis/NPH-240-2085-s001.TE_annotation.gff3	-	te	AagrOXFv2 (AnagrOXF.S1-S6); NPH TE annotation (EDTA types); no FASTA locally so no FasTAN arrays: one 1-kb dummy array at S1 start (mapper crashes on 0 rows), repeats term effectively 0; cen = scaffold midpoint
-bdistachyon	softmask	CentBd:150-165	sat	T2T GCA_036872535.1 (chr 1-5); genes = miniprot of Ensembl v3.0 proteins (no annotation on this assembly); CentBd 156 bp = 55% of tandem bp in >=10 kb arrays, one locus per chromosome; NCBI softmask covers only ~16% of sequence
-zjujuba	softmask	-	te	Dongzao T2T GCF_031755915.1, 12 chr; RefSeq gene spans; CRJ-LTR satellite-free centromeres
+bdistachyon	softmask	CentBd:150-165	sat	T2T GCA_036872535.1 (chr 1-5); genes = miniprot of Ensembl v3.0 proteins (no annotation on this assembly); CentBd 156 bp = 55% of tandem bp in >=10 kb arrays, one locus per chromosome; NCBI softmask covers only ~16% of sequence	--tan data/trash_arrays/bdistachyon.bed.gz
+zjujuba	softmask	-	te	Dongzao T2T GCF_031755915.1, 12 chr (RefSeq NC_ names match config/centromeres; the GCA_037113555.1 note in config/species.tsv is stale); RefSeq gene spans; CRJ-LTR satellite-free centromeres	--tan data/trash_arrays/zjujuba.bed.gz

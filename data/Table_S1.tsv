@@ -1,20 +1,20 @@
 Species	Mode	Centromere interval	Centromeric satellite (period band, bp)	LTR term	Chromosomes called	Breadth, median (IQR)	Contrast d, median	Folded boundary	Core satellite share	v1 breadth, median	v1-v2 Jaccard, median
-Arabidopsis thaliana	sat	centromeric-satellite peak	CEN178:170-186	classified (EDTA)	5/5	0.34 (0.29-0.35)	4.01	0.72	0.88	0.21	0.69
-Arabidopsis lyrata	sat	centromeric-satellite peak	CEN180:165-182	soft-mask proxy	8/8	0.58 (0.56-0.60)	2.45	0.35	0.66	0.16	0.24
-Brassica rapa	sat	centromeric-satellite peak	CentBr:170-182; CentBr:345-360	soft-mask proxy	10/10	0.44 (0.29-0.56)	3.67	0.5	0.67	0.27	0.74
-Rosa canina	sat+te	centromeric-satellite peak (approx. on ATHILA-type chromosomes)	CANR4:145-165	soft-mask proxy	35/35	0.52 (0.25-0.69)	2.08	0.46	0.03	0.22	0.35
-Solanum tuberosum	te	gene-density minimum (approx.)	-	soft-mask proxy	12/12	0.64 (0.60-0.69)	3.39	0.35	0.07	0.58	0.87
-Solanum lycopersicum	te	CENH3 ChIP-seq peak	-	soft-mask proxy	12/12	0.70 (0.65-0.75)	3.8	0.28	0.0	0.78	0.92
-Oryza australiensis	sat	CENH3 ChIP-seq peak	CentO:150-160	soft-mask proxy	9/12	0.67 (0.59-0.83)	3.05	0.23	0.11	0.56	0.83
-Oryza sativa	sat	centromeric-satellite peak	CentO:150-168	soft-mask proxy	11/12	0.44 (0.40-0.55)	1.85	0.54	0.48	0.15	0.35
-Zea mays	sat	centromeric-satellite peak	CentC:150-160	soft-mask proxy	10/10	0.70 (0.66-0.80)	2.38	0.23	0.39	0.19	0.26
+Arabidopsis thaliana	sat	centromeric-satellite peak	CEN178:170-186	classified (EDTA)	5/5	0.34 (0.33-0.35)	3.96	0.69	0.88	0.21	0.7
+Arabidopsis lyrata	sat	centromeric-satellite peak	CEN180:165-182	soft-mask proxy	8/8	0.55 (0.51-0.58)	2.6	0.5	0.66	0.18	0.34
+Brassica rapa	sat	centromeric-satellite peak	CentBr:170-182; CentBr:345-360	soft-mask proxy	10/10	0.45 (0.39-0.63)	3.33	0.46	0.67	0.27	0.67
+Rosa canina	sat+te	centromeric-satellite peak (approx. on ATHILA-type chromosomes)	CANR4:145-165	classified (EDTA)	28/28	0.64 (0.47-0.74)	1.38	0.33	0.03	0.04	0.07
+Solanum tuberosum	te	gene-density minimum (approx.)	-	soft-mask proxy	12/12	0.66 (0.61-0.70)	3.37	0.33	0.07	0.5	0.85
+Solanum lycopersicum	te	CENH3 ChIP-seq peak	-	soft-mask proxy	12/12	0.73 (0.66-0.75)	4.07	0.28	0.0	0.78	0.94
+Oryza australiensis	sat	CENH3 ChIP-seq peak	CentO:150-160	soft-mask proxy	10/12	0.63 (0.59-0.83)	2.91	0.24	0.11	0.62	0.92
+Oryza sativa	sat	centromeric-satellite peak	CentO:150-168	soft-mask proxy	12/12	0.47 (0.37-0.54)	1.96	0.51	0.48	0.22	0.54
+Zea mays	sat	centromeric-satellite peak	CentC:150-160	soft-mask proxy	10/10	0.77 (0.66-0.84)	2.43	0.17	0.39	0.26	0.3
 Triticum aestivum	te	published coordinates	-	RepeatMasker RL* classes	21/21	0.73 (0.63-0.77)	3.19	0.29	0.03	0.12	0.16
-Physcomitrium patens	te	TE-rich, gene-poor peak (approx.)	-	soft-mask proxy	27/27	0.18 (0.08-0.25)	1.36	0.67	0.0	0.21	0.39
-Marchantia polymorpha	te	TE-rich, gene-poor peak (approx.)	-	soft-mask proxy	8/8	0.11 (0.05-0.18)	1.46	0.79	0.01	0.08	0.43
-Chlamydomonas reinhardtii	te	CENH3 ChIP-seq peak	-	soft-mask proxy	17/17	0.06 (0.05-0.08)	1.55	0.95	0.0	0.12	0.28
-Chlorella sorokiniana	te	CENH3 ChIP-seq peak	-	none	12/12	0.06 (0.05-0.14)	1.99	0.94	0.0	0.02	0.16
-Luzula sylvatica	holo	none (holocentric)	Lusy1:120-128; Lusy2:170-178	soft-mask proxy	6/6	0.36 (0.32-0.39)				0.36	1.0
-Aristolochia fimbriata	sat	published coordinates	CEN34:30-38	classified (EDTA)	7/7	0.67 (0.64-0.69)	2.9	0.34	0.99	0.64	0.98
+Physcomitrium patens	te	TE-rich, gene-poor peak (approx.)	-	soft-mask proxy	27/27	0.19 (0.12-0.32)	1.28	0.66	0.0	0.21	0.43
+Marchantia polymorpha	te	TE-rich, gene-poor peak (approx.)	-	soft-mask proxy	8/8	0.11 (0.05-0.18)	1.45	0.79	0.01	0.08	0.46
+Chlamydomonas reinhardtii	te	CENH3 ChIP-seq peak	-	soft-mask proxy	17/17	0.10 (0.06-0.15)	1.22	0.89	0.0	0.17	0.25
+Chlorella sorokiniana	te	CENH3 ChIP-seq peak	-	classified (EDTA)	12/12	0.07 (0.05-0.10)	1.9	0.94	0.0	0.17	0.27
+Luzula sylvatica	holo	none (holocentric)	Lusy1:120-128; Lusy2:170-178	classified (EDTA)	6/6	0.39 (0.36-0.41)				0.39	1.0
+Aristolochia fimbriata	sat	published coordinates	CEN34:30-38	classified (EDTA)	7/7	0.67 (0.66-0.68)	2.71	0.33	0.99	0.5	0.77
 Anthoceros agrestis	te	chromosome midpoint (approx.)	-	classified (EDTA)	6/6	0.06 (0.04-0.11)	2.07	0.37	0.0	0.05	0.64
-Brachypodium distachyon	sat	centromeric-satellite peak	CentBd:150-165	soft-mask proxy	5/5	0.44 (0.25-0.49)	2.35	0.64	0.41	0.09	0.32
-Ziziphus jujuba	te	TE-rich, gene-poor peak (approx.)	-	soft-mask proxy	12/12	0.17 (0.11-0.29)	1.57	0.8	0.04	0.11	0.77
+Brachypodium distachyon	sat	centromeric-satellite peak	CentBd:150-165	soft-mask proxy	5/5	0.44 (0.27-0.49)	2.27	0.64	0.41	0.1	0.34
+Ziziphus jujuba	te	TE-rich, gene-poor peak (approx.)	-	soft-mask proxy	12/12	0.25 (0.17-0.64)	1.28	0.32	0.04	0.12	0.29

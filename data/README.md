@@ -12,7 +12,9 @@ are 1-based. Fractions run from 0 to 1. Where each file comes from is listed in 
 | `Table_S1.tsv` | `code/calls/table_s1.py` | Table S1: settings, centromere source and summary of the calls per genome |
 | `profiles/<sp>.tsv` | `code/tracks/` | Telomere-to-centromere profiles (Figs 2, 3a) |
 | `centromeres/<sp>.tsv` | `code/tracks/` | Centromere interval per chromosome (`chrom`, `cen_start`, `cen_end`); how each was placed is in Table S1 |
-| `tandem_arrays/<sp>.bed.gz` | FasTAN + `tanbed` | Tandem-repeat arrays ≥ 1 kb, no header: chromosome, start, end, period (bp), identity × 1000 |
+| `trash_arrays/<sp>.bed.gz` | `code/annotation/trash.sh`, `trash_arrays.py` | TRASH 2.7.2 tandem-repeat arrays, all that the calls use, no header: chromosome, start, end, period (median repeat width, bp), TRASH class, number of repeats |
+| `tandem_arrays/<sp>.bed.gz` | FasTAN + `tanbed` | FasTAN tandem-repeat arrays ≥ 1 kb, no header: chromosome, start, end, period (bp), identity × 1000. Used for the core satellite share, and for the calls of *Triticum aestivum* and *Anthoceros agrestis* (not run with TRASH) |
+| `te_annotations/<sp>.EDTA.*` | `code/annotation/edta.sh` | EDTA 2.3.0 annotations made here for genomes without one: `TEanno.gff3.gz` (whole genome), `TEanno.sum`, `TElib.fa.gz` |
 
 `pericentromere_calls.tsv`
 
@@ -31,7 +33,7 @@ are 1-based. Fractions run from 0 to 1. Where each file comes from is listed in 
 `n_chr_call_off_centromere`, those whose interval does not contain the centromere midpoint (`centromeres/`) and
 which are therefore not folded; `x_peri_median`, `x_peri_q1`, `x_peri_q3`, the folded position where the wall
 starts (telomere 0, centromere 1; Fig. 2 shading); `peri_frac_median`; `contrast_median`; `core_sat_share`, the
-median fraction of each centromere interval covered by tandem arrays ≥ 10 kb (Fig. 3b).
+median fraction of each centromere interval covered by FasTAN tandem arrays ≥ 10 kb (`tandem_arrays/`; Fig. 3b).
 
 `profiles/<sp>.tsv`: `species`, `bin` (0–99), `x` (bin centre, telomere 0 → centromere 1), `feature` (gene, TE,
 satellite, GC, CENH3, H3K9me1/2, H3K27me3, H3K4me3, mCG, mCHG), `value` (mean over chromosome arms: covered

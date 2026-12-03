@@ -6,7 +6,8 @@ athaliana	Arabidopsis thaliana	fetched	CENH3 ChIP-seq	ERR9976401			profile
 athaliana	Arabidopsis thaliana	fetched	H3K9me2 ChIP-seq	SRR11780913			profile
 athaliana	Arabidopsis thaliana	fetched	H3K27me3 ChIP-seq	SRR13520467			profile
 athaliana	Arabidopsis thaliana	fetched	DNA methylation (WGBS)	SRR1451328			profile
-athaliana	Arabidopsis thaliana	generated	tandem-repeat arrays	athaliana.bed.gz	data/tandem_arrays/athaliana.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+athaliana	Arabidopsis thaliana	generated	tandem-repeat arrays	tandem_arrays/athaliana.bed.gz	data/tandem_arrays/athaliana.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+athaliana	Arabidopsis thaliana	generated	tandem-repeat arrays	trash_arrays/athaliana.bed.gz	data/trash_arrays/athaliana.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 athaliana	Arabidopsis thaliana	generated	centromere intervals	athaliana.tsv	data/centromeres/athaliana.tsv	CEN178 satellite peak	profile; calls (folding, core share)
 athaliana	Arabidopsis thaliana	generated	TEL→CEN profile	athaliana.tsv	data/profiles/athaliana.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 athaliana	Arabidopsis thaliana	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = athaliana; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
@@ -14,7 +15,8 @@ athaliana	Arabidopsis thaliana	generated	summary	Table_S1.tsv	data/Table_S1.tsv	
 alyrata	Arabidopsis lyrata	fetched	assembly	MN47 (MN47_23122021)		long-read assembly, obtained from the Novikova lab	profile; calls
 alyrata	Arabidopsis lyrata	generated	TE annotation	WindowMasker soft-mask, run here		no TE annotation on this assembly: WindowMasker repeats stand in for transposons (proxy)	profile; calls (LTR term)
 alyrata	Arabidopsis lyrata	fetched	gene annotation	A. lyrata v1.0, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/arabidopsis_lyrata/	transferred to MN47 with Liftoff	profile; calls
-alyrata	Arabidopsis lyrata	generated	tandem-repeat arrays	alyrata.bed.gz	data/tandem_arrays/alyrata.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+alyrata	Arabidopsis lyrata	generated	tandem-repeat arrays	tandem_arrays/alyrata.bed.gz	data/tandem_arrays/alyrata.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+alyrata	Arabidopsis lyrata	generated	tandem-repeat arrays	trash_arrays/alyrata.bed.gz	data/trash_arrays/alyrata.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 alyrata	Arabidopsis lyrata	generated	centromere intervals	alyrata.tsv	data/centromeres/alyrata.tsv	satellite peak	profile; calls (folding, core share)
 alyrata	Arabidopsis lyrata	generated	TEL→CEN profile	alyrata.tsv	data/profiles/alyrata.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 alyrata	Arabidopsis lyrata	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = alyrata; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
@@ -22,18 +24,19 @@ alyrata	Arabidopsis lyrata	generated	summary	Table_S1.tsv	data/Table_S1.tsv	brea
 brapa	Brassica rapa	fetched	assembly	GCA_052186715.1		T2T	profile; calls
 brapa	Brassica rapa	generated	TE annotation	WindowMasker soft-mask, run here		no TE annotation on this assembly: WindowMasker repeats stand in for transposons (proxy)	profile; calls (LTR term)
 brapa	Brassica rapa	fetched	gene annotation	Brapa_1.0, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/brassica_rapa/	transferred with Liftoff	profile; calls
-brapa	Brassica rapa	generated	tandem-repeat arrays	brapa.bed.gz	data/tandem_arrays/brapa.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+brapa	Brassica rapa	generated	tandem-repeat arrays	tandem_arrays/brapa.bed.gz	data/tandem_arrays/brapa.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+brapa	Brassica rapa	generated	tandem-repeat arrays	trash_arrays/brapa.bed.gz	data/trash_arrays/brapa.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 brapa	Brassica rapa	generated	centromere intervals	brapa.tsv	data/centromeres/brapa.tsv	CentBr satellite peak	profile; calls (folding, core share)
 brapa	Brassica rapa	generated	TEL→CEN profile	brapa.tsv	data/profiles/brapa.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 brapa	Brassica rapa	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = brapa; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 brapa	Brassica rapa	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
 rcanina	Rosa canina	fetched	assembly	GCA_051942975.1		S27, pentaploid (Herklotz et al. 2025, Nature)	profile; calls
-rcanina	Rosa canina	fetched	TE annotation	soft-masked repeats of the archived FASTA		no TE annotation on this assembly: lower-case (soft-masked) repeats stand in for transposons (proxy)	calls (LTR term)
 rcanina	Rosa canina	fetched	gene annotation	Mercator/Helixer gene models, S27		per subgenome, obtained from the authors	profile; calls
-rcanina	Rosa canina	fetched	TE annotation	EDTA intact elements, S27		obtained from the authors	profile
+rcanina	Rosa canina	fetched	TE annotation	EDTA intact elements, S27		obtained from the authors; on 28 of the 35 chromosomes (none on S1_h2)	profile; calls (LTR term; the other 7 chromosomes are not called)
 rcanina	Rosa canina	fetched	CENH3 ChIP-seq	SRR32424402		no input	profile
 rcanina	Rosa canina	fetched	DNA methylation (EM-seq)	SRR32424403			profile
-rcanina	Rosa canina	generated	tandem-repeat arrays	rcanina.bed.gz	data/tandem_arrays/rcanina.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+rcanina	Rosa canina	generated	tandem-repeat arrays	tandem_arrays/rcanina.bed.gz	data/tandem_arrays/rcanina.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+rcanina	Rosa canina	generated	tandem-repeat arrays	trash_arrays/rcanina.bed.gz	data/trash_arrays/rcanina.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 rcanina	Rosa canina	generated	centromere intervals	rcanina.tsv	data/centromeres/rcanina.tsv	satellite peak (approximate on ATHILA-type chromosomes)	profile; calls (folding, core share)
 rcanina	Rosa canina	generated	TEL→CEN profile	rcanina.tsv	data/profiles/rcanina.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 rcanina	Rosa canina	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = rcanina; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
@@ -43,7 +46,8 @@ stuberosum_t2t	Solanum tuberosum	fetched	TE annotation	Ensembl soft-mask (Repeat
 stuberosum_t2t	Solanum tuberosum	generated	TE annotation	WindowMasker soft-mask of De_hap2, run here		no TE annotation on this assembly: WindowMasker repeats stand in for transposons (proxy)	calls (LTR term)
 stuberosum_t2t	Solanum tuberosum	fetched	gene annotation	SolTub_3.0, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/solanum_tuberosum/	transferred to De_hap2 with Liftoff for the calls	profile; calls
 stuberosum_t2t	Solanum tuberosum	fetched	assembly	GCA_049996055.1		De_hap2 T2T haplotype	calls
-stuberosum_t2t	Solanum tuberosum	generated	tandem-repeat arrays	stuberosum_t2t.bed.gz	data/tandem_arrays/stuberosum_t2t.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+stuberosum_t2t	Solanum tuberosum	generated	tandem-repeat arrays	tandem_arrays/stuberosum_t2t.bed.gz	data/tandem_arrays/stuberosum_t2t.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+stuberosum_t2t	Solanum tuberosum	generated	tandem-repeat arrays	trash_arrays/stuberosum_t2t.bed.gz	data/trash_arrays/stuberosum_t2t.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 stuberosum_t2t	Solanum tuberosum	generated	centromere intervals	stuberosum.tsv	data/centromeres/stuberosum.tsv	SolTub_3.0, heterochromatin peak (approximate); for the profile	profile
 stuberosum_t2t	Solanum tuberosum	generated	centromere intervals	stuberosum_t2t.tsv	data/centromeres/stuberosum_t2t.tsv	gene-density minimum on De_hap2 (approximate)	calls (folding, core share)
 stuberosum_t2t	Solanum tuberosum	generated	TEL→CEN profile	stuberosum.tsv	data/profiles/stuberosum.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
@@ -56,7 +60,8 @@ slycopersicum	Solanum lycopersicum	fetched	CENH3 ChIP-seq	SRR32058434		PRJNA1201
 slycopersicum	Solanum lycopersicum	fetched	ChIP input	SRR32058433		for CENH3	profile; centromere
 slycopersicum	Solanum lycopersicum	fetched	H3K9me2 ChIP-seq	SRR24709431,SRR24709430			profile
 slycopersicum	Solanum lycopersicum	fetched	DNA methylation (WGBS)	SRR24733354			profile
-slycopersicum	Solanum lycopersicum	generated	tandem-repeat arrays	slycopersicum.bed.gz	data/tandem_arrays/slycopersicum.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+slycopersicum	Solanum lycopersicum	generated	tandem-repeat arrays	tandem_arrays/slycopersicum.bed.gz	data/tandem_arrays/slycopersicum.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+slycopersicum	Solanum lycopersicum	generated	tandem-repeat arrays	trash_arrays/slycopersicum.bed.gz	data/trash_arrays/slycopersicum.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 slycopersicum	Solanum lycopersicum	generated	centromere intervals	slycopersicum.tsv	data/centromeres/slycopersicum.tsv	CENH3 peak	profile; calls (folding, core share)
 slycopersicum	Solanum lycopersicum	generated	TEL→CEN profile	slycopersicum.tsv	data/profiles/slycopersicum.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 slycopersicum	Solanum lycopersicum	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = slycopersicum; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
@@ -65,7 +70,8 @@ oaustraliensis	Oryza australiensis	fetched	assembly	GCA_057379705.1		T2T	profile
 oaustraliensis	Oryza australiensis	generated	TE annotation	WindowMasker soft-mask, run here		no TE annotation on this assembly: WindowMasker repeats stand in for transposons (proxy)	profile; calls (LTR term)
 oaustraliensis	Oryza australiensis	fetched	gene annotation	IRGSP-1.0 (O. sativa), Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/oryza_sativa/	transferred with Liftoff	profile; calls
 oaustraliensis	Oryza australiensis	fetched	CENH3 ChIP-seq	DRR848186			profile; centromere
-oaustraliensis	Oryza australiensis	generated	tandem-repeat arrays	oaustraliensis.bed.gz	data/tandem_arrays/oaustraliensis.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+oaustraliensis	Oryza australiensis	generated	tandem-repeat arrays	tandem_arrays/oaustraliensis.bed.gz	data/tandem_arrays/oaustraliensis.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+oaustraliensis	Oryza australiensis	generated	tandem-repeat arrays	trash_arrays/oaustraliensis.bed.gz	data/trash_arrays/oaustraliensis.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 oaustraliensis	Oryza australiensis	generated	centromere intervals	oaustraliensis.tsv	data/centromeres/oaustraliensis.tsv	CENH3 peak	profile; calls (folding, core share)
 oaustraliensis	Oryza australiensis	generated	TEL→CEN profile	oaustraliensis.tsv	data/profiles/oaustraliensis.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 oaustraliensis	Oryza australiensis	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = oaustraliensis; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
@@ -76,7 +82,8 @@ osativa	Oryza sativa	fetched	gene annotation	IRGSP-1.0, Ensembl Plants 60	http:/
 osativa	Oryza sativa	fetched	CENH3 ChIP-seq	SRR975438			profile
 osativa	Oryza sativa	fetched	H3K9me2 ChIP-seq	SRR11107286			profile
 osativa	Oryza sativa	fetched	DNA methylation (WGBS)	DRR029410			profile
-osativa	Oryza sativa	generated	tandem-repeat arrays	osativa.bed.gz	data/tandem_arrays/osativa.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+osativa	Oryza sativa	generated	tandem-repeat arrays	tandem_arrays/osativa.bed.gz	data/tandem_arrays/osativa.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+osativa	Oryza sativa	generated	tandem-repeat arrays	trash_arrays/osativa.bed.gz	data/trash_arrays/osativa.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 osativa	Oryza sativa	generated	centromere intervals	osativa.tsv	data/centromeres/osativa.tsv	CentO satellite peak	profile; calls (folding, core share)
 osativa	Oryza sativa	generated	TEL→CEN profile	osativa.tsv	data/profiles/osativa.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 osativa	Oryza sativa	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = osativa; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
@@ -86,7 +93,8 @@ zmays_t2t	Zea mays	fetched	TE annotation	soft-masked repeats of the archived FAS
 zmays_t2t	Zea mays	fetched	gene annotation	Zm-Mo17-REFERENCE-CAU-2.0, MaizeGDB	https://download.maizegdb.org/Zm-Mo17-REFERENCE-CAU-2.0/		profile; calls
 zmays_t2t	Zea mays	fetched	TE annotation	Zm-Mo17-REFERENCE-CAU-2.0, MaizeGDB	https://download.maizegdb.org/Zm-Mo17-REFERENCE-CAU-2.0/		profile
 zmays_t2t	Zea mays	fetched	H3K9me2 ChIP-seq	SRR7360442,SRR7360440		B73 reads, mapped to Mo17	profile
-zmays_t2t	Zea mays	generated	tandem-repeat arrays	zmays_t2t.bed.gz	data/tandem_arrays/zmays_t2t.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+zmays_t2t	Zea mays	generated	tandem-repeat arrays	tandem_arrays/zmays_t2t.bed.gz	data/tandem_arrays/zmays_t2t.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+zmays_t2t	Zea mays	generated	tandem-repeat arrays	trash_arrays/zmays_t2t.bed.gz	data/trash_arrays/zmays_t2t.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 zmays_t2t	Zea mays	generated	centromere intervals	zmays.tsv	data/centromeres/zmays.tsv	CentC satellite peak	profile; calls (folding, core share)
 zmays_t2t	Zea mays	generated	TEL→CEN profile	zmays.tsv	data/profiles/zmays.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 zmays_t2t	Zea mays	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = zmays_t2t; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
@@ -105,7 +113,8 @@ ppatens	Physcomitrium patens	fetched	TE annotation	Ensembl soft-mask (RepeatMask
 ppatens	Physcomitrium patens	fetched	gene annotation	Phypa V3, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/physcomitrium_patens/		profile; calls
 ppatens	Physcomitrium patens	fetched	H3K9me2 ChIP-seq	SRR765949,SRR765958		Widiez et al. 2014; few reads align	profile
 ppatens	Physcomitrium patens	fetched	DNA methylation (WGBS)	SRR042644			profile
-ppatens	Physcomitrium patens	generated	tandem-repeat arrays	ppatens.bed.gz	data/tandem_arrays/ppatens.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+ppatens	Physcomitrium patens	generated	tandem-repeat arrays	tandem_arrays/ppatens.bed.gz	data/tandem_arrays/ppatens.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+ppatens	Physcomitrium patens	generated	tandem-repeat arrays	trash_arrays/ppatens.bed.gz	data/trash_arrays/ppatens.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 ppatens	Physcomitrium patens	generated	centromere intervals	ppatens.tsv	data/centromeres/ppatens.tsv	TE-rich, gene-poor peak (approximate)	profile; calls (folding, core share)
 ppatens	Physcomitrium patens	generated	TEL→CEN profile	ppatens.tsv	data/profiles/ppatens.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 ppatens	Physcomitrium patens	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = ppatens; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
@@ -115,7 +124,8 @@ mpolymorpha	Marchantia polymorpha	fetched	TE annotation	Ensembl soft-mask (Repea
 mpolymorpha	Marchantia polymorpha	fetched	gene annotation	MpTak1 v7.1, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/marchantia_polymorpha/		profile; calls
 mpolymorpha	Marchantia polymorpha	fetched	H3K27me3 ChIP-seq	SRR34473238			profile
 mpolymorpha	Marchantia polymorpha	fetched	H3K9me1 ChIP-seq	not recorded		processed log2 ChIP/H3 tracks, two replicates; accession to be added	profile
-mpolymorpha	Marchantia polymorpha	generated	tandem-repeat arrays	mpolymorpha.bed.gz	data/tandem_arrays/mpolymorpha.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+mpolymorpha	Marchantia polymorpha	generated	tandem-repeat arrays	tandem_arrays/mpolymorpha.bed.gz	data/tandem_arrays/mpolymorpha.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+mpolymorpha	Marchantia polymorpha	generated	tandem-repeat arrays	trash_arrays/mpolymorpha.bed.gz	data/trash_arrays/mpolymorpha.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 mpolymorpha	Marchantia polymorpha	generated	centromere intervals	mpolymorpha.tsv	data/centromeres/mpolymorpha.tsv	TE-rich, gene-poor peak (approximate)	profile; calls (folding, core share)
 mpolymorpha	Marchantia polymorpha	generated	TEL→CEN profile	mpolymorpha.tsv	data/profiles/mpolymorpha.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 mpolymorpha	Marchantia polymorpha	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = mpolymorpha; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
@@ -127,26 +137,31 @@ creinhardtii	Chlamydomonas reinhardtii	fetched	TE annotation	CC-4532 v6.1 Repeat
 creinhardtii	Chlamydomonas reinhardtii	fetched	CENH3 ChIP-seq	SRR27422943,SRR27422946,SRR27422947		PRJNA1060758	profile; centromere
 creinhardtii	Chlamydomonas reinhardtii	fetched	H3K4me3 ChIP-seq	SRR28927281,SRR28927282			profile
 creinhardtii	Chlamydomonas reinhardtii	fetched	DNA methylation (WGBS)	SRR5487335			profile
-creinhardtii	Chlamydomonas reinhardtii	generated	tandem-repeat arrays	creinhardtii.bed.gz	data/tandem_arrays/creinhardtii.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+creinhardtii	Chlamydomonas reinhardtii	generated	tandem-repeat arrays	tandem_arrays/creinhardtii.bed.gz	data/tandem_arrays/creinhardtii.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+creinhardtii	Chlamydomonas reinhardtii	generated	tandem-repeat arrays	trash_arrays/creinhardtii.bed.gz	data/trash_arrays/creinhardtii.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 creinhardtii	Chlamydomonas reinhardtii	generated	centromere intervals	creinhardtii.tsv	data/centromeres/creinhardtii.tsv	CENH3 peak	profile; calls (folding, core share)
 creinhardtii	Chlamydomonas reinhardtii	generated	TEL→CEN profile	creinhardtii.tsv	data/profiles/creinhardtii.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 creinhardtii	Chlamydomonas reinhardtii	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = creinhardtii; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 creinhardtii	Chlamydomonas reinhardtii	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
-chlorella_sorokiniana	Chlorella sorokiniana	fetched	assembly	GWHBKBA00000000	https://ngdc.cncb.ac.cn/gwh/	NS4-2, NGDC Genome Warehouse; no TE annotation exists for this assembly	profile; calls
+chlorella_sorokiniana	Chlorella sorokiniana	fetched	assembly	GWHBKBA00000000	https://ngdc.cncb.ac.cn/gwh/	NS4-2, NGDC Genome Warehouse; no published TE annotation (EDTA run here)	profile; calls
 chlorella_sorokiniana	Chlorella sorokiniana	fetched	gene annotation	NS4-2 annotation v2	https://doi.org/10.6084/m9.figshare.24503881	Figshare	profile; calls
 chlorella_sorokiniana	Chlorella sorokiniana	fetched	CENH3 ChIP-seq	CRR934434	https://ngdc.cncb.ac.cn/gsa/browse/CRA007945	NGDC GSA, CRA007945	profile; centromere
 chlorella_sorokiniana	Chlorella sorokiniana	fetched	ChIP input	CRR934435	https://ngdc.cncb.ac.cn/gsa/browse/CRA007945	NGDC GSA, CRA007945	profile; centromere
-chlorella_sorokiniana	Chlorella sorokiniana	generated	tandem-repeat arrays	chlorella_sorokiniana.bed.gz	data/tandem_arrays/chlorella_sorokiniana.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+chlorella_sorokiniana	Chlorella sorokiniana	generated	TE annotation	EDTA 2.3.0, this study	data/te_annotations/chlorella_sorokiniana.EDTA.TEanno.gff3.gz	EDTA 2.3.0 (--sensitive 0 --anno 1), whole genome; also .TEanno.sum and .TElib.fa.gz	profile; calls (LTR term)
+chlorella_sorokiniana	Chlorella sorokiniana	generated	tandem-repeat arrays	tandem_arrays/chlorella_sorokiniana.bed.gz	data/tandem_arrays/chlorella_sorokiniana.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+chlorella_sorokiniana	Chlorella sorokiniana	generated	tandem-repeat arrays	trash_arrays/chlorella_sorokiniana.bed.gz	data/trash_arrays/chlorella_sorokiniana.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 chlorella_sorokiniana	Chlorella sorokiniana	generated	centromere intervals	chlorella_sorokiniana.tsv	data/centromeres/chlorella_sorokiniana.tsv	CENH3 peak	profile; calls (folding, core share)
 chlorella_sorokiniana	Chlorella sorokiniana	generated	TEL→CEN profile	chlorella_sorokiniana.tsv	data/profiles/chlorella_sorokiniana.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 chlorella_sorokiniana	Chlorella sorokiniana	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = chlorella_sorokiniana; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 chlorella_sorokiniana	Chlorella sorokiniana	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
 luzula	Luzula sylvatica	fetched	assembly	GCA_946800325.1		lpLuzSylv1.1, Darwin Tree of Life	Fig. 2e; calls
-luzula	Luzula sylvatica	fetched	TE annotation	soft-masked repeats of the archived FASTA		no TE annotation on this assembly: lower-case (soft-masked) repeats stand in for transposons (proxy)	window tracks; calls (LTR term)
+luzula	Luzula sylvatica	fetched	TE annotation	soft-masked repeats of the archived FASTA		lower-case (soft-masked) repeats stand in for transposons (proxy)	window tracks
+luzula	Luzula sylvatica	fetched	TE annotation	EDTA, DToL centromere atlas	https://doi.org/10.5281/zenodo.24087910	EDTA of the same assembly (lpLuzSylv1.1), from the atlas compact tables (compact/lpLuzSylv1.1/te.parquet)	calls (LTR term)
 luzula	Luzula sylvatica	fetched	proteins	IRGSP-1.0 (O. sativa) proteins, Ensembl Plants 57	http://ftp.ensemblgenomes.org/pub/plants/release-57/fasta/oryza_sativa/pep/	gene models made with miniprot	Fig. 2e; calls
 luzula	Luzula sylvatica	fetched	CENH3 ChIP-seq	SRR29833401			Fig. 2e
 luzula	Luzula sylvatica	fetched	H3K9me2 ChIP-seq	SRR29833399			Fig. 2e
-luzula	Luzula sylvatica	generated	tandem-repeat arrays	luzula.bed.gz	data/tandem_arrays/luzula.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+luzula	Luzula sylvatica	generated	tandem-repeat arrays	tandem_arrays/luzula.bed.gz	data/tandem_arrays/luzula.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	array-centred profile (Fig. 2e)
+luzula	Luzula sylvatica	generated	tandem-repeat arrays	trash_arrays/luzula.bed.gz	data/trash_arrays/luzula.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats; from the DToL centromere-atlas TRASH run of this assembly	calls
 luzula	Luzula sylvatica	generated	window tracks		data/supporting/luzula/	100-kb windows: satellite, gene and TE cover, CENH3, H3K9me2	Fig. 2e
 luzula	Luzula sylvatica	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = luzula; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 luzula	Luzula sylvatica	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
@@ -154,7 +169,8 @@ afimbriata	Aristolochia fimbriata	fetched	assembly	AfiT2T	https://doi.org/10.608
 afimbriata	Aristolochia fimbriata	fetched	gene annotation	AfiT2T gene models	https://doi.org/10.6084/m9.figshare.29045354.v1	Figshare	profile; calls
 afimbriata	Aristolochia fimbriata	fetched	TE annotation	AfiT2T EDTA		obtained from the authors	profile; calls (LTR term)
 afimbriata	Aristolochia fimbriata	fetched	centromere coordinates	Table S3	https://doi.org/10.1186/s13059-026-04014-0	Genome Biology 2026 supplement	centromere
-afimbriata	Aristolochia fimbriata	generated	tandem-repeat arrays	afimbriata.bed.gz	data/tandem_arrays/afimbriata.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+afimbriata	Aristolochia fimbriata	generated	tandem-repeat arrays	tandem_arrays/afimbriata.bed.gz	data/tandem_arrays/afimbriata.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+afimbriata	Aristolochia fimbriata	generated	tandem-repeat arrays	trash_arrays/afimbriata.bed.gz	data/trash_arrays/afimbriata.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 afimbriata	Aristolochia fimbriata	generated	centromere intervals	afimbriata.tsv	data/centromeres/afimbriata.tsv	published	profile; calls (folding, core share)
 afimbriata	Aristolochia fimbriata	generated	TEL→CEN profile	afimbriata.tsv	data/profiles/afimbriata.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 afimbriata	Aristolochia fimbriata	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = afimbriata; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
@@ -176,7 +192,8 @@ bdistachyon	Brachypodium distachyon	fetched	TE annotation	soft-masked repeats of
 bdistachyon	Brachypodium distachyon	fetched	proteins	Bd v3.0 proteins, Ensembl Plants	http://ftp.ensemblgenomes.org/pub/plants/release-60/fasta/brachypodium_distachyon/pep/	gene models made with miniprot	profile; calls
 bdistachyon	Brachypodium distachyon	fetched	H3K27me3 ChIP-seq	SRR5145022,SRR5145023,SRR5145024			profile
 bdistachyon	Brachypodium distachyon	fetched	DNA methylation (PBAT)	SRR1972495			profile
-bdistachyon	Brachypodium distachyon	generated	tandem-repeat arrays	bdistachyon.bed.gz	data/tandem_arrays/bdistachyon.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+bdistachyon	Brachypodium distachyon	generated	tandem-repeat arrays	tandem_arrays/bdistachyon.bed.gz	data/tandem_arrays/bdistachyon.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+bdistachyon	Brachypodium distachyon	generated	tandem-repeat arrays	trash_arrays/bdistachyon.bed.gz	data/trash_arrays/bdistachyon.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 bdistachyon	Brachypodium distachyon	generated	centromere intervals	bdistachyon.tsv	data/centromeres/bdistachyon.tsv	CentBd satellite peak	profile; calls (folding, core share)
 bdistachyon	Brachypodium distachyon	generated	TEL→CEN profile	bdistachyon.tsv	data/profiles/bdistachyon.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 bdistachyon	Brachypodium distachyon	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = bdistachyon; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
@@ -184,7 +201,8 @@ bdistachyon	Brachypodium distachyon	generated	summary	Table_S1.tsv	data/Table_S1
 zjujuba	Ziziphus jujuba	fetched	assembly	GCF_031755915.1		Dongzao T2T	profile; calls
 zjujuba	Ziziphus jujuba	fetched	TE annotation	soft-masked repeats of the archived FASTA		no TE annotation on this assembly: lower-case (soft-masked) repeats stand in for transposons (proxy)	profile; calls (LTR term)
 zjujuba	Ziziphus jujuba	fetched	gene annotation	GCF_031755915.1 RefSeq annotation			profile; calls
-zjujuba	Ziziphus jujuba	generated	tandem-repeat arrays	zjujuba.bed.gz	data/tandem_arrays/zjujuba.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+zjujuba	Ziziphus jujuba	generated	tandem-repeat arrays	tandem_arrays/zjujuba.bed.gz	data/tandem_arrays/zjujuba.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+zjujuba	Ziziphus jujuba	generated	tandem-repeat arrays	trash_arrays/zjujuba.bed.gz	data/trash_arrays/zjujuba.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 zjujuba	Ziziphus jujuba	generated	centromere intervals	zjujuba.tsv	data/centromeres/zjujuba.tsv	TE-rich, gene-poor peak (approximate)	profile; calls (folding, core share)
 zjujuba	Ziziphus jujuba	generated	TEL→CEN profile	zjujuba.tsv	data/profiles/zjujuba.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 zjujuba	Ziziphus jujuba	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = zjujuba; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1

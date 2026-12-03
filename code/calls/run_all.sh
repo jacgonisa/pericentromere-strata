@@ -7,7 +7,10 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"; cd "$ROOT"
 P=code/calls
 MAPPER_DIR="${MAPPER_DIR:-$ROOT/external/pericentromere_mapper}"; export MAPPER_DIR
 
-# 0. no-plot copies of the mapper (per-chromosome PDF loops skipped: same calls, ~10x faster), and a
+# 0a. TE inputs from classified annotations (the genomes whose --te in species.tsv is scratch/<sp>/te_edta.gff3.gz)
+python3 $P/te_gff.py $(awk -F'\t' '$2 ~ /te_edta\.gff3\.gz$/ {print $1}' $P/species.tsv)
+
+# 0b. no-plot copies of the mapper (per-chromosome PDF loops skipped: same calls, ~10x faster), and a
 #    copy that also writes the per-window scores (Fig. 1d)
 for s in 55_map_centromeric_regions_v2 55_map_centromeric_regions_cli; do
   [ -f "$MAPPER_DIR/$s.R" ] || { echo "mapper not found in $MAPPER_DIR"; exit 1; }
