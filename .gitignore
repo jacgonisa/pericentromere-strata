@@ -8,6 +8,7 @@ figures/figure*/Fig?.svg
 *.fa
 *.fasta
 *.fa.gz
+!data/te_annotations/*.TElib.fa.gz
 *.fai
 *.bam
 *.bai
