@@ -8,7 +8,7 @@ included here.
 | File | What it does |
 |---|---|
 | `species.tsv` | per-genome settings: transposon source, centromeric satellite and its period band, mode (`sat`, `te`, `holo`), extra `prep.py` arguments (the tandem arrays to use) |
-| `prep.py` | converts a genome's windows and genes (from `code/tracks/`), transposons and tandem arrays into the mapper's four inputs. Tandem arrays: TRASH (`data/trash_arrays/`, `code/annotation/`); FasTAN (`data/tandem_arrays/`) for *Triticum aestivum* and *Anthoceros agrestis* |
+| `prep.py` | converts a genome's windows (from `code/tracks/`), genes (Helixer gene spans, `data/gene_spans/`, via `--genes` in `species.tsv`; *Rosa canina* and *Anthoceros agrestis*: the published models from `code/tracks/`), transposons and tandem arrays into the mapper's four inputs. Tandem arrays: TRASH (`data/trash_arrays/`, `code/annotation/`); FasTAN (`data/tandem_arrays/`) for *Triticum aestivum* and *Anthoceros agrestis* |
 | `te_gff.py` | classified TE annotations (EDTA runs in `data/te_annotations/`; the *Rosa canina* and *Luzula sylvatica* sources in its header) -> `scratch/<sp>/te_edta.gff3.gz`, one row per element |
 | `run_species.sh`, `run_mapper.sh` | run both mapper versions for one genome into `results/pericen/<sp>/` |
 | `run_all.sh` | everything: all 19 genomes, the per-window scores of Fig. 1d, the all-TE-as-LTR check, then the tables |

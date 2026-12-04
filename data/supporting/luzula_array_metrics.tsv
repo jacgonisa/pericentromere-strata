@@ -4,8 +4,8 @@ array_half_width_Mb_mean	0.1501
 array_half_width_Mb_median	0.1
 array_windows	894
 genome_windows	4311
-gene_mean_in_arrays	0.008104
-gene_mean_ge300kb_from_arrays	0.1886
+gene_mean_in_arrays	0.01365
+gene_mean_ge300kb_from_arrays	0.2036
 te_mean_in_arrays	0.07912
 te_mean_ge300kb_from_arrays	0.4402
 cenh3_mean_in_arrays	284.7

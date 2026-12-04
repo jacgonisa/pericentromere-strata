@@ -121,7 +121,10 @@ a { color:#283593; }
       <p>Tandem arrays are from TRASH 2.7.2 (FasTAN for <i>Triticum aestivum</i> and <i>Anthoceros agrestis</i>); the
       centromeric satellite is each species' dominant monomer band, in arrays ≥ 10 kb (≥ 1 kb for <i>Luzula</i>).
       Where the assembly has no classified TE annotation, soft-masked repeats minus tandem arrays stand in for LTR
-      retrotransposons (pale squares in the TEs column).</p>
+      retrotransposons (pale squares in the TEs column). Genes are Helixer 0.3.6 models made for this study, so that
+      every genome is annotated the same way (<i>Luzula</i>: the Helixer models of the Darwin Tree of Life centromere
+      atlas), except <i>Rosa canina</i> (the S27 authors' models) and <i>Anthoceros agrestis</i> (the published
+      models); the published annotations of the other genomes are kept for comparison.</p>
       <p>Profiles: every chromosome arm is oriented from telomere to centromere, cut into 100 bins and averaged over
       arms; each feature is scaled to its 99th percentile and smoothed over 7 bins, as in Fig. 2. The satellite lines
       of the profiles and the core satellite share use FasTAN arrays. Methods S1 of the paper has the details.</p>
@@ -143,7 +146,7 @@ const NEWICK = "((Chlorella_sorokiniana,Chlamydomonas_reinhardtii)Chlorophytes,(
 const CLADE = { Chlorophytes:"#00897B", Bryophytes:"#6B8E23", Magnoliid:"#B7791F", Eudicots:"#C2410C", Monocots:"#2563EB" };
 const COLS = [   // matrix columns: label, test on a dataset row, colour
   ["Assembly",     r => r.kind==="fetched" && r.type==="assembly", "#455a64"],
-  ["Genes",        r => r.kind==="fetched" && /gene annotation|proteins/.test(r.type), "#1b9e77"],
+  ["Genes",        r => /gene annotation|proteins/.test(r.type), "#1b9e77"],
   ["TEs",          r => r.type==="TE annotation", "#377eb8"],
   ["CENH3",        r => /CENH3|input/.test(r.type), "#000000"],
   ["H3K9me",       r => /H3K9me/.test(r.type), "#d95f02"],

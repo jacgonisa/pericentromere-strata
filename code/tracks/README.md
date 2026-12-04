@@ -44,6 +44,7 @@ Caution: `run_species.sh` and `compute_tracks.sh` overwrite `data/centromeres/<s
   - `softmask_windows.py`: per-window lowercase fraction.
   - `refold.sh <sp>`: re-fold all `.bed` tracks present.
   - `te_track.sh <sp>`: TE line from the EDTA annotation made here (`code/calls/te_gff.py` → `scratch/<sp>/te_edta.gff3.gz`, the file the calls read), swapped into an existing `data/profiles/<sp>.tsv` (Chlorella 2026-12-03, *A. lyrata* 2026-12-04).
+  - `gene_track.sh <sp>`: gene line from the Helixer gene spans that the calls read (`data/gene_spans/<sp>.helixer.bed.gz`, `code/annotation/helixer.sh`), swapped into an existing `data/profiles/<sp>.tsv`. Since 2026-12-04 every profile on the calls' assembly has its gene line from Helixer (all but potato, *Rosa canina* and *Anthoceros agrestis*); the gene steps in the table below made the earlier lines, from the published models.
 - **Assembly upgrades and species builders:**
   - `upgrade_t2t.sh <sp> <ACC> <window>`: NCBI T2T assembly, windowmasker, Liftoff from the older Ensembl annotation, FasTAN with an automatic satellite band.
   - `build_alyrata_mn47.sh`
@@ -94,5 +95,5 @@ Steps run in the order listed. "FasTAN" means `FasTAN -T8 genome.fa tan; tanbed 
 - **Brachypodium.** The earlier genomic columns (Bd21 v3.0 coordinates) and heterochromatin-peak centromeres (chr3 at 10 Mb instead of the CentBd array at 25 Mb) were replaced on 2026-12-02 by `rebuild_bdistachyon_t2t.sh`: every column is now on GCA_036872535.1 and the centromere is the CentBd peak.
 - **Approximate centromeres.** For *Z. jujuba*, *P. patens* and *M. polymorpha* the centromere intervals are the heterochromatin-peak call in `compute_tracks.sh` (`call_cen.py --frac 0.55 --smooth 5` on TE×(1−gene)), for potato De_hap2 the gene-density minimum and for *A. agrestis* the chromosome midpoint. Table S1 lists the source for every genome and Fig. 3b draws these five with open symbols. In *R. canina* the satellite peak locates the CANR4-type centromeres; on the ATHILA-type chromosomes it is approximate.
 - **Tomato chr1.** The CENH3-defined tomato chr1 centromere sits at the chromosome end (98.0–98.46 Mb of 98.46 Mb) *(by hand)*.
-- **Mixed window sizes.** In *A. thaliana* the genomic columns come from 50-kb windows and CENH3/mCG from 100-kb windows. The fold is per bin, so only the resolution differs.
+- **Mixed window sizes.** In *A. thaliana* the genomic columns come from 50-kb windows and CENH3/mCG from 100-kb windows. The fold is per bin, so only the resolution differs. Its Helixer gene line was made on 50-kb windows too (`WINDOWS=` of `gene_track.sh`).
 - **Satellite definition.** The satellite column is a period-band coverage in some species (athaliana, alyrata, brapa, osativa, oaustraliensis, zmays, taestivum, rcanina, afimbriata) and all-period FasTAN coverage (all arrays, or arrays ≥10 kb) in others (ppatens, mpolymorpha, chlorella, luzula, potato De_hap2).
