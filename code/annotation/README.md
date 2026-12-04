@@ -15,5 +15,6 @@ TRASH ran for 16 genomes here; *Luzula sylvatica* uses the atlas TRASH run of th
 aestivum* and *Anthoceros agrestis* still use FasTAN arrays (`data/tandem_arrays/`). EDTA has finished for
 *Chlorella sorokiniana* and *Arabidopsis lyrata*; annotations for the genomes that still use soft-masked repeats (`code/calls/species.tsv`)
 are added as their runs finish. Helixer ran for 16 genomes here; *Luzula sylvatica* uses the atlas Helixer run of the
-same assembly, *Rosa canina* the S27 authors' gene models and *Anthoceros agrestis* the published ones (no FASTA).
+same assembly, *Rosa canina* the S27 authors' gene models and *Anthoceros agrestis* the published ones: its Helixer run (2026-12-04) missed most of the heterochromatic
+(H3K9me1) and silent gene clusters of Hisanaga et al. (2023), so it is not used.
 Until 2026-12-04 the calls used the published gene models (`datasets.tsv`); Methods S1 compares the two.

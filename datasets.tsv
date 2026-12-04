@@ -189,7 +189,7 @@ afimbriata	Aristolochia fimbriata	generated	centromere intervals	afimbriata.tsv	
 afimbriata	Aristolochia fimbriata	generated	TEL→CEN profile	afimbriata.tsv	data/profiles/afimbriata.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 afimbriata	Aristolochia fimbriata	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = afimbriata; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 afimbriata	Aristolochia fimbriata	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
-anthoceros_agrestis	Anthoceros agrestis	fetched	assembly	AagrOXFv2	https://doi.org/10.1111/nph.19311	coordinates only (Hisanaga et al. 2023, New Phytologist)	profile; calls
+anthoceros_agrestis	Anthoceros agrestis	fetched	assembly	AagrOXFv2	https://hornwortbase.org/ftp/Anthoceros_agrestis_Oxford/v1.0/	HornwortBase Anthoceros_agrestis_Oxford v1.0 (the assembly of Hisanaga et al. 2023, New Phytologist)	profile; calls
 anthoceros_agrestis	Anthoceros agrestis	fetched	gene annotation	Dataset S3	https://doi.org/10.1111/nph.19311	supplement	profile; calls
 anthoceros_agrestis	Anthoceros agrestis	fetched	TE annotation	Dataset S1	https://doi.org/10.1111/nph.19311	supplement	profile; calls (LTR term)
 anthoceros_agrestis	Anthoceros agrestis	fetched	DNA methylation (processed)	GSM6758107,GSM6758108		GEO GSE218880	profile
