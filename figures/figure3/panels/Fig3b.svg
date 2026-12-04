@@ -52,7 +52,7 @@
 <circle cx='314.38' cy='150.52' r='3.06' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
 <circle cx='224.51' cy='91.42' r='2.42' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
 <circle cx='371.08' cy='104.98' r='2.79' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
-<circle cx='346.04' cy='162.22' r='3.11' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
+<circle cx='356.09' cy='162.22' r='3.25' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
 <circle cx='124.81' cy='167.62' r='1.51' style='stroke-width: 0.53; stroke: #6B8E23; stroke-opacity: 0.90;' />
 <circle cx='89.67' cy='166.75' r='1.88' style='stroke-width: 0.53; stroke: #6B8E23; stroke-opacity: 0.90;' />
 <circle cx='88.64' cy='167.62' r='1.12' style='stroke-width: 0.53; stroke: none; fill: #00897B; fill-opacity: 0.90;' />
@@ -83,7 +83,7 @@
 <line x1='286.71' y1='162.85' x2='316.01' y2='163.35' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='299.60' y1='153.80' x2='323.40' y2='155.76' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='321.08' y1='175.08' x2='355.96' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
-<line x1='361.89' y1='155.39' x2='346.04' y2='162.22' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
+<line x1='361.89' y1='155.39' x2='356.09' y2='162.22' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <text x='44.01' y='176.82' style='font-size: 6.00px; font-style: italic;fill: #00897B; font-family: "Liberation Sans";' textLength='38.27px' lengthAdjust='spacingAndGlyphs'>C. sorokiniana</text>
 <text x='84.81' y='137.92' style='font-size: 6.00px; font-style: italic;fill: #00897B; font-family: "Liberation Sans";' textLength='33.92px' lengthAdjust='spacingAndGlyphs'>C. reinhardtii</text>
 <text x='44.01' y='145.07' style='font-size: 6.00px; font-style: italic;fill: #6B8E23; font-family: "Liberation Sans";' textLength='28.27px' lengthAdjust='spacingAndGlyphs'>A. agrestis</text>

@@ -14,7 +14,7 @@ are 1-based. Fractions run from 0 to 1. Where each file comes from is listed in 
 | `centromeres/<sp>.tsv` | `code/tracks/` | Centromere interval per chromosome (`chrom`, `cen_start`, `cen_end`); how each was placed is in Table S1 |
 | `trash_arrays/<sp>.bed.gz` | `code/annotation/trash.sh`, `trash_arrays.py` | TRASH 2.7.2 tandem-repeat arrays, all that the calls use, no header: chromosome, start, end, period (median repeat width, bp), TRASH class, number of repeats |
 | `gene_spans/<sp>.helixer.bed.gz` | `code/annotation/helixer.sh` | Helixer 0.3.6 gene spans (*Luzula*: the atlas Helixer run, see the script's header), no header: chromosome, start (0-based), end, gene ID, ., strand. The calls' gene term reads them for every genome except *Rosa canina* and *Anthoceros agrestis* (published models), and so do the profiles' gene lines (except potato, whose profile is on DM SolTub_3.0). The full gene models are on Zenodo with the paper |
-| `tandem_arrays/<sp>.bed.gz` | FasTAN + `tanbed` | FasTAN tandem-repeat arrays ≥ 1 kb, no header: chromosome, start, end, period (bp), identity × 1000. Used for the core satellite share, and for the calls of *Triticum aestivum* and *Anthoceros agrestis* (not run with TRASH) |
+| `tandem_arrays/<sp>.bed.gz` | FasTAN + `tanbed` | FasTAN tandem-repeat arrays ≥ 1 kb, no header: chromosome, start, end, period (bp), identity × 1000. Used for the core satellite share. *Anthoceros agrestis* has no tandem-repeat run: its file is one 1-kb placeholder row (the mapper needs at least one), so its repeats term is 0 |
 | `te_annotations/<sp>.EDTA.*` | `code/annotation/edta.sh` | EDTA 2.3.0 annotations made here for genomes without one: `TEanno.gff3.gz` (whole genome), `TEanno.sum`, `TElib.fa.gz` |
 
 `pericentromere_calls.tsv`
