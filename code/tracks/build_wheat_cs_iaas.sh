@@ -66,11 +66,14 @@ samtools faidx genome_hardcoords.fa
 chrom_count=$(cut -f1 genome_hardcoords.fa.fai | wc -l)
 [ "$chrom_count" -eq 21 ] || { echo "Expected 21 wheat chromosomes, found $chrom_count"; cut -f1 genome_hardcoords.fa.fai; exit 1; }
 
-if [ ! -s cs_iaas/genes.raw.gff3 ]; then
-  unzip -o -q "$ANN_ZIP" -d cs_iaas/annotation
-  gff=$(find cs_iaas/annotation -type f \( -name '*.gff' -o -name '*.gff3' -o -name '*.gtf' -o -name '*.gff.gz' -o -name '*.gff3.gz' -o -name '*.gtf.gz' \) | head -1)
-  [ -n "$gff" ] || { echo "No GFF/GTF found in $ANN_ZIP"; exit 1; }
-  zcat -f "$gff" > cs_iaas/genes.raw.gff3
+# Genes: the high-confidence set only (CS-IAAS_v1.1_HC.gff3). The archive also holds CS-IAAS_v1.1_LC.gff3
+# (low-confidence models, mostly TE-related fragments); until 2026-12-04 a 'find | head -1' here picked the LC file,
+# so the wheat gene track and calls used low-confidence genes only (bp Jaccard with HC 0.002).
+if [ ! -s cs_iaas/genes_HC.raw.gff3 ]; then
+  [ -s cs_iaas/annotation/CS-IAAS_v1.1_HC.gff3 ] || unzip -o -q "$ANN_ZIP" -d cs_iaas/annotation
+  gff=cs_iaas/annotation/CS-IAAS_v1.1_HC.gff3
+  [ -s "$gff" ] || { echo "No CS-IAAS_v1.1_HC.gff3 in $ANN_ZIP"; exit 1; }
+  cp "$gff" cs_iaas/genes_HC.raw.gff3
 fi
 
 awk -F'\t' 'BEGIN{OFS="\t"}
@@ -82,7 +85,7 @@ awk -F'\t' 'BEGIN{OFS="\t"}
     else if (match($1, /([1-7][ABD])/, m)) id = m[1]
     if (id != "") { $1 = id; print }
   }
-' cs_iaas/genes.raw.gff3 | gzip -c > genes.gff3.gz
+' cs_iaas/genes_HC.raw.gff3 | gzip -c > genes.gff3.gz
 rm -f genes.bed
 
 cp -f genome_hardcoords.fa genome.fa

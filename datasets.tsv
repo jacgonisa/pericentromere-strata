@@ -13,8 +13,8 @@ athaliana	Arabidopsis thaliana	generated	TEL→CEN profile	athaliana.tsv	data/pr
 athaliana	Arabidopsis thaliana	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = athaliana; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 athaliana	Arabidopsis thaliana	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
 alyrata	Arabidopsis lyrata	fetched	assembly	MN47 (MN47_23122021)		long-read assembly, obtained from the Novikova lab	profile; calls
-alyrata	Arabidopsis lyrata	generated	TE annotation	WindowMasker soft-mask, run here		no TE annotation on this assembly: WindowMasker repeats stand in for transposons (proxy)	profile; calls (LTR term)
 alyrata	Arabidopsis lyrata	fetched	gene annotation	A. lyrata v1.0, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/arabidopsis_lyrata/	transferred to MN47 with Liftoff	profile; calls
+alyrata	Arabidopsis lyrata	generated	TE annotation	EDTA 2.3.0, this study	data/te_annotations/alyrata.EDTA.TEanno.gff3.gz	EDTA 2.3.0 (--sensitive 0 --anno 1), whole genome; also .TEanno.sum and .TElib.fa.gz	profile; calls (LTR term)
 alyrata	Arabidopsis lyrata	generated	tandem-repeat arrays	tandem_arrays/alyrata.bed.gz	data/tandem_arrays/alyrata.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
 alyrata	Arabidopsis lyrata	generated	tandem-repeat arrays	trash_arrays/alyrata.bed.gz	data/trash_arrays/alyrata.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 alyrata	Arabidopsis lyrata	generated	centromere intervals	alyrata.tsv	data/centromeres/alyrata.tsv	satellite peak	profile; calls (folding, core share)
@@ -100,7 +100,7 @@ zmays_t2t	Zea mays	generated	TEL→CEN profile	zmays.tsv	data/profiles/zmays.tsv
 zmays_t2t	Zea mays	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = zmays_t2t; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 zmays_t2t	Zea mays	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
 taestivum	Triticum aestivum	fetched	assembly	CS-IAAS v1.1 (GCA_040256815.2)	https://doi.org/10.5281/zenodo.10716954	Chinese Spring T2T (Zenodo 10716954)	profile; calls
-taestivum	Triticum aestivum	fetched	gene annotation	CS-IAAS v1.1	https://doi.org/10.5281/zenodo.10716954		profile; calls
+taestivum	Triticum aestivum	fetched	gene annotation	CS-IAAS v1.1	https://doi.org/10.5281/zenodo.10716954	high-confidence gene models (CS-IAAS_v1.1_HC.gff3)	profile; calls
 taestivum	Triticum aestivum	fetched	TE annotation	CS-IAAS v1.1 TE annotation	https://doi.org/10.5281/zenodo.10716954		profile; calls (LTR term)
 taestivum	Triticum aestivum	fetched	centromere coordinates	Supplementary Table 18	https://doi.org/10.1038/s41588-025-02137-x	CENH3-defined (Liu et al. 2025, Nature Genetics)	centromere
 taestivum	Triticum aestivum	generated	tandem-repeat arrays	taestivum.bed.gz	data/tandem_arrays/taestivum.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share

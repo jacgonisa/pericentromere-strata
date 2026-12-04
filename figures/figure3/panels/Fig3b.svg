@@ -44,7 +44,7 @@
 <text x='147.10' y='185.88' text-anchor='end' style='font-size: 7.00px;fill: #475569; font-family: "Liberation Sans";' textLength='48.44px' lengthAdjust='spacingAndGlyphs'>Naked, TE core</text>
 <text x='383.37' y='185.88' text-anchor='end' style='font-size: 7.00px;fill: #475569; font-family: "Liberation Sans";' textLength='49.31px' lengthAdjust='spacingAndGlyphs'>Walled, TE core</text>
 <circle cx='188.73' cy='27.61' r='3.63' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
-<circle cx='278.12' cy='62.46' r='2.90' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
+<circle cx='286.84' cy='62.46' r='3.01' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
 <circle cx='233.23' cy='60.97' r='3.32' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
 <circle cx='316.01' cy='163.35' r='1.72' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
 <circle cx='323.40' cy='155.76' r='3.35' style='stroke-width: 0.53; stroke: #C2410C; stroke-opacity: 0.90;' />
@@ -52,7 +52,7 @@
 <circle cx='314.25' cy='150.52' r='3.09' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
 <circle cx='242.73' cy='91.42' r='2.42' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
 <circle cx='371.12' cy='104.98' r='2.79' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
-<circle cx='353.73' cy='162.22' r='3.25' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
+<circle cx='345.09' cy='162.22' r='3.22' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
 <circle cx='124.81' cy='167.62' r='1.51' style='stroke-width: 0.53; stroke: #6B8E23; stroke-opacity: 0.90;' />
 <circle cx='89.67' cy='166.75' r='1.85' style='stroke-width: 0.53; stroke: #6B8E23; stroke-opacity: 0.90;' />
 <circle cx='83.01' cy='167.62' r='1.12' style='stroke-width: 0.53; stroke: none; fill: #00897B; fill-opacity: 0.90;' />
@@ -62,15 +62,15 @@
 <circle cx='232.50' cy='102.54' r='2.67' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
 <circle cx='149.81' cy='160.90' r='1.49' style='stroke-width: 0.53; stroke: #C2410C; stroke-opacity: 0.90;' />
 <line x1='182.87' y1='30.92' x2='186.76' y2='28.73' style='stroke-width: 0.50; stroke: #737373;' />
-<line x1='276.86' y1='67.62' x2='277.76' y2='63.96' style='stroke-width: 0.50; stroke: #737373;' />
-<line x1='235.83' y1='55.70' x2='233.95' y2='59.51' style='stroke-width: 0.50; stroke: #737373;' />
+<line x1='285.67' y1='67.56' x2='286.50' y2='63.96' style='stroke-width: 0.50; stroke: #737373;' />
+<line x1='235.81' y1='55.75' x2='233.95' y2='59.51' style='stroke-width: 0.50; stroke: #737373;' />
 <line x1='243.11' y1='86.26' x2='242.84' y2='89.92' style='stroke-width: 0.50; stroke: #737373;' />
 <line x1='367.13' y1='104.87' x2='368.20' y2='104.90' style='stroke-width: 0.50; stroke: #737373;' />
 <line x1='329.28' y1='22.48' x2='329.28' y2='12.35' style='stroke-width: 0.50; stroke: #737373;' />
 <line x1='226.48' y1='105.96' x2='230.53' y2='103.65' style='stroke-width: 0.50; stroke: #737373;' />
 <text x='174.75' y='36.84' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #C2410C; font-family: "Liberation Sans";' textLength='28.25px' lengthAdjust='spacingAndGlyphs'>A. thaliana</text>
-<text x='264.09' y='71.72' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #C2410C; font-family: "Liberation Sans";' textLength='21.94px' lengthAdjust='spacingAndGlyphs'>A. lyrata</text>
-<text x='247.27' y='55.80' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #C2410C; font-family: "Liberation Sans";' textLength='19.28px' lengthAdjust='spacingAndGlyphs'>B. rapa</text>
+<text x='272.90' y='71.68' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #C2410C; font-family: "Liberation Sans";' textLength='21.94px' lengthAdjust='spacingAndGlyphs'>A. lyrata</text>
+<text x='247.25' y='55.85' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #C2410C; font-family: "Liberation Sans";' textLength='19.28px' lengthAdjust='spacingAndGlyphs'>B. rapa</text>
 <text x='256.71' y='86.26' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #2563EB; font-family: "Liberation Sans";' textLength='23.61px' lengthAdjust='spacingAndGlyphs'>O. sativa</text>
 <text x='354.69' y='106.92' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #2563EB; font-family: "Liberation Sans";' textLength='21.28px' lengthAdjust='spacingAndGlyphs'>Z. mays</text>
 <text x='329.28' y='28.40' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #B7791F; font-family: "Liberation Sans";' textLength='30.23px' lengthAdjust='spacingAndGlyphs'>A. fimbriata</text>
@@ -83,7 +83,7 @@
 <line x1='286.71' y1='162.85' x2='316.01' y2='163.35' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='299.60' y1='153.80' x2='323.40' y2='155.76' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='321.08' y1='175.08' x2='354.63' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
-<line x1='361.89' y1='155.39' x2='353.73' y2='162.22' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
+<line x1='361.89' y1='155.39' x2='345.09' y2='162.22' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <text x='44.01' y='176.82' style='font-size: 6.00px; font-style: italic;fill: #00897B; font-family: "Liberation Sans";' textLength='38.27px' lengthAdjust='spacingAndGlyphs'>C. sorokiniana</text>
 <text x='84.81' y='137.92' style='font-size: 6.00px; font-style: italic;fill: #00897B; font-family: "Liberation Sans";' textLength='33.92px' lengthAdjust='spacingAndGlyphs'>C. reinhardtii</text>
 <text x='44.01' y='145.07' style='font-size: 6.00px; font-style: italic;fill: #6B8E23; font-family: "Liberation Sans";' textLength='28.27px' lengthAdjust='spacingAndGlyphs'>A. agrestis</text>

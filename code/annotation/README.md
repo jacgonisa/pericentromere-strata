@@ -11,5 +11,5 @@ Both scripts read the per-genome folders that `code/tracks/` writes (`scratch/<s
 
 TRASH ran for 16 genomes here; *Luzula sylvatica* uses the atlas TRASH run of the same assembly. *Triticum
 aestivum* and *Anthoceros agrestis* still use FasTAN arrays (`data/tandem_arrays/`). EDTA has finished for
-*Chlorella sorokiniana*; annotations for the genomes that still use soft-masked repeats (`code/calls/species.tsv`)
+*Chlorella sorokiniana* and *Arabidopsis lyrata*; annotations for the genomes that still use soft-masked repeats (`code/calls/species.tsv`)
 are added as their runs finish.
