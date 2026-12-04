@@ -112,7 +112,8 @@ taestivum	Triticum aestivum	fetched	gene annotation	CS-IAAS v1.1	https://doi.org
 taestivum	Triticum aestivum	fetched	TE annotation	CS-IAAS v1.1 TE annotation	https://doi.org/10.5281/zenodo.10716954		profile; calls (LTR term)
 taestivum	Triticum aestivum	fetched	centromere coordinates	Supplementary Table 18	https://doi.org/10.1038/s41588-025-02137-x	CENH3-defined (Liu et al. 2025, Nature Genetics)	centromere
 taestivum	Triticum aestivum	generated	gene annotation	Helixer 0.3.6, this study	data/gene_spans/taestivum.helixer.bed.gz	gene spans of Helixer 0.3.6 gene models (land_plant model, whole genome); full GFF3 on Zenodo with the paper	profile; calls (gene term)
-taestivum	Triticum aestivum	generated	tandem-repeat arrays	taestivum.bed.gz	data/tandem_arrays/taestivum.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+taestivum	Triticum aestivum	generated	tandem-repeat arrays	tandem_arrays/taestivum.bed.gz	data/tandem_arrays/taestivum.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
+taestivum	Triticum aestivum	generated	tandem-repeat arrays	trash_arrays/taestivum.bed.gz	data/trash_arrays/taestivum.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 taestivum	Triticum aestivum	generated	centromere intervals	taestivum.tsv	data/centromeres/taestivum.tsv	published (CENH3)	profile; calls (folding, core share)
 taestivum	Triticum aestivum	generated	TEL→CEN profile	taestivum.tsv	data/profiles/taestivum.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 taestivum	Triticum aestivum	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = taestivum; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
@@ -134,6 +135,7 @@ mpolymorpha	Marchantia polymorpha	fetched	TE annotation	Ensembl soft-mask (Repea
 mpolymorpha	Marchantia polymorpha	fetched	gene annotation	MpTak1 v7.1, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/marchantia_polymorpha/		check of the Helixer models (Methods S1)
 mpolymorpha	Marchantia polymorpha	fetched	H3K27me3 ChIP-seq	SRR34473238			profile
 mpolymorpha	Marchantia polymorpha	fetched	H3K9me1 ChIP-seq	not recorded		processed log2 ChIP/H3 tracks, two replicates; accession to be added	profile
+mpolymorpha	Marchantia polymorpha	generated	TE annotation	EDTA 2.3.0, this study	data/te_annotations/mpolymorpha.EDTA.TEanno.gff3.gz	EDTA 2.3.0 (--sensitive 0 --anno 1), whole genome; also .TEanno.sum and .TElib.fa.gz	not used yet (the calls take the soft-masked fraction)
 mpolymorpha	Marchantia polymorpha	generated	gene annotation	Helixer 0.3.6, this study	data/gene_spans/mpolymorpha.helixer.bed.gz	gene spans of Helixer 0.3.6 gene models (land_plant model, whole genome); full GFF3 on Zenodo with the paper	profile; calls (gene term)
 mpolymorpha	Marchantia polymorpha	generated	tandem-repeat arrays	tandem_arrays/mpolymorpha.bed.gz	data/tandem_arrays/mpolymorpha.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
 mpolymorpha	Marchantia polymorpha	generated	tandem-repeat arrays	trash_arrays/mpolymorpha.bed.gz	data/trash_arrays/mpolymorpha.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
@@ -148,6 +150,7 @@ creinhardtii	Chlamydomonas reinhardtii	fetched	TE annotation	CC-4532 v6.1 Repeat
 creinhardtii	Chlamydomonas reinhardtii	fetched	CENH3 ChIP-seq	SRR27422943,SRR27422946,SRR27422947		PRJNA1060758	profile; centromere
 creinhardtii	Chlamydomonas reinhardtii	fetched	H3K4me3 ChIP-seq	SRR28927281,SRR28927282			profile
 creinhardtii	Chlamydomonas reinhardtii	fetched	DNA methylation (WGBS)	SRR5487335			profile
+creinhardtii	Chlamydomonas reinhardtii	generated	TE annotation	EDTA 2.3.0, this study	data/te_annotations/creinhardtii.EDTA.TEanno.gff3.gz	EDTA 2.3.0 (--sensitive 0 --anno 1), whole genome; also .TEanno.sum and .TElib.fa.gz	not used yet (the calls take the soft-masked fraction)
 creinhardtii	Chlamydomonas reinhardtii	generated	gene annotation	Helixer 0.3.6, this study	data/gene_spans/creinhardtii.helixer.bed.gz	gene spans of Helixer 0.3.6 gene models (land_plant model, whole genome); full GFF3 on Zenodo with the paper	profile; calls (gene term)
 creinhardtii	Chlamydomonas reinhardtii	generated	tandem-repeat arrays	tandem_arrays/creinhardtii.bed.gz	data/tandem_arrays/creinhardtii.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
 creinhardtii	Chlamydomonas reinhardtii	generated	tandem-repeat arrays	trash_arrays/creinhardtii.bed.gz	data/trash_arrays/creinhardtii.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
@@ -196,7 +199,7 @@ anthoceros_agrestis	Anthoceros agrestis	fetched	DNA methylation (processed)	GSM6
 anthoceros_agrestis	Anthoceros agrestis	fetched	H3K9me1 ChIP-seq (processed)	GSM6758111,GSM6758115		GEO GSE218880	profile
 anthoceros_agrestis	Anthoceros agrestis	fetched	H3K27me3 ChIP-seq (processed)	GSM6758121,GSM6758126		GEO GSE218880	profile
 anthoceros_agrestis	Anthoceros agrestis	fetched	H3K4me3 ChIP-seq (processed)	GSM6758119,GSM6758124		GEO GSE218880	profile
-anthoceros_agrestis	Anthoceros agrestis	generated	tandem-repeat arrays	anthoceros_agrestis.bed.gz	data/tandem_arrays/anthoceros_agrestis.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	calls; core satellite share
+anthoceros_agrestis	Anthoceros agrestis	generated	tandem-repeat arrays	anthoceros_agrestis.bed.gz	data/tandem_arrays/anthoceros_agrestis.bed.gz	placeholder: one 1-kb row (no tandem-repeat run; the mapper needs at least one row)	calls (repeats term 0)
 anthoceros_agrestis	Anthoceros agrestis	generated	centromere intervals	anthoceros_agrestis.tsv	data/centromeres/anthoceros_agrestis.tsv	chromosome midpoint (approximate)	profile; calls (folding, core share)
 anthoceros_agrestis	Anthoceros agrestis	generated	TEL→CEN profile	anthoceros_agrestis.tsv	data/profiles/anthoceros_agrestis.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 anthoceros_agrestis	Anthoceros agrestis	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = anthoceros_agrestis; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1

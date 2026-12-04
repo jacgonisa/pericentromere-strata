@@ -11,10 +11,11 @@ models for every genome, so that all are annotated the same way. The scripts rea
 | `helixer.sh` | Helixer 0.3.6 (`land_plant` model) on the chromosomes of the calls -> the full models (on Zenodo with the paper) and `data/gene_spans/<sp>.helixer.bed.gz`, the `--genes` input of `code/calls/prep.py` |
 | `edta.sh` | EDTA 2.3.0 (bioconda container) on the chromosomes of the calls -> `data/te_annotations/<sp>.EDTA.*`; then `code/calls/te_gff.py` makes the mapper's TE input. The header lists the two fixes the container needs |
 
-TRASH ran for 16 genomes here; *Luzula sylvatica* uses the atlas TRASH run of the same assembly. *Triticum
-aestivum* and *Anthoceros agrestis* still use FasTAN arrays (`data/tandem_arrays/`). EDTA has finished for
-*Chlorella sorokiniana* and *Arabidopsis lyrata*; annotations for the genomes that still use soft-masked repeats (`code/calls/species.tsv`)
-are added as their runs finish. Helixer ran for 16 genomes here; *Luzula sylvatica* uses the atlas Helixer run of the
+TRASH ran for 17 genomes here (*Triticum aestivum* last, 2026-12-04); *Luzula sylvatica* uses the atlas TRASH run of
+the same assembly. *Anthoceros agrestis* has no tandem-repeat run (one placeholder row in `data/tandem_arrays/`). EDTA has
+finished for *Chlorella sorokiniana* and *Arabidopsis lyrata* (used by the calls) and for *Chlamydomonas reinhardtii* and
+*Marchantia polymorpha* (published, not yet used: their calls still take soft-masked repeats, `code/calls/species.tsv`);
+the other genomes that use soft-masked repeats follow as their runs finish. Helixer ran for 16 genomes here; *Luzula sylvatica* uses the atlas Helixer run of the
 same assembly, *Rosa canina* the S27 authors' gene models and *Anthoceros agrestis* the published ones: its Helixer run (2026-12-04) missed most of the heterochromatic
 (H3K9me1) and silent gene clusters of Hisanaga et al. (2023), so it is not used.
 Until 2026-12-04 the calls used the published gene models (`datasets.tsv`); Methods S1 compares the two.
