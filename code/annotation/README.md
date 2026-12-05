@@ -13,8 +13,8 @@ models for every genome, so that all are annotated the same way. The scripts rea
 
 TRASH ran for 17 genomes here (*Triticum aestivum* last, 2026-12-04); *Luzula sylvatica* uses the atlas TRASH run of
 the same assembly. *Anthoceros agrestis* has no tandem-repeat run (one placeholder row in `data/tandem_arrays/`). EDTA has
-finished for *Chlorella sorokiniana* and *Arabidopsis lyrata* (used by the calls) and for *Chlamydomonas reinhardtii* and
-*Marchantia polymorpha* (published, not yet used: their calls still take soft-masked repeats, `code/calls/species.tsv`);
+finished for *Chlorella sorokiniana* and *Arabidopsis lyrata* (used by the calls) and for *Chlamydomonas reinhardtii*,
+*Marchantia polymorpha*, *Brachypodium distachyon* and *Oryza sativa* (published, not yet used: their calls still take soft-masked repeats, `code/calls/species.tsv`);
 the other genomes that use soft-masked repeats follow as their runs finish. Helixer ran for 16 genomes here; *Luzula sylvatica* uses the atlas Helixer run of the
 same assembly, *Rosa canina* the S27 authors' gene models and *Anthoceros agrestis* the published ones: its Helixer run (2026-12-04) missed most of the heterochromatic
 (H3K9me1) and silent gene clusters of Hisanaga et al. (2023), so it is not used.
