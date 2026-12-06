@@ -24,16 +24,13 @@ d <- key[m, on = "species"][!is.na(peri_frac_median) & !is.na(core_sat_share)]
 # abbreviated binomials (full names in Fig 3a) so labels fit the crowded naked corner
 d[, label := sub("^(\\w)\\w+ ", "\\1. ", label)]
 d[, clade := factor(clade, levels = names(clade_cols))]
-# How the centromere interval was defined (Table S1). Epigenetic: CENH3 ChIP-seq peaks, plus Brachypodium
-# (satellite peak checked against CENH3 ChIP-seq) and wheat (published CS-IAAS coordinates, from CENH3 ChIP-seq).
-# Genetic: centromeric-satellite peak, published repeat coordinates (Aristolochia) or CentroMiner arrays (Marchantia).
-# Approximate: TE-rich, gene-poor peak (jujube, Physcomitrium) or chromosome midpoint (Anthoceros): open symbols.
-epigenetic  <- c("stuberosum_t2t", "slycopersicum", "oaustraliensis", "creinhardtii", "chlorella_sorokiniana",
-                 "bdistachyon", "taestivum")
-approximate <- c("zjujuba", "ppatens", "anthoceros_agrestis")
-d[, cen_coords := factor(fcase(species %in% epigenetic, "epigenetic", species %in% approximate, "approximate",
-                               default = "genetic"),
-                         levels = c("epigenetic", "genetic", "approximate"))]
+# CENH3 data available (filled) or not (open) (Jacob, 2026-12-06: "keep it simple, just say CENH3 data available or
+# non available"): CENH3 ChIP-seq in this study's data, used to place or check the centromere (datasets.tsv; wheat:
+# published CS-IAAS coordinates from CENH3 ChIP-seq; Brachypodium: Bd21 CENH3 SRR12547028 checked against the satellite
+# peak). The three approximate genomes (jujube, Physcomitrium, Anthoceros) have none yet and are open.
+cenh3 <- c("athaliana", "rcanina", "stuberosum_t2t", "slycopersicum", "oaustraliensis", "osativa", "taestivum",
+           "bdistachyon", "creinhardtii", "chlorella_sorokiniana")
+d[, cen_coords := factor(fifelse(species %in% cenh3, "yes", "no"), levels = c("yes", "no"))]
 
 # quadrant split at 0.25 / 0.25 is a visual guide, not a threshold
 quad <- data.table(xmin = c(-0.02, 0.25, -0.02, 0.25), xmax = c(0.25, 0.8, 0.25, 0.8),
@@ -70,10 +67,8 @@ p <- ggplot(d, aes(peri_frac_median, core_sat_share)) +
                colour = "grey45", linewidth = lw(0.5), inherit.aes = FALSE) +
   geom_text(data = lab_lo, aes(lx, ly, label = label, colour = clade, hjust = hj), size = sz(6),
             family = FAMILY, fontface = "italic", show.legend = FALSE, inherit.aes = FALSE) +
-  scale_shape_manual(values = c(epigenetic = 16, genetic = 17, approximate = 1), name = "Centromere",
-                     labels = c(epigenetic = "epigenetically defined\n(CENH3 data available)",
-                                genetic = "genetically defined\n(satellite / repeat)", approximate = "approximate"),
-                     drop = FALSE) +
+  scale_shape_manual(values = c(yes = 16, no = 1), name = "CENH3 data",
+                     labels = c(yes = "available", no = "not available"), drop = FALSE) +
   scale_colour_manual(values = clade_cols, name = "Clade") +
   scale_size_continuous(range = c(0.8, 3.2), name = "Wall contrast (Cohen's d)", breaks = c(2, 3, 4)) +
   scale_x_continuous("Pericentromere breadth (median fraction of chromosome)",
@@ -82,7 +77,7 @@ p <- ggplot(d, aes(peri_frac_median, core_sat_share)) +
                      limits = c(-0.12, 1.02), expand = c(0, 0), breaks = seq(0, 1, 0.25)) +
   guides(colour = guide_legend(order = 1, override.aes = list(size = 2)),
          size = guide_legend(order = 2),
-         shape = guide_legend(order = 3, override.aes = list(size = 2), theme = theme(legend.key.height = unit(6.5, "mm")))) +
+         shape = guide_legend(order = 3, override.aes = list(size = 2))) +
   theme_nature(legend.position = "right") +
   theme(legend.key.size = unit(3, "mm"), legend.spacing.y = unit(1, "mm"),
         legend.box.just = "left", legend.margin = margin(0, 0, 0, 0))

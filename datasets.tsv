@@ -209,6 +209,7 @@ bdistachyon	Brachypodium distachyon	fetched	assembly	GCA_036872535.1		Bd21 T2T	p
 bdistachyon	Brachypodium distachyon	fetched	proteins	Bd v3.0 proteins, Ensembl Plants	http://ftp.ensemblgenomes.org/pub/plants/release-60/fasta/brachypodium_distachyon/pep/	gene models made with miniprot	check of the Helixer models (Methods S1)
 bdistachyon	Brachypodium distachyon	fetched	H3K27me3 ChIP-seq	SRR5145022,SRR5145023,SRR5145024			profile
 bdistachyon	Brachypodium distachyon	fetched	DNA methylation (PBAT)	SRR1972495			profile
+bdistachyon	Brachypodium distachyon	fetched	CENH3 ChIP-seq	SRR12547028	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA660260	Bd21 CENH3 ChIP mapped to the T2T assembly; agrees with the CentBd satellite peak	centromere check
 bdistachyon	Brachypodium distachyon	generated	TE annotation	EDTA 2.3.0, this study	data/te_annotations/bdistachyon.EDTA.TEanno.gff3.gz	EDTA 2.3.0 (--sensitive 0 --anno 1), whole genome; also .TEanno.sum and .TElib.fa.gz	profile; calls (LTR term)
 bdistachyon	Brachypodium distachyon	generated	gene annotation	Helixer 0.3.6, this study	data/gene_spans/bdistachyon.helixer.bed.gz	gene spans of Helixer 0.3.6 gene models (land_plant model, whole genome); full GFF3 on Zenodo with the paper	profile; calls (gene term)
 bdistachyon	Brachypodium distachyon	generated	tandem-repeat arrays	tandem_arrays/bdistachyon.bed.gz	data/tandem_arrays/bdistachyon.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
