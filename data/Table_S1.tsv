@@ -10,7 +10,7 @@ Oryza sativa	sat	centromeric-satellite peak	CentO:150-168	classified (EDTA)	12/1
 Zea mays	sat	centromeric-satellite peak	CentC:150-160	soft-mask proxy	10/10	0.77 (0.66-0.84)	2.46	0.17	0.39	0.27	0.34
 Triticum aestivum	te	published coordinates	-	RepeatMasker RL* classes	21/21	0.73 (0.67-0.78)	3.27	0.25	0.03	0.11	0.15
 Physcomitrium patens	te	TE-rich, gene-poor peak (approx.)	-	soft-mask proxy	27/27	0.19 (0.11-0.33)	1.27	0.62	0.0	0.21	0.46
-Marchantia polymorpha	te	TE-rich, gene-poor peak (approx.)	-	classified (EDTA)	8/8	0.08 (0.05-0.17)	1.66	0.85	0.01	0.07	0.42
+Marchantia polymorpha	te	181/165-bp satellite arrays (CentroMiner; Hi-C centromere clustering, low mCHG)	-	classified (EDTA)	8/8	0.08 (0.05-0.17)	1.66		0.0	0.07	0.42
 Chlamydomonas reinhardtii	te	CENH3 ChIP-seq peak	-	classified (EDTA), LTR + LINE	17/17	0.05 (0.05-0.09)	2.43	0.96	0.0	0.11	0.3
 Chlorella sorokiniana	te	CENH3 ChIP-seq peak	-	classified (EDTA)	12/12	0.06 (0.05-0.07)	2.26	0.94	0.0	0.16	0.3
 Luzula sylvatica	holo	none (holocentric)	Lusy1:120-128; Lusy2:170-178	classified (EDTA)	6/6	0.39 (0.36-0.41)				0.39	1.0
