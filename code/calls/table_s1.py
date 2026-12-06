@@ -22,7 +22,7 @@ SAT, CENH3, PUB = "centromeric-satellite peak", "CENH3 ChIP-seq peak", "publishe
 CEN_SOURCE = {
     "athaliana": SAT, "alyrata": SAT, "brapa": SAT, "osativa": SAT, "zmays_t2t": SAT, "bdistachyon": SAT + " (matches CENH3 ChIP-seq)",
     "rcanina": SAT + " (approx. on ATHILA-type chromosomes)",
-    "taestivum": PUB, "afimbriata": PUB,
+    "taestivum": PUB + " (CENH3 ChIP-seq; CS-IAAS, Nature Genetics 2025)", "afimbriata": PUB,
     "slycopersicum": CENH3, "oaustraliensis": CENH3, "creinhardtii": CENH3, "chlorella_sorokiniana": CENH3,
     "zjujuba": "TE-rich, gene-poor peak (approx.)", "ppatens": "TE-rich, gene-poor peak (approx.)",
     "mpolymorpha": "181/165-bp satellite arrays (CentroMiner; Hi-C centromere clustering, low mCHG)",
