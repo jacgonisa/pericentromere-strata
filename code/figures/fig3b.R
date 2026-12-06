@@ -27,7 +27,7 @@ d[, clade := factor(clade, levels = names(clade_cols))]
 # centromere intervals not from a satellite, CENH3 or a publication (Methods S1): open symbols.
 # Heterochromatin peak (jujube, Physcomitrium, Marchantia), gene-density minimum (potato),
 # scaffold midpoint (Anthoceros).
-approximate <- c("zjujuba", "ppatens", "mpolymorpha", "anthoceros_agrestis")   # potato: CENH3 since 2026-12-05
+approximate <- c("zjujuba", "ppatens", "anthoceros_agrestis")   # potato: CENH3 since 2026-12-05; Marchantia: CentroMiner since 2026-12-06
 d[, cen_coords := factor(fifelse(species %in% approximate, "approximate", "reliable"),
                          levels = c("reliable", "approximate"))]
 

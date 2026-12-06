@@ -169,7 +169,7 @@ const FEAT = [   // feature, label, colour, genomic (solid) or epigenomic (dashe
   ["H3K27me3", "H3K27me3", "#7570b3", 0], ["H3K4me3", "H3K4me3", "#e7298a", 0],
   ["mCG", "mCG", "#8c510a", 0], ["mCHG", "mCHG", "#bf812d", 0], ["mCHH", "mCHH", "#dfc27d", 0]];
 // centromere intervals not from a satellite, CENH3 or a publication: open symbols, as in Fig. 3b (code/figures/fig3b.R)
-const APPROX = new Set(["zjujuba", "ppatens", "mpolymorpha", "anthoceros_agrestis"]);   // potato: CENH3 since 2026-12-05
+const APPROX = new Set(["zjujuba", "ppatens", "anthoceros_agrestis"]);   // potato: CENH3 since 2026-12-05; Marchantia: CentroMiner since 2026-12-06
 const num = v => parseFloat(v), ok = v => Number.isFinite(parseFloat(v));
 const pct = v => ok(v) ? (100 * v).toFixed(v < 0.1 ? 1 : 0) + "%" : "–";
 const mb = v => (v / 1e6).toFixed(2);

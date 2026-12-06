@@ -25,7 +25,7 @@ CEN_SOURCE = {
     "taestivum": PUB, "afimbriata": PUB,
     "slycopersicum": CENH3, "oaustraliensis": CENH3, "creinhardtii": CENH3, "chlorella_sorokiniana": CENH3,
     "zjujuba": "TE-rich, gene-poor peak (approx.)", "ppatens": "TE-rich, gene-poor peak (approx.)",
-    "mpolymorpha": "TE-rich, gene-poor peak (approx.)",
+    "mpolymorpha": "181/165-bp satellite arrays (CentroMiner; Hi-C centromere clustering, low mCHG)",
     "stuberosum_t2t": CENH3 + " (HuaShu4 reads on Desiree hap2; 9 of 12 chromosomes, 1-3 have no peak)",
     "anthoceros_agrestis": "chromosome midpoint (approx.)", "luzula": "none (holocentric)",
 }
