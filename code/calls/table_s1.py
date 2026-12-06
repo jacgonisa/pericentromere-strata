@@ -20,12 +20,13 @@ LABEL = {
 # "approx." marks the genomes drawn with open symbols in Fig. 3b
 SAT, CENH3, PUB = "centromeric-satellite peak", "CENH3 ChIP-seq peak", "published coordinates"
 CEN_SOURCE = {
-    "athaliana": SAT, "alyrata": SAT, "brapa": SAT, "osativa": SAT, "zmays_t2t": SAT, "bdistachyon": SAT,
+    "athaliana": SAT, "alyrata": SAT, "brapa": SAT, "osativa": SAT, "zmays_t2t": SAT, "bdistachyon": SAT + " (matches CENH3 ChIP-seq)",
     "rcanina": SAT + " (approx. on ATHILA-type chromosomes)",
     "taestivum": PUB, "afimbriata": PUB,
     "slycopersicum": CENH3, "oaustraliensis": CENH3, "creinhardtii": CENH3, "chlorella_sorokiniana": CENH3,
     "zjujuba": "TE-rich, gene-poor peak (approx.)", "ppatens": "TE-rich, gene-poor peak (approx.)",
-    "mpolymorpha": "TE-rich, gene-poor peak (approx.)", "stuberosum_t2t": "gene-density minimum (approx.)",
+    "mpolymorpha": "TE-rich, gene-poor peak (approx.)",
+    "stuberosum_t2t": CENH3 + " (HuaShu4 reads on Desiree hap2; 9 of 12 chromosomes, 1-3 have no peak)",
     "anthoceros_agrestis": "chromosome midpoint (approx.)", "luzula": "none (holocentric)",
 }
 cfg = pd.read_csv(ROOT / "code/calls/species.tsv", sep="\t", usecols=range(5))
@@ -34,6 +35,7 @@ m = pd.read_csv(ROOT / "data/pericentromere_species_metrics.tsv", sep="\t")
 t = cfg.merge(s, left_on="sp", right_on="species", how="left").merge(
     m[["species", "x_peri_median", "core_sat_share"]], on="species", how="left")
 te = t.te.str.replace(r"^gff:.*\|Class=RL$", "RepeatMasker RL* classes", regex=True) \
+         .str.replace(r"^gff:.*\|classification=\(LTR\|LINE\)$", "classified (EDTA), LTR + LINE", regex=True) \
          .str.replace(r"^gff:.*", "classified (EDTA)", regex=True) \
          .str.replace("softmask", "soft-mask proxy").str.replace("none", "none")
 out = pd.DataFrame({
