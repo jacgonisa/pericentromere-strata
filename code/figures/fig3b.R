@@ -27,9 +27,9 @@ d[, clade := factor(clade, levels = names(clade_cols))]
 # CENH3 data available (filled) or not (open) (Jacob, 2026-12-06: "keep it simple, just say CENH3 data available or
 # non available"): CENH3 ChIP-seq in this study's data, used to place or check the centromere (datasets.tsv; wheat:
 # published CS-IAAS coordinates from CENH3 ChIP-seq; Brachypodium: Bd21 CENH3 SRR12547028 checked against the satellite
-# peak). The three approximate genomes (jujube, Physcomitrium, Anthoceros) have none yet and are open.
+# peak; jujube: Dongzao CENH3 ChIP-seq, GSA CRA037441, 2026-12-07). Physcomitrium and Anthoceros have none yet and are open.
 cenh3 <- c("athaliana", "rcanina", "stuberosum_t2t", "slycopersicum", "oaustraliensis", "osativa", "taestivum",
-           "bdistachyon", "creinhardtii", "chlorella_sorokiniana")
+           "bdistachyon", "creinhardtii", "chlorella_sorokiniana", "zjujuba")
 d[, cen_coords := factor(fifelse(species %in% cenh3, "yes", "no"), levels = c("yes", "no"))]
 
 # quadrant split at 0.25 / 0.25 is a visual guide, not a threshold

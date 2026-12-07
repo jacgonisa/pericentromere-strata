@@ -17,4 +17,4 @@ Luzula sylvatica	holo	none (holocentric)	Lusy1:120-128; Lusy2:170-178	classified
 Aristolochia fimbriata	sat	published coordinates	CEN34:30-38	classified (EDTA)	7/7	0.67 (0.66-0.69)	2.47	0.33	0.99	0.5	0.77
 Anthoceros agrestis	te	chromosome midpoint (approx.)	-	classified (EDTA)	6/6	0.06 (0.04-0.11)	2.07	0.37	0.0	0.05	0.64
 Brachypodium distachyon	sat	centromeric-satellite peak (matches CENH3 ChIP-seq)	CentBd:150-165	classified (EDTA)	5/5	0.49 (0.45-0.50)	2.16	0.5	0.41	0.16	0.35
-Ziziphus jujuba	te	TE-rich, gene-poor peak (approx.)	-	soft-mask proxy	12/12	0.20 (0.15-0.36)	1.35	0.35	0.04	0.12	0.28
+Ziziphus jujuba	te	CENH3 ChIP-seq peak (Dongzao reads, GSA CRA037441; 12 of 12 chromosomes)	-	soft-mask proxy	12/12	0.20 (0.15-0.36)	1.35	0.74	0.0	0.12	0.28
