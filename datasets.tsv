@@ -24,8 +24,8 @@ alyrata	Arabidopsis lyrata	generated	TEL→CEN profile	alyrata.tsv	data/profiles
 alyrata	Arabidopsis lyrata	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = alyrata; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 alyrata	Arabidopsis lyrata	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
 brapa	Brassica rapa	fetched	assembly	GCA_052186715.1		T2T	profile; calls
-brapa	Brassica rapa	generated	TE annotation	WindowMasker soft-mask, run here		no TE annotation on this assembly: WindowMasker repeats stand in for transposons (proxy)	profile; calls (LTR term)
 brapa	Brassica rapa	fetched	gene annotation	Brapa_1.0, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/brassica_rapa/	transferred with Liftoff	check of the Helixer models (Methods S1)
+brapa	Brassica rapa	generated	TE annotation	EDTA 2.3.0, this study	data/te_annotations/brapa.EDTA.TEanno.gff3.gz	EDTA 2.3.0 (--sensitive 0 --anno 1), whole genome; also .TEanno.sum and .TElib.fa.gz	profile; calls (LTR term)
 brapa	Brassica rapa	generated	gene annotation	Helixer 0.3.6, this study	data/gene_spans/brapa.helixer.bed.gz	gene spans of Helixer 0.3.6 gene models (land_plant model, whole genome); full GFF3 on Zenodo with the paper	profile; calls (gene term)
 brapa	Brassica rapa	generated	tandem-repeat arrays	tandem_arrays/brapa.bed.gz	data/tandem_arrays/brapa.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
 brapa	Brassica rapa	generated	tandem-repeat arrays	trash_arrays/brapa.bed.gz	data/trash_arrays/brapa.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
@@ -52,7 +52,7 @@ stuberosum_t2t	Solanum tuberosum	fetched	assembly	GCA_049996055.1		De_hap2 T2T h
 stuberosum_t2t	Solanum tuberosum	generated	tandem-repeat arrays	tandem_arrays/stuberosum_t2t.bed.gz	data/tandem_arrays/stuberosum_t2t.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
 stuberosum_t2t	Solanum tuberosum	generated	tandem-repeat arrays	trash_arrays/stuberosum_t2t.bed.gz	data/trash_arrays/stuberosum_t2t.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 stuberosum_t2t	Solanum tuberosum	generated	centromere intervals	stuberosum.tsv	data/centromeres/stuberosum.tsv	SolTub_3.0, heterochromatin peak (approximate); for the profile	profile
-stuberosum_t2t	Solanum tuberosum	fetched	CENH3 ChIP-seq	DRR1105411, DRR1105412 (input DRR1105413)		HuaShu4 CENH3 ChIP (PRJDB43612) mapped to De_hap2; places the centromeres of the calls	calls (folding, core share)
+stuberosum_t2t	Solanum tuberosum	fetched	CENH3 ChIP-seq	DRR1105411, DRR1105412 (input DRR1105413)		HuaShu4 CENH3 ChIP (PRJDB43612) mapped to De_hap2; places the centromeres of the calls; the profile's CENH3 line (ChIP over input, folded on De_hap2)	calls (folding, core share); profile
 stuberosum_t2t	Solanum tuberosum	generated	gene annotation	Helixer 0.3.6, this study	data/gene_spans/stuberosum_t2t.helixer.bed.gz	gene spans of Helixer 0.3.6 gene models (land_plant model, whole genome); full GFF3 on Zenodo with the paper	calls (gene term)
 stuberosum_t2t	Solanum tuberosum	generated	centromere intervals	stuberosum_t2t.tsv	data/centromeres/stuberosum_t2t.tsv	CENH3 ChIP-seq peak on De_hap2 (HuaShu4 reads, DRR1105411/12, input DRR1105413); chromosomes 4-12; 1-3 have no peak and are left out	calls (folding, core share)
 stuberosum_t2t	Solanum tuberosum	generated	TEL→CEN profile	stuberosum.tsv	data/profiles/stuberosum.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
@@ -209,7 +209,7 @@ bdistachyon	Brachypodium distachyon	fetched	assembly	GCA_036872535.1		Bd21 T2T	p
 bdistachyon	Brachypodium distachyon	fetched	proteins	Bd v3.0 proteins, Ensembl Plants	http://ftp.ensemblgenomes.org/pub/plants/release-60/fasta/brachypodium_distachyon/pep/	gene models made with miniprot	check of the Helixer models (Methods S1)
 bdistachyon	Brachypodium distachyon	fetched	H3K27me3 ChIP-seq	SRR5145022,SRR5145023,SRR5145024			profile
 bdistachyon	Brachypodium distachyon	fetched	DNA methylation (PBAT)	SRR1972495			profile
-bdistachyon	Brachypodium distachyon	fetched	CENH3 ChIP-seq	SRR12547028	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA660260	Bd21 CENH3 ChIP mapped to the T2T assembly; agrees with the CentBd satellite peak	centromere check
+bdistachyon	Brachypodium distachyon	fetched	CENH3 ChIP-seq	SRR12547028	https://www.ncbi.nlm.nih.gov/bioproject/PRJNA660260	Bd21 CENH3 ChIP mapped to the T2T assembly (input SRR12547034); agrees with the CentBd satellite peak; the profile's CENH3 line (ChIP over input)	centromere check; profile
 bdistachyon	Brachypodium distachyon	generated	TE annotation	EDTA 2.3.0, this study	data/te_annotations/bdistachyon.EDTA.TEanno.gff3.gz	EDTA 2.3.0 (--sensitive 0 --anno 1), whole genome; also .TEanno.sum and .TElib.fa.gz	profile; calls (LTR term)
 bdistachyon	Brachypodium distachyon	generated	gene annotation	Helixer 0.3.6, this study	data/gene_spans/bdistachyon.helixer.bed.gz	gene spans of Helixer 0.3.6 gene models (land_plant model, whole genome); full GFF3 on Zenodo with the paper	profile; calls (gene term)
 bdistachyon	Brachypodium distachyon	generated	tandem-repeat arrays	tandem_arrays/bdistachyon.bed.gz	data/tandem_arrays/bdistachyon.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share

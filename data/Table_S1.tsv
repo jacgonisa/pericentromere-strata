@@ -1,7 +1,7 @@
 Species	Mode	Centromere interval	Centromeric satellite (period band, bp)	LTR term	Chromosomes called	Breadth, median (IQR)	Contrast d, median	Folded boundary	Core satellite share	v1 breadth, median	v1-v2 Jaccard, median
 Arabidopsis thaliana	sat	centromeric-satellite peak	CEN178:170-186	classified (EDTA)	5/5	0.34 (0.33-0.35)	3.96	0.69	0.88	0.22	0.66
 Arabidopsis lyrata	sat	centromeric-satellite peak	CEN180:165-182	classified (EDTA)	8/8	0.57 (0.52-0.59)	2.71	0.5	0.66	0.31	0.57
-Brassica rapa	sat	centromeric-satellite peak	CentBr:170-182; CentBr:345-360	soft-mask proxy	10/10	0.45 (0.41-0.64)	3.39	0.43	0.67	0.27	0.81
+Brassica rapa	sat	centromeric-satellite peak	CentBr:170-182; CentBr:345-360	classified (EDTA)	10/10	0.46 (0.42-0.50)	3.4	0.45	0.67	0.31	0.81
 Rosa canina	sat+te	centromeric-satellite peak (approx. on ATHILA-type chromosomes)	CANR4:145-165	classified (EDTA)	28/28	0.64 (0.47-0.74)	1.38	0.33	0.03	0.04	0.07
 Solanum tuberosum	te	CENH3 ChIP-seq peak (HuaShu4 reads on Desiree hap2; 9 of 12 chromosomes, 1-3 have no peak)	-	soft-mask proxy	12/12	0.66 (0.60-0.68)	3.4	0.34	0.05	0.45	0.74
 Solanum lycopersicum	te	CENH3 ChIP-seq peak	-	soft-mask proxy	12/12	0.73 (0.67-0.76)	4.17	0.27	0.0	0.78	0.94
