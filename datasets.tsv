@@ -221,11 +221,11 @@ bdistachyon	Brachypodium distachyon	generated	summary	Table_S1.tsv	data/Table_S1
 zjujuba	Ziziphus jujuba	fetched	assembly	GCF_031755915.1		Dongzao T2T	profile; calls
 zjujuba	Ziziphus jujuba	fetched	TE annotation	soft-masked repeats of the archived FASTA		no TE annotation on this assembly: lower-case (soft-masked) repeats stand in for transposons (proxy)	profile; calls (LTR term)
 zjujuba	Ziziphus jujuba	fetched	gene annotation	GCF_031755915.1 RefSeq annotation			check of the Helixer models (Methods S1)
-zjujuba	Ziziphus jujuba	generated	gene annotation	Helixer 0.3.6, this study	data/gene_spans/zjujuba.helixer.bed.gz	gene spans of Helixer 0.3.6 gene models (land_plant model, whole genome); full GFF3 on Zenodo with the paper	profile; calls (gene term)
 zjujuba	Ziziphus jujuba	generated	tandem-repeat arrays	tandem_arrays/zjujuba.bed.gz	data/tandem_arrays/zjujuba.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
 zjujuba	Ziziphus jujuba	generated	tandem-repeat arrays	trash_arrays/zjujuba.bed.gz	data/trash_arrays/zjujuba.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
 zjujuba	Ziziphus jujuba	generated	centromere intervals	zjujuba.tsv	data/centromeres/zjujuba.tsv	CENH3 ChIP-seq peak (Dongzao reads, GSA CRA037441: ChIP CRR2653073, input CRR2653074); 12 of 12 chromosomes	profile; calls (folding, core share)
-zjujuba	Ziziphus jujuba	fetched	CENH3 ChIP-seq	CRR2653073 (input CRR2653074)		Dongzao CENH3 ChIP (NGDC PRJCA039671, GSA CRA037441) mapped to GCF_031755915.1; places the centromeres	profile; calls (folding, core share)
+zjujuba	Ziziphus jujuba	fetched	CENH3 ChIP-seq	CRR2653073 (input CRR2653074)		Dongzao CENH3 ChIP (NGDC PRJCA039671, GSA CRA037441) mapped to GCF_031755915.1; places the centromeres and gives the profile's CENH3 line (log2 ChIP/input CPM, floored at 0)	profile; calls (folding, core share)
+zjujuba	Ziziphus jujuba	generated	gene annotation	Helixer 0.3.6, this study	data/gene_spans/zjujuba.helixer.bed.gz	gene spans of Helixer 0.3.6 gene models (land_plant model, whole genome); full GFF3 on Zenodo with the paper	profile; calls (gene term)
 zjujuba	Ziziphus jujuba	generated	TEL→CEN profile	zjujuba.tsv	data/profiles/zjujuba.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 zjujuba	Ziziphus jujuba	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = zjujuba; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 zjujuba	Ziziphus jujuba	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
