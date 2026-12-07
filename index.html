@@ -171,7 +171,7 @@ const FEAT = [   // feature, label, colour, genomic (solid) or epigenomic (dashe
 // centromere intervals not from a satellite, CENH3 or a publication: open symbols, as in Fig. 3b (code/figures/fig3b.R)
 // CENH3 data available (filled) or not (open), as in Fig. 3b (code/figures/fig3b.R): CENH3 ChIP-seq in this study's
 // data, used to place or check the centromere
-const CENH3 = new Set(["athaliana", "rcanina", "stuberosum_t2t", "slycopersicum", "oaustraliensis", "osativa", "taestivum", "bdistachyon", "creinhardtii", "chlorella_sorokiniana"]);
+const CENH3 = new Set(["athaliana", "rcanina", "stuberosum_t2t", "slycopersicum", "oaustraliensis", "osativa", "taestivum", "bdistachyon", "creinhardtii", "chlorella_sorokiniana", "zjujuba"]);
 const num = v => parseFloat(v), ok = v => Number.isFinite(parseFloat(v));
 const pct = v => ok(v) ? (100 * v).toFixed(v < 0.1 ? 1 : 0) + "%" : "–";
 const mb = v => (v / 1e6).toFixed(2);
@@ -472,7 +472,7 @@ function drawCompass() {
     return `<svg width="${2 * r + 2}" height="${2 * r + 2}" style="vertical-align:middle"><circle cx="${r + 1}" cy="${r + 1}" r="${r}" fill="#90a4ae"/></svg> ${v.toFixed(1)}`; }).join(" &nbsp; ");
   host.append("div").attr("class", "note").html(`Point size shows wall contrast (Cohen's <i>d</i>, median over chromosomes): ${key}<br>x: median fraction of each chromosome inside the v2 pericentromere. y: share of each centromere interval covered by FasTAN
     tandem arrays ≥ 10 kb (median over chromosomes). Filled: CENH3 ChIP-seq data used to place or check the centromere;
-    open: no CENH3 data (including the three approximate centromere intervals). The same numbers as Fig. 3b
+    open: no CENH3 data (including the two approximate centromere intervals). The same numbers as Fig. 3b
     (<a href="${REPO}/blob/main/data/pericentromere_species_metrics.tsv" target="_blank">data/pericentromere_species_metrics.tsv</a>);
     the split at 0.25 is a visual guide, not a threshold. Click a point to open the species. <i>Luzula sylvatica</i> is
     holocentric, with no single wall to measure, so it is not placed.`);
