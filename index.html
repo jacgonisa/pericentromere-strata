@@ -171,7 +171,7 @@ const FEAT = [   // feature, label, colour, genomic (solid) or epigenomic (dashe
 // centromere intervals not from a satellite, CENH3 or a publication: open symbols, as in Fig. 3b (code/figures/fig3b.R)
 // CENH3 data available (filled) or not (open), as in Fig. 3b (code/figures/fig3b.R): CENH3 ChIP-seq in this study's
 // data, used to place or check the centromere
-const CENH3 = new Set(["athaliana", "rcanina", "stuberosum_t2t", "slycopersicum", "oaustraliensis", "osativa", "taestivum", "bdistachyon", "creinhardtii", "chlorella_sorokiniana", "zjujuba"]);
+const CENH3 = new Set(["athaliana", "rcanina", "stuberosum_t2t", "slycopersicum", "oaustraliensis", "osativa", "taestivum", "bdistachyon", "creinhardtii", "chlorella_sorokiniana", "zjujuba", "ppatens"]);
 const num = v => parseFloat(v), ok = v => Number.isFinite(parseFloat(v));
 const pct = v => ok(v) ? (100 * v).toFixed(v < 0.1 ? 1 : 0) + "%" : "–";
 const mb = v => (v / 1e6).toFixed(2);

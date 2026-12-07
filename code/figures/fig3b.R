@@ -29,7 +29,7 @@ d[, clade := factor(clade, levels = names(clade_cols))]
 # published CS-IAAS coordinates from CENH3 ChIP-seq; Brachypodium: Bd21 CENH3 SRR12547028 checked against the satellite
 # peak; jujube: Dongzao CENH3 ChIP-seq, GSA CRA037441, 2026-12-07). Physcomitrium and Anthoceros have none yet and are open.
 cenh3 <- c("athaliana", "rcanina", "stuberosum_t2t", "slycopersicum", "oaustraliensis", "osativa", "taestivum",
-           "bdistachyon", "creinhardtii", "chlorella_sorokiniana", "zjujuba")
+           "bdistachyon", "creinhardtii", "chlorella_sorokiniana", "zjujuba", "ppatens")
 d[, cen_coords := factor(fifelse(species %in% cenh3, "yes", "no"), levels = c("yes", "no"))]
 
 # quadrant split at 0.25 / 0.25 is a visual guide, not a threshold
