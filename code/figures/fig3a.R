@@ -97,29 +97,33 @@ files <- list.files("data/profiles", pattern = "\\.tsv$", full.names = TRUE)
 files <- files[!grepl("_perchrom\\.tsv$", basename(files))]
 d <- rbindlist(lapply(files, fread), use.names = TRUE, fill = TRUE)
 d <- d[species %in% species_key$species &
-       feature %in% c("gene", "TE", "satellite", "H3K9me1", "H3K9me2", "mCG", "mCHG") & x >= 0.025]
+       feature %in% c("gene", "TE", "satellite", "H3K9me1", "H3K9me2", "mCG", "mCHG", "CENH3") & x >= 0.025]
 d[, sc := quantile(value, 0.99, na.rm = TRUE), by = feature][sc <= 0 | is.na(sc), sc := 1]
 d[, rel0 := pmin(pmax(value / sc, 0), 1)]
+# CENH3 units differ between genomes (input-normalised log2 ratio or ChIP coverage), so each genome's CENH3 line is
+# drawn min-max scaled within that genome (the "relative" column of data/profiles/<sp>.tsv), as on the website
+d[feature == "CENH3", rel0 := pmin(pmax(relative, 0), 1)]
 setorder(d, species, feature, x)
 d[, rel := frollmean(rel0, 7, align = "center", na.rm = TRUE), by = .(species, feature)]
 d[is.na(rel), rel := rel0]
 w <- dcast(d, species + x ~ feature, value.var = "rel", fun.aggregate = mean)
-for (col in c("gene", "TE", "satellite", "H3K9me1", "H3K9me2", "mCG", "mCHG")) {
+for (col in c("gene", "TE", "satellite", "H3K9me1", "H3K9me2", "mCG", "mCHG", "CENH3")) {
   if (is.null(w[[col]])) w[[col]] <- 0
   set(w, which(is.na(w[[col]])), col, 0)
 }
 w[, methylation := pmax(mCG, mCHG)]; w[, h3k9 := pmax(H3K9me1, H3K9me2)]
 long <- melt(w, id.vars = c("species", "x"),
-             measure.vars = c("gene", "TE", "satellite", "methylation", "h3k9"),
+             measure.vars = c("gene", "TE", "satellite", "methylation", "h3k9", "CENH3"),
              variable.name = "feature", value.name = "rel")
 long <- long[!(feature %in% c("satellite", "methylation", "h3k9") & rel <= 0)]
 long <- long[!(feature == "TE" & !species %in% d[feature == "TE", unique(species)])]   # no TE annotation (Chlorella): no transposon line
+long <- long[!(feature == "CENH3" & !species %in% d[feature == "CENH3", unique(species)])]   # CENH3 line only where there are CENH3 reads
 long <- species_key[long, on = "species", nomatch = 0]
 long[, `:=`(px = PX0 + x * (PX1 - PX0), py = y + (rel - 0.5) * (BOX - 0.6))]
 feat_cols <- c(gene = "#1B9E77", TE = "#377EB8", satellite = "#E41A1C",
-               methylation = "#8C510A", h3k9 = "#D95F02")
+               methylation = "#8C510A", h3k9 = "#D95F02", CENH3 = "#000000")
 feat_labs <- c(gene = "Gene", TE = "Transposon", satellite = "Satellite",
-               methylation = "DNA methylation", h3k9 = "H3K9me")
+               methylation = "DNA methylation", h3k9 = "H3K9me", CENH3 = "CENH3")
 
 # ---- pericentromere calls (v2) --------------------------------------------------------------
 fix_sp <- function(x) ifelse(x == "stuberosum_t2t", "stuberosum", ifelse(x == "zmays_t2t", "zmays", x))
@@ -162,7 +166,7 @@ taxis <- data.table(x = (root_age - mya) / root_age * TREE_W, lab = mya)
 y_ax <- Y0 - BOX / 2 - 1.2                          # time axis line
 
 L1 <- 6.6; L2 <- 2.4                                # legend rows (mm from bottom)
-leg_x <- c(gene = 0, TE = 17, satellite = 41, methylation = 63, h3k9 = 95)
+leg_x <- c(gene = 0, TE = 17, satellite = 41, methylation = 63, h3k9 = 95, CENH3 = 116)
 leg1 <- data.table(feature = names(leg_x), x = leg_x)
 
 p <- ggplot() +

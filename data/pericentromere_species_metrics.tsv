@@ -1,7 +1,7 @@
 species	mode	n_chr_folded	n_chr_call_off_centromere	x_peri_median	x_peri_q1	x_peri_q3	peri_frac_median	contrast_median	core_sat_share
 athaliana	sat	5	0	0.6878	0.5924	0.7287	0.3419	3.956	0.8818
 alyrata	sat	8	0	0.4995	0.002365	0.6407	0.5703	2.709	0.6623
-brapa	sat	10	0	0.4332	0.3716	0.6946	0.4462	3.394	0.6717
+brapa	sat	10	0	0.4483	0.3565	0.6738	0.4616	3.4	0.6717
 rcanina	sat;te	22	6	0.3279	0.01424	0.5655	0.6382	1.377	0.0269
 stuberosum_t2t	te	9	0	0.3423	0.2809	0.3694	0.6554	3.401	0.05098
 slycopersicum	te	11	1	0.2719	0.1907	0.3367	0.7312	4.171	0
