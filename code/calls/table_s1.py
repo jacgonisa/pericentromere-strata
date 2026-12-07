@@ -25,7 +25,7 @@ CEN_SOURCE = {
     "taestivum": PUB + " (CENH3 ChIP-seq; CS-IAAS, Nature Genetics 2025)", "afimbriata": PUB,
     "slycopersicum": CENH3, "oaustraliensis": CENH3, "creinhardtii": CENH3, "chlorella_sorokiniana": CENH3,
     "zjujuba": CENH3 + " (Dongzao reads, GSA CRA037441; 12 of 12 chromosomes)",
-    "ppatens": "TE-rich, gene-poor peak (approx.)",
+    "ppatens": CENH3 + " (GSA CRA010943/44 IP, CRA010946/47 input; 26 of 27 chromosomes)",
     "mpolymorpha": "181/165-bp satellite arrays (CentroMiner; Hi-C centromere clustering, low mCHG)",
     "stuberosum_t2t": CENH3 + " (HuaShu4 reads on Desiree hap2; 9 of 12 chromosomes, 1-3 have no peak)",
     "anthoceros_agrestis": "chromosome midpoint (approx.)", "luzula": "none (holocentric)",
