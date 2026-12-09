@@ -3,7 +3,7 @@ Arabidopsis thaliana	sat	centromeric-satellite peak	CEN178:170-186	classified (E
 Arabidopsis lyrata	sat	centromeric-satellite peak	CEN180:165-182	classified (EDTA)	8/8	0.57 (0.52-0.59)	2.71	0.5	0.66	0.31	0.57
 Brassica rapa	sat	centromeric-satellite peak	CentBr:170-182; CentBr:345-360	classified (EDTA)	10/10	0.46 (0.42-0.50)	3.4	0.45	0.67	0.31	0.81
 Rosa canina	sat+te	centromeric-satellite peak (approx. on ATHILA-type chromosomes)	CANR4:145-165	classified (EDTA)	28/28	0.64 (0.47-0.74)	1.38	0.33	0.03	0.04	0.07
-Solanum tuberosum	te	CENH3 ChIP-seq peak (HuaShu4 reads on Desiree hap2; 9 of 12 chromosomes, 1-3 have no peak)	-	soft-mask proxy	12/12	0.66 (0.60-0.68)	3.4	0.34	0.05	0.45	0.74
+Solanum tuberosum	te	CENH3 ChIP-seq peak (HuaShu4 reads on Desiree hap2; 9 of 12 chromosomes, 1-3 have no peak)	-	classified (EDTA)	12/12	0.60 (0.52-0.61)	3.41	0.41	0.05	0.59	0.87
 Solanum lycopersicum	te	CENH3 ChIP-seq peak	-	soft-mask proxy	12/12	0.73 (0.67-0.76)	4.17	0.27	0.0	0.78	0.94
 Oryza australiensis	sat	CENH3 ChIP-seq peak	CentO:150-160	soft-mask proxy	10/12	0.63 (0.59-0.81)	2.92	0.24	0.11	0.62	0.89
 Oryza sativa	sat	centromeric-satellite peak	CentO:150-168	classified (EDTA)	12/12	0.41 (0.32-0.49)	2.46	0.59	0.48	0.32	0.8
@@ -17,4 +17,4 @@ Luzula sylvatica	holo	none (holocentric)	Lusy1:120-128; Lusy2:170-178	classified
 Aristolochia fimbriata	sat	published coordinates	CEN34:30-38	classified (EDTA)	7/7	0.67 (0.66-0.69)	2.47	0.33	0.99	0.5	0.77
 Anthoceros agrestis	te	chromosome midpoint (approx.)	-	classified (EDTA)	6/6	0.06 (0.04-0.11)	2.07	0.37	0.0	0.05	0.64
 Brachypodium distachyon	sat	centromeric-satellite peak (matches CENH3 ChIP-seq)	CentBd:150-165	classified (EDTA)	5/5	0.49 (0.45-0.50)	2.16	0.5	0.41	0.16	0.35
-Ziziphus jujuba	te	CENH3 ChIP-seq peak (Dongzao reads, GSA CRA037441; 12 of 12 chromosomes)	-	soft-mask proxy	12/12	0.20 (0.15-0.36)	1.35	0.74	0.0	0.12	0.28
+Ziziphus jujuba	te	CENH3 ChIP-seq peak (Dongzao reads, GSA CRA037441; 12 of 12 chromosomes)	-	classified (EDTA)	12/12	0.21 (0.15-0.30)	1.61	0.78	0.0	0.23	0.89
