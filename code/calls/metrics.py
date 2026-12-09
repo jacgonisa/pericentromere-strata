@@ -18,8 +18,8 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 # pericentromere species -> data/profiles/ and data/centromeres/ name when the calls use the same assembly.
-# Potato is the exception: the calls are on De_hap2 and have their own centromere file
-# (data/centromeres/stuberosum_t2t.tsv), while data/profiles/stuberosum.tsv is on DM SolTub_3.0.
+# Potato: calls, centromeres (data/centromeres/stuberosum_t2t.tsv) and profile (data/profiles/stuberosum.tsv) are all
+# on De_hap2 since 2026-12-09.
 TRACK_NAME = {"zmays_t2t": "zmays"}
 
 

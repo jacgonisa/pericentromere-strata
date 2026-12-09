@@ -47,7 +47,7 @@
 <circle cx='286.84' cy='62.46' r='2.93' style='stroke-width: 0.53; stroke: #C2410C; stroke-opacity: 0.90;' />
 <circle cx='240.15' cy='60.97' r='3.32' style='stroke-width: 0.53; stroke: #C2410C; stroke-opacity: 0.90;' />
 <circle cx='316.01' cy='163.35' r='1.65' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
-<circle cx='323.40' cy='159.52' r='3.32' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
+<circle cx='298.23' cy='159.52' r='3.32' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
 <circle cx='355.96' cy='167.62' r='3.68' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
 <circle cx='314.38' cy='150.52' r='3.05' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
 <circle cx='216.78' cy='91.42' r='2.77' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
@@ -60,7 +60,7 @@
 <circle cx='329.28' cy='10.85' r='2.77' style='stroke-width: 0.53; stroke: #B7791F; stroke-opacity: 0.90;' />
 <circle cx='65.76' cy='167.62' r='2.48' style='stroke-width: 0.53; stroke: #6B8E23; stroke-opacity: 0.90;' />
 <circle cx='252.52' cy='102.54' r='2.54' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
-<circle cx='129.23' cy='167.62' r='1.59' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
+<circle cx='131.51' cy='167.62' r='2.01' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
 <line x1='182.82' y1='30.96' x2='186.76' y2='28.73' style='stroke-width: 0.50; stroke: #737373;' />
 <line x1='285.53' y1='67.67' x2='286.47' y2='63.96' style='stroke-width: 0.50; stroke: #737373;' />
 <line x1='242.59' y1='55.80' x2='240.84' y2='59.51' style='stroke-width: 0.50; stroke: #737373;' />
@@ -79,9 +79,9 @@
 <line x1='84.81' y1='138.56' x2='65.08' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='59.04' y1='145.39' x2='65.76' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='95.55' y1='159.36' x2='76.32' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
-<line x1='138.51' y1='146.66' x2='129.23' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
+<line x1='138.51' y1='146.66' x2='131.51' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='286.71' y1='162.85' x2='316.01' y2='163.35' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
-<line x1='299.60' y1='153.80' x2='323.40' y2='159.52' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
+<line x1='299.60' y1='153.80' x2='298.23' y2='159.52' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='321.08' y1='175.08' x2='355.96' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='361.89' y1='155.39' x2='356.09' y2='162.22' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <text x='44.01' y='176.82' style='font-size: 6.00px; font-style: italic;fill: #00897B; font-family: "Liberation Sans";' textLength='38.27px' lengthAdjust='spacingAndGlyphs'>C. sorokiniana</text>
