@@ -9,7 +9,7 @@ Oryza australiensis	sat	CENH3 ChIP-seq peak	CentO:150-160	soft-mask proxy	10/12	
 Oryza sativa	sat	centromeric-satellite peak	CentO:150-168	classified (EDTA)	12/12	0.41 (0.32-0.49)	2.46	0.59	0.48	0.32	0.8
 Zea mays	sat	centromeric-satellite peak	CentC:150-160	soft-mask proxy	10/10	0.77 (0.66-0.84)	2.46	0.17	0.39	0.27	0.34
 Triticum aestivum	te	published coordinates (CENH3 ChIP-seq; CS-IAAS, Nature Genetics 2025)	-	RepeatMasker RL* classes	21/21	0.73 (0.67-0.78)	3.27	0.25	0.03	0.11	0.15
-Physcomitrium patens	te	CENH3 ChIP-seq peak (GSA CRA010943/44 IP, CRA010946/47 input; 26 of 27 chromosomes)	-	soft-mask proxy	27/27	0.19 (0.11-0.33)	1.27	0.59	0.0	0.21	0.46
+Physcomitrium patens	te	CENH3 ChIP-seq peak (GSA CRA010943/44 IP, CRA010946/47 input; 26 of 27 chromosomes)	-	classified (EDTA)	27/27	0.19 (0.10-0.42)	1.25	0.57	0.0	0.21	0.66
 Marchantia polymorpha	te	181/165-bp satellite arrays (CentroMiner; Hi-C centromere clustering, low mCHG)	-	classified (EDTA)	8/8	0.08 (0.05-0.17)	1.66		0.0	0.07	0.42
 Chlamydomonas reinhardtii	te	CENH3 ChIP-seq peak	-	classified (EDTA), LTR + LINE	17/17	0.05 (0.05-0.09)	2.43	0.96	0.0	0.11	0.3
 Chlorella sorokiniana	te	CENH3 ChIP-seq peak	-	classified (EDTA)	12/12	0.06 (0.05-0.07)	2.26	0.94	0.0	0.16	0.3
