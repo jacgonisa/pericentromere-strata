@@ -13,6 +13,8 @@ athaliana	Arabidopsis thaliana	generated	centromere intervals	athaliana.tsv	data
 athaliana	Arabidopsis thaliana	generated	TEL→CEN profile	athaliana.tsv	data/profiles/athaliana.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 athaliana	Arabidopsis thaliana	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = athaliana; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 athaliana	Arabidopsis thaliana	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
+athaliana	Arabidopsis thaliana	fetched	crossover data	doi:10.1038/s41467-022-31509-8	https://doi.org/10.1038/s41467-022-31509-8	crossovers, Col x Ler F2; Lian et al. 2022; on TAIR10	crossover check (Fig. S2, Table S3)
+athaliana	Arabidopsis thaliana	generated	crossovers on our assembly	recombination/athaliana/events.tsv	data/recombination/athaliana/events.tsv	positions lifted onto our assembly (code/recombination/recomb_lift.py); processing and checks in the README next to it	crossover check (Fig. S2, Table S3); profile crossover line
 alyrata	Arabidopsis lyrata	fetched	assembly	MN47 (MN47_23122021)		long-read assembly, obtained from the Novikova lab	profile; calls
 alyrata	Arabidopsis lyrata	fetched	gene annotation	A. lyrata v1.0, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/arabidopsis_lyrata/	transferred to MN47 with Liftoff	check of the Helixer models (Methods S1)
 alyrata	Arabidopsis lyrata	generated	TE annotation	EDTA 2.3.0, this study	data/te_annotations/alyrata.EDTA.TEanno.gff3.gz	EDTA 2.3.0 (--sensitive 0 --anno 1), whole genome; also .TEanno.sum and .TElib.fa.gz	profile; calls (LTR term)
@@ -33,6 +35,8 @@ brapa	Brassica rapa	generated	centromere intervals	brapa.tsv	data/centromeres/br
 brapa	Brassica rapa	generated	TEL→CEN profile	brapa.tsv	data/profiles/brapa.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 brapa	Brassica rapa	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = brapa; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 brapa	Brassica rapa	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
+brapa	Brassica rapa	fetched	crossover data	doi:10.1534/g3.117.043000	https://doi.org/10.1534/g3.117.043000	bin map, R500 x IMB211 RILs; Markelz et al. 2017; on Chiifu v1.5	crossover check (Fig. S2, Table S3)
+brapa	Brassica rapa	generated	crossovers on our assembly	recombination/brapa/events.tsv	data/recombination/brapa/events.tsv	positions lifted onto our assembly (code/recombination/recomb_lift.py); processing and checks in the README next to it	crossover check (Fig. S2, Table S3); profile crossover line
 rcanina	Rosa canina	fetched	assembly	GCA_051942975.1		S27, pentaploid (Herklotz et al. 2025, Nature)	profile; calls
 rcanina	Rosa canina	fetched	gene annotation	Mercator/Helixer gene models, S27		per subgenome, obtained from the authors	profile; calls
 rcanina	Rosa canina	fetched	TE annotation	EDTA intact elements, S27		obtained from the authors; on 28 of the 35 chromosomes (none on S1_h2)	profile; calls (LTR term; the other 7 chromosomes are not called)
@@ -55,6 +59,8 @@ stuberosum_t2t	Solanum tuberosum	generated	centromere intervals	stuberosum_t2t.t
 stuberosum_t2t	Solanum tuberosum	generated	TEL→CEN profile	stuberosum.tsv	data/profiles/stuberosum.tsv	100 bins from telomere (0) to centromere (1), mean over arms; on De_hap2 (Helixer genes, EDTA TEs, FasTAN arrays >= 10 kb, GC, CENH3), folded on the CENH3 centromeres of chromosomes 4-12	Figs 2, 3a
 stuberosum_t2t	Solanum tuberosum	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = stuberosum_t2t; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 stuberosum_t2t	Solanum tuberosum	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
+stuberosum_t2t	Solanum tuberosum	fetched	crossover data	doi:10.1007/s00122-016-2673-7	https://doi.org/10.1007/s00122-016-2673-7	genetic map, DM x M6 F2; Endelman & Jansky 2016; on DM v4.04	crossover check (Fig. S2, Table S3)
+stuberosum_t2t	Solanum tuberosum	generated	crossovers on our assembly	recombination/stuberosum_t2t/events.tsv	data/recombination/stuberosum_t2t/events.tsv	positions lifted onto our assembly (code/recombination/recomb_lift.py); processing and checks in the README next to it	crossover check (Fig. S2, Table S3); profile crossover line
 slycopersicum	Solanum lycopersicum	fetched	assembly	SL3.0, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/fasta/solanum_lycopersicum/dna/	soft-masked	profile; calls
 slycopersicum	Solanum lycopersicum	fetched	gene annotation	SL3.0, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/solanum_lycopersicum/		check of the Helixer models (Methods S1)
 slycopersicum	Solanum lycopersicum	fetched	CENH3 ChIP-seq	SRR32058434		PRJNA1201608	profile; centromere
@@ -69,6 +75,8 @@ slycopersicum	Solanum lycopersicum	generated	centromere intervals	slycopersicum.
 slycopersicum	Solanum lycopersicum	generated	TEL→CEN profile	slycopersicum.tsv	data/profiles/slycopersicum.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 slycopersicum	Solanum lycopersicum	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = slycopersicum; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 slycopersicum	Solanum lycopersicum	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
+slycopersicum	Solanum lycopersicum	fetched	crossover data	doi:10.1371/journal.pgen.1011336	https://doi.org/10.1371/journal.pgen.1011336	pollen crossovers, five hybrids; Fuentes et al. 2024; on SL4.0	crossover check (Fig. S2, Table S3)
+slycopersicum	Solanum lycopersicum	generated	crossovers on our assembly	recombination/slycopersicum/events.tsv	data/recombination/slycopersicum/events.tsv	positions lifted onto our assembly (code/recombination/recomb_lift.py); processing and checks in the README next to it	crossover check (Fig. S2, Table S3); profile crossover line
 oaustraliensis	Oryza australiensis	fetched	assembly	GCA_057379705.1		T2T	profile; calls
 oaustraliensis	Oryza australiensis	fetched	gene annotation	IRGSP-1.0 (O. sativa), Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/oryza_sativa/	transferred with Liftoff	check of the Helixer models (Methods S1)
 oaustraliensis	Oryza australiensis	fetched	CENH3 ChIP-seq	DRR848186			profile; centromere
@@ -93,6 +101,8 @@ osativa	Oryza sativa	generated	centromere intervals	osativa.tsv	data/centromeres
 osativa	Oryza sativa	generated	TEL→CEN profile	osativa.tsv	data/profiles/osativa.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 osativa	Oryza sativa	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = osativa; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 osativa	Oryza sativa	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
+osativa	Oryza sativa	fetched	crossover data	doi:10.1111/nph.71271	https://doi.org/10.1111/nph.71271	crossovers, rice NAM RILs; Chen et al. 2026; on IRGSP-1.0	crossover check (Fig. S2, Table S3)
+osativa	Oryza sativa	generated	crossovers on our assembly	recombination/osativa/events.tsv	data/recombination/osativa/events.tsv	positions lifted onto our assembly (code/recombination/recomb_lift.py); processing and checks in the README next to it	crossover check (Fig. S2, Table S3); profile crossover line
 zmays_t2t	Zea mays	fetched	assembly	GCA_022117705.1		Mo17 T2T	profile; calls
 zmays_t2t	Zea mays	fetched	TE annotation	soft-masked repeats of the archived FASTA		no TE annotation on this assembly: lower-case (soft-masked) repeats stand in for transposons (proxy)	calls (LTR term)
 zmays_t2t	Zea mays	fetched	gene annotation	Zm-Mo17-REFERENCE-CAU-2.0, MaizeGDB	https://download.maizegdb.org/Zm-Mo17-REFERENCE-CAU-2.0/		check of the Helixer models (Methods S1)
@@ -105,6 +115,8 @@ zmays_t2t	Zea mays	generated	centromere intervals	zmays.tsv	data/centromeres/zma
 zmays_t2t	Zea mays	generated	TEL→CEN profile	zmays.tsv	data/profiles/zmays.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 zmays_t2t	Zea mays	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = zmays_t2t; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 zmays_t2t	Zea mays	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
+zmays_t2t	Zea mays	fetched	crossover data	doi:10.1186/s12864-015-2242-5	https://doi.org/10.1186/s12864-015-2242-5	bin map, IBM Syn10 DH (B73 x Mo17); Liu et al. 2015; on B73 v2	crossover check (Fig. S2, Table S3)
+zmays_t2t	Zea mays	generated	crossovers on our assembly	recombination/zmays_t2t/events.tsv	data/recombination/zmays_t2t/events.tsv	positions lifted onto our assembly (code/recombination/recomb_lift.py); processing and checks in the README next to it	crossover check (Fig. S2, Table S3); profile crossover line
 taestivum	Triticum aestivum	fetched	assembly	CS-IAAS v1.1 (GCA_040256815.2)	https://doi.org/10.5281/zenodo.10716954	Chinese Spring T2T (Zenodo 10716954)	profile; calls
 taestivum	Triticum aestivum	fetched	gene annotation	CS-IAAS v1.1	https://doi.org/10.5281/zenodo.10716954	high-confidence gene models (CS-IAAS_v1.1_HC.gff3)	check of the Helixer models (Methods S1)
 taestivum	Triticum aestivum	fetched	TE annotation	CS-IAAS v1.1 TE annotation	https://doi.org/10.5281/zenodo.10716954		profile; calls (LTR term)
@@ -116,6 +128,8 @@ taestivum	Triticum aestivum	generated	centromere intervals	taestivum.tsv	data/ce
 taestivum	Triticum aestivum	generated	TEL→CEN profile	taestivum.tsv	data/profiles/taestivum.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 taestivum	Triticum aestivum	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = taestivum; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 taestivum	Triticum aestivum	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
+taestivum	Triticum aestivum	fetched	crossover data	doi:10.5281/zenodo.4486612	https://doi.org/10.5281/zenodo.4486612	SNP genotypes, Chinese Spring x Renan RILs; Kitt et al.; on IWGSC RefSeq v1.0	crossover check (Fig. S2, Table S3)
+taestivum	Triticum aestivum	generated	crossovers on our assembly	recombination/taestivum/events.tsv	data/recombination/taestivum/events.tsv	positions lifted onto our assembly (code/recombination/recomb_lift.py); processing and checks in the README next to it	crossover check (Fig. S2, Table S3); profile crossover line
 ppatens	Physcomitrium patens	fetched	assembly	Phypa V3, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/fasta/physcomitrium_patens/dna/	soft-masked	profile; calls
 ppatens	Physcomitrium patens	fetched	gene annotation	Phypa V3, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/physcomitrium_patens/		check of the Helixer models (Methods S1)
 ppatens	Physcomitrium patens	fetched	H3K9me2 ChIP-seq	SRR765949,SRR765958		Widiez et al. 2014; few reads align	profile
@@ -129,6 +143,8 @@ ppatens	Physcomitrium patens	generated	centromere intervals	ppatens.tsv	data/cen
 ppatens	Physcomitrium patens	generated	TEL→CEN profile	ppatens.tsv	data/profiles/ppatens.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 ppatens	Physcomitrium patens	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = ppatens; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 ppatens	Physcomitrium patens	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
+ppatens	Physcomitrium patens	fetched	crossover data	doi:10.1111/j.1365-313X.2008.03637.x	https://doi.org/10.1111/j.1365-313X.2008.03637.x	genetic map, 188 haploid lines, 194 markers; Kamisugi et al. 2008; on marker sequences	crossover check (Fig. S2, Table S3)
+ppatens	Physcomitrium patens	generated	crossovers on our assembly	recombination/ppatens/events.tsv	data/recombination/ppatens/events.tsv	positions lifted onto our assembly (code/recombination/recomb_lift.py); processing and checks in the README next to it	crossover check (Fig. S2, Table S3); profile crossover line
 mpolymorpha	Marchantia polymorpha	fetched	assembly	MpTak1 v7.1, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/fasta/marchantia_polymorpha/dna/	soft-masked	profile; calls
 mpolymorpha	Marchantia polymorpha	fetched	gene annotation	MpTak1 v7.1, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/marchantia_polymorpha/		check of the Helixer models (Methods S1)
 mpolymorpha	Marchantia polymorpha	fetched	H3K27me3 ChIP-seq	SRR34473238			profile
@@ -143,6 +159,8 @@ mpolymorpha	Marchantia polymorpha	generated	centromere intervals	mpolymorpha.tsv
 mpolymorpha	Marchantia polymorpha	generated	TEL→CEN profile	mpolymorpha.tsv	data/profiles/mpolymorpha.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 mpolymorpha	Marchantia polymorpha	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = mpolymorpha; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 mpolymorpha	Marchantia polymorpha	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
+mpolymorpha	Marchantia polymorpha	fetched	crossover data	doi:10.1038/s41588-024-02071-4	https://doi.org/10.1038/s41588-024-02071-4	population recombination rate, 104 accessions; Beaulieu et al. 2025; on v6.1	crossover check (Fig. S2, Table S3)
+mpolymorpha	Marchantia polymorpha	generated	crossovers on our assembly	recombination/mpolymorpha/rate.bed	data/recombination/mpolymorpha/rate.bed	positions lifted onto our assembly (code/recombination/recomb_lift.py); processing and checks in the README next to it	crossover check (Fig. S2, Table S3); profile crossover line
 creinhardtii	Chlamydomonas reinhardtii	fetched	assembly	CC-4532 v6.0, Phytozome	https://phytozome-next.jgi.doe.gov/	JGI login required (Craig et al. 2023)	profile; calls
 creinhardtii	Chlamydomonas reinhardtii	fetched	gene annotation	CC-4532 v6.1, Phytozome	https://phytozome-next.jgi.doe.gov/	JGI login required	check of the Helixer models (Methods S1)
 creinhardtii	Chlamydomonas reinhardtii	fetched	TE annotation	CC-4532 v6.1 RepeatMasker, Phytozome	https://phytozome-next.jgi.doe.gov/	JGI login required	none since 2026-12-05 (profile TE line and calls from the EDTA run)
@@ -157,6 +175,8 @@ creinhardtii	Chlamydomonas reinhardtii	generated	centromere intervals	creinhardt
 creinhardtii	Chlamydomonas reinhardtii	generated	TEL→CEN profile	creinhardtii.tsv	data/profiles/creinhardtii.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 creinhardtii	Chlamydomonas reinhardtii	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = creinhardtii; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 creinhardtii	Chlamydomonas reinhardtii	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
+creinhardtii	Chlamydomonas reinhardtii	fetched	crossover data	doi:10.1038/s41559-017-0372-7	https://doi.org/10.1038/s41559-017-0372-7	crossovers, sequenced tetrads; Liu et al. 2018; on v5.5	crossover check (Fig. S2, Table S3)
+creinhardtii	Chlamydomonas reinhardtii	generated	crossovers on our assembly	recombination/creinhardtii/events.tsv	data/recombination/creinhardtii/events.tsv	positions lifted onto our assembly (code/recombination/recomb_lift.py); processing and checks in the README next to it	crossover check (Fig. S2, Table S3); profile crossover line
 chlorella_sorokiniana	Chlorella sorokiniana	fetched	assembly	GWHBKBA00000000	https://ngdc.cncb.ac.cn/gwh/	NS4-2, NGDC Genome Warehouse; no published TE annotation (EDTA run here)	profile; calls
 chlorella_sorokiniana	Chlorella sorokiniana	fetched	gene annotation	NS4-2 annotation v2	https://doi.org/10.6084/m9.figshare.24503881	Figshare	check of the Helixer models (Methods S1)
 chlorella_sorokiniana	Chlorella sorokiniana	fetched	CENH3 ChIP-seq	CRR934434	https://ngdc.cncb.ac.cn/gsa/browse/CRA007945	NGDC GSA, CRA007945	profile; centromere
@@ -216,6 +236,8 @@ bdistachyon	Brachypodium distachyon	generated	centromere intervals	bdistachyon.t
 bdistachyon	Brachypodium distachyon	generated	TEL→CEN profile	bdistachyon.tsv	data/profiles/bdistachyon.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 bdistachyon	Brachypodium distachyon	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = bdistachyon; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 bdistachyon	Brachypodium distachyon	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
+bdistachyon	Brachypodium distachyon	fetched	crossover data	doi:10.1104/pp.16.01178	https://doi.org/10.1104/pp.16.01178	genetic map, Bd21 x Bd1-1 RILs; Woods et al. 2017; on Bd21 v2	crossover check (Fig. S2, Table S3)
+bdistachyon	Brachypodium distachyon	generated	crossovers on our assembly	recombination/bdistachyon/events.tsv	data/recombination/bdistachyon/events.tsv	positions lifted onto our assembly (code/recombination/recomb_lift.py); processing and checks in the README next to it	crossover check (Fig. S2, Table S3); profile crossover line
 zjujuba	Ziziphus jujuba	fetched	assembly	GCF_031755915.1		Dongzao T2T	profile; calls
 zjujuba	Ziziphus jujuba	fetched	gene annotation	GCF_031755915.1 RefSeq annotation			check of the Helixer models (Methods S1)
 zjujuba	Ziziphus jujuba	generated	tandem-repeat arrays	tandem_arrays/zjujuba.bed.gz	data/tandem_arrays/zjujuba.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share

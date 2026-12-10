@@ -6,18 +6,19 @@ measurable axis of plant chromosome evolution.* New Phytologist (Viewpoint), in 
 **Website: https://jacgonisa.github.io/pericentromere-strata/**. An interactive tree of the 19 genomes: pick
 one for its telomere-to-centromere profile, its pericentromere call on each chromosome and every dataset behind
 it, from what we fetched (assemblies, annotations, ChIP-seq and methylation runs, each linked to its archive) to
-what we generated (linked to this repository). A compass view places the genomes as in Fig. 3b. The page reads
+what we generated (linked to this repository). Where crossover data exist, the profile also shows crossover density and the crossover-cold region (Fig. S2). A compass view places the genomes as in Fig. 3b. The page reads
 [`datasets.tsv`](datasets.tsv) and the tables in `data/` directly, so it always shows the committed numbers.
 
 ```
 datasets.tsv     every dataset fetched and generated
-data/            pericentromere calls, Table S1, telomere-to-centromere profiles, centromeres,
-                 tandem-repeat arrays (TRASH, FasTAN), TE annotations made here
-figures/         figure1/, figure2/, figure3/: each figure (PDF, PNG) and its panels
+data/            pericentromere calls, Tables S1 and S3, telomere-to-centromere profiles, centromeres,
+                 tandem-repeat arrays (TRASH, FasTAN), TE annotations made here, crossovers (recombination/)
+figures/         figure1/, figure2/, figure3/, figureS2/: each figure (PDF, PNG) and its panels
 code/tracks/     genomes and epigenomes -> profiles, centromeres, tandem-repeat arrays
 code/annotation/ TRASH and EDTA runs -> tandem-repeat arrays, TE annotations
 code/calls/      pericentromere calls -> tables
-code/figures/    tables -> Figs 1-3
+code/recombination/ published crossover and genetic maps -> crossovers on our assemblies, compared with the calls
+code/figures/    tables -> Figs 1-3 and S2
 ```
 
 To rebuild Table S1 and the figures from the committed data (about a minute):

@@ -1,0 +1,12 @@
+genome	data	source	original_assembly	unit
+athaliana	crossovers, Col x Ler F2	Lian et al. 2022, doi:10.1038/s41467-022-31509-8	TAIR10	crossovers
+slycopersicum	pollen crossovers, five hybrids	Fuentes et al. 2024, doi:10.1371/journal.pgen.1011336	SL4.0	crossovers
+osativa	crossovers, rice NAM RILs	Chen et al. 2026, doi:10.1111/nph.71271	IRGSP-1.0	crossovers
+taestivum	SNP genotypes, Chinese Spring x Renan RILs	Kitt et al., doi:10.5281/zenodo.4486612	IWGSC RefSeq v1.0	cM from marker intervals
+zmays_t2t	bin map, IBM Syn10 DH (B73 x Mo17)	Liu et al. 2015, doi:10.1186/s12864-015-2242-5	B73 v2	cM from marker intervals
+stuberosum_t2t	genetic map, DM x M6 F2	Endelman & Jansky 2016, doi:10.1007/s00122-016-2673-7	DM v4.04	cM from marker intervals
+brapa	bin map, R500 x IMB211 RILs	Markelz et al. 2017, doi:10.1534/g3.117.043000	Chiifu v1.5	cM from marker intervals
+bdistachyon	genetic map, Bd21 x Bd1-1 RILs	Woods et al. 2017, doi:10.1104/pp.16.01178	Bd21 v2	cM from marker intervals
+creinhardtii	crossovers, sequenced tetrads	Liu et al. 2018, doi:10.1038/s41559-017-0372-7	v5.5	crossovers
+ppatens	genetic map, 188 haploid lines, 194 markers	Kamisugi et al. 2008, doi:10.1111/j.1365-313X.2008.03637.x	marker sequences	cM from marker intervals
+mpolymorpha	population recombination rate, 104 accessions	Beaulieu et al. 2025, doi:10.1038/s41588-024-02071-4	v6.1	LD-based rate (ReLERNN)
