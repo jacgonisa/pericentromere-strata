@@ -11,9 +11,11 @@ are 1-based. Fractions run from 0 to 1. Where each file comes from is listed in 
 | `pericentromere_species_metrics.tsv` | `code/calls/metrics.py` | One row per genome: the values plotted in Figs 2 and 3 |
 | `Table_S1.tsv` | `code/calls/table_s1.py` | Table S1: settings, centromere source and summary of the calls per genome |
 | `profiles/<sp>.tsv` | `code/tracks/` | Telomere-to-centromere profiles (Figs 2, 3a) |
+| `Table_S3.tsv` | `code/recombination/make_table_s3.py` | Table S3: crossover, genetic and recombination-rate datasets per genome (source, original assembly, unit) and the comparison with the v2 calls: share of length and of crossovers inside the call, pooled density inside / outside, contrast, folded call boundary `x_peri_median` and crossover-cold boundary `x_co_median` (TEL = 0, CEN = 1), median length of the cold region relative to the call |
+| `recombination/` | `code/recombination/` | Per genome (`<genome>/`): `events.tsv` (crossovers on our assembly: chrom, start, end, weight; first line `# meioses=N` where meioses are counted; *Marchantia*: `rate.bed`, cM/Mb per window), `co_profile.tsv` (crossover density folded TEL→CEN, Figs 3a and S2), `compare_chrom.tsv` (per chromosome: inside/outside the call, crossover-cold region and its edges), `co_fold.tsv` (folded call and cold-region boundaries per arm) and `README.md` (source, processing, lift and checks); `summary.tsv` (one row per genome) and `sources.tsv` |
 | `centromeres/<sp>.tsv` | `code/tracks/` | Centromere interval per chromosome (`chrom`, `cen_start`, `cen_end`); how each was placed is in Table S1 |
 | `trash_arrays/<sp>.bed.gz` | `code/annotation/trash.sh`, `trash_arrays.py` | TRASH 2.7.2 tandem-repeat arrays, all that the calls use, no header: chromosome, start, end, period (median repeat width, bp), TRASH class, number of repeats |
-| `gene_spans/<sp>.helixer.bed.gz` | `code/annotation/helixer.sh` | Helixer 0.3.6 gene spans (*Luzula*: the atlas Helixer run, see the script's header), no header: chromosome, start (0-based), end, gene ID, ., strand. The calls' gene term reads them for every genome except *Rosa canina* and *Anthoceros agrestis* (published models), and so do the profiles' gene lines (except potato, whose profile is on DM SolTub_3.0). The full gene models are on Zenodo with the paper |
+| `gene_spans/<sp>.helixer.bed.gz` | `code/annotation/helixer.sh` | Helixer 0.3.6 gene spans (*Luzula*: the atlas Helixer run, see the script's header), no header: chromosome, start (0-based), end, gene ID, ., strand. The calls' gene term reads them for every genome except *Rosa canina* and *Anthoceros agrestis* (published models), and so do the profiles' gene lines. The full gene models are on Zenodo with the paper |
 | `tandem_arrays/<sp>.bed.gz` | FasTAN + `tanbed` | FasTAN tandem-repeat arrays ≥ 1 kb, no header: chromosome, start, end, period (bp), identity × 1000. Used for the core satellite share. *Anthoceros agrestis* has no tandem-repeat run: its file is one 1-kb placeholder row (the mapper needs at least one), so its repeats term is 0 |
 | `te_annotations/<sp>.EDTA.*` | `code/annotation/edta.sh` | EDTA 2.3.0 annotations made here for genomes without one: `TEanno.gff3.gz` (whole genome), `TEanno.sum`, `TElib.fa.gz` |
 
@@ -40,7 +42,7 @@ median fraction of each centromere interval covered by FasTAN tandem arrays ≥ 
 satellite, GC, CENH3, H3K9me1/2, H3K27me3, H3K4me3, mCG, mCHG), `value` (mean over chromosome arms: covered
 fraction, ChIP enrichment or methylation fraction) and `relative` (`value` scaled 0–1 within the feature).
 `stuberosum.tsv` and `zmays.tsv` are the profiles of the genomes called as `stuberosum_t2t` and `zmays_t2t`;
-the potato profile is on DM SolTub_3.0, its calls on De_hap2 (folded on `centromeres/stuberosum_t2t.tsv`).
+both potato's profile and its calls are on Desiree hap2 (folded on `centromeres/stuberosum_t2t.tsv`).
 
 ## `supporting/`
 

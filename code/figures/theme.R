@@ -113,3 +113,21 @@ save_panel <- function(plot, name, w_mm, h_mm,
   ggsave(paste0(f, ".png"), plot, width = mm_in(w_mm), height = mm_in(h_mm), units = "in", dpi = 300)
   message(sprintf("panel %s  %.0f x %.0f mm", name, w_mm, h_mm))
 }
+
+#' Diagonal hatching (45 degrees on paper) inside rectangles, as segments for geom_segment, so a region can be marked by
+#' texture rather than colour. rects: data.frame with xmin, xmax, ymin, ymax (+ any columns to carry, e.g. facets);
+#' sx, sy: mm per data unit along x and y (1 for plots drawn in mm); step: line spacing in mm along x.
+hatch_segments <- function(rects, step = 1, sx = 1, sy = 1) {
+  out <- lapply(seq_len(nrow(rects)), function(i) {
+    r <- rects[i, , drop = FALSE]
+    X0 <- r$xmin * sx; X1 <- r$xmax * sx; Y0 <- r$ymin * sy; Y1 <- r$ymax * sy
+    cs <- seq(X0 - Y1, X1 - Y0, by = step)              # lines X = Y + c
+    lo <- pmax(Y0, X0 - cs); hi <- pmin(Y1, X1 - cs); k <- hi > lo
+    if (!any(k)) return(NULL)
+    seg <- data.frame(x = (lo[k] + cs[k]) / sx, y = lo[k] / sy, xend = (hi[k] + cs[k]) / sx, yend = hi[k] / sy)
+    extra <- setdiff(names(r), c("xmin", "xmax", "ymin", "ymax"))
+    for (e in extra) seg[[e]] <- r[[e]]
+    seg
+  })
+  do.call(rbind, out)
+}

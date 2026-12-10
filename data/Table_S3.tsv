@@ -1,0 +1,12 @@
+species	genome	data	source	original_assembly	unit	crossovers_or_equivalent	chromosomes	call_share_len	call_share_co	in_out_pooled	contrast_d	x_peri_median	x_co_median	cold_over_call_median
+S. lycopersicum	slycopersicum	pollen crossovers, five hybrids	Fuentes et al. 2024, doi:10.1371/journal.pgen.1011336	SL4.0	crossovers	6303.0	12	0.732	0.11	0.045	2.832	0.2345	0.5104	0.52
+S. tuberosum	stuberosum_t2t	genetic map, DM x M6 F2	Endelman & Jansky 2016, doi:10.1007/s00122-016-2673-7	DM v4.04	cM from marker intervals	2677.0	12	0.571	0.118	0.1	3.414	0.4136	0.554	0.77
+T. aestivum	taestivum	SNP genotypes, Chinese Spring x Renan RILs	Kitt et al., doi:10.5281/zenodo.4486612	IWGSC RefSeq v1.0	cM from marker intervals	25753.0	21	0.696	0.205	0.113	3.268	0.2547	0.6336	0.47
+B. rapa	brapa	bin map, R500 x IMB211 RILs	Markelz et al. 2017, doi:10.1534/g3.117.043000	Chiifu v1.5	cM from marker intervals	2354.0	10	0.453	0.087	0.115	3.4	0.4483		
+Z. mays	zmays_t2t	bin map, IBM Syn10 DH (B73 x Mo17)	Liu et al. 2015, doi:10.1186/s12864-015-2242-5	B73 v2	cM from marker intervals	30375.0	10	0.704	0.371	0.248	2.463	0.1735	0.8159	0.25
+C. reinhardtii	creinhardtii	crossovers, sequenced tetrads	Liu et al. 2018, doi:10.1038/s41559-017-0372-7	v5.5	crossovers	494.0	17	0.111	0.039	0.322	2.429	0.9583		
+O. sativa	osativa	crossovers, rice NAM RILs	Chen et al. 2026, doi:10.1111/nph.71271	IRGSP-1.0	crossovers	491066.0	12	0.4	0.212	0.403	2.459	0.5947	0.918	0.21
+B. distachyon	bdistachyon	genetic map, Bd21 x Bd1-1 RILs	Woods et al. 2017, doi:10.1104/pp.16.01178	Bd21 v2	cM from marker intervals	3328.0	5	0.463	0.265	0.417	2.156	0.4951	0.8966	0.19
+A. thaliana	athaliana	crossovers, Col x Ler F2	Lian et al. 2022, doi:10.1038/s41467-022-31509-8	TAIR10	crossovers	13166.0	5	0.337	0.244	0.634	3.956	0.6878	0.8546	0.49
+M. polymorpha	mpolymorpha	population recombination rate, 104 accessions	Beaulieu et al. 2025, doi:10.1038/s41588-024-02071-4	v6.1	LD-based rate (ReLERNN)	32.6	8	0.142	0.134	0.935	1.661			
+P. patens	ppatens	genetic map, 188 haploid lines, 194 markers	Kamisugi et al. 2008, doi:10.1111/j.1365-313X.2008.03637.x	marker sequences	cM from marker intervals	2820.0	27	0.252	0.299	1.262	1.254	0.573		

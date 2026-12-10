@@ -160,7 +160,7 @@ const COLS = [   // matrix columns: label, test on a dataset row, colour
   ["Calls",        r => r.kind==="generated" && r.type==="pericentromere calls", "#5c6bc0"],
 ];
 const NGEN = 4;   // last NGEN columns are generated here
-let DATA = [], S1 = {}, MET = {}, CALLS = {}, SPOF = {}, SEL = null, VIEW = "tree";
+let DATA = [], S1 = {}, MET = {}, CALLS = {}, SPOF = {}, REC = {}, SEL = null, VIEW = "tree";
 // telomere-to-centromere profile in the species card, processed as in Fig. 2 (code/figures/fig2.R)
 const PROFILE_FILE = { stuberosum_t2t: "stuberosum", zmays_t2t: "zmays" };
 const FEAT = [   // feature, label, colour, genomic (solid) or epigenomic (dashed)
@@ -208,7 +208,9 @@ function tip(e, html) {
 function untip() { d3.select("#tt").style("display", "none"); }
 
 Promise.all([d3.tsv("datasets.tsv"), d3.tsv("data/Table_S1.tsv"), d3.tsv("data/pericentromere_species_metrics.tsv"),
-             d3.tsv("data/pericentromere_calls.tsv")]).then(([ds, s1, met, calls]) => {
+             d3.tsv("data/pericentromere_calls.tsv"), d3.tsv("data/recombination/summary.tsv").catch(() => [])])
+  .then(([ds, s1, met, calls, rec]) => {
+  rec.forEach(r => REC[r.genome] = r);
   DATA = ds; s1.forEach(r => S1[r.Species] = r); met.forEach(r => MET[r.species] = r);
   ds.forEach(r => SPOF[r.genome] = r.species); calls.forEach(r => (CALLS[r.species] ||= []).push(r));
   const fetched = ds.filter(r => r.kind === "fetched");
@@ -348,7 +350,33 @@ function drawProfile(g, rows) {
       .text(Number.isFinite(dd) ? `wall contrast d = ${dd.toFixed(1)}` : "");
     const chips = series.map(s => `<span class="li"><span style="display:inline-block;width:14px;border-top:2px ${s.gen ? "solid" : "dashed"} ${s.col}"></span>${s.lab}</span>`)
       .concat(Number.isFinite(xp) ? [`<span class="li"><span style="display:inline-block;width:12px;height:9px;background:#94A3B8;opacity:.5"></span>pericentromere (v2 call)</span>`] : []);
-    host.append("div").attr("class", "chips").html(chips.join(""));
+    const chipBox = host.append("div").attr("class", "chips").html(chips.join(""));
+    // crossovers (Fig. S2, Table S3): density line scaled 0-1 within the genome, and the crossover-cold region hatched
+    // from its median folded boundary to the centromere (genomes whose data resolve it per chromosome)
+    const rec = REC[g];
+    if (rec) d3.tsv(`data/recombination/${g}/co_profile.tsv`).then(co => {
+      if (SEL !== rows[0].species) return;
+      const xc = parseFloat(rec.x_co_median);
+      if (Number.isFinite(xc)) {
+        const pat = svg.append("defs").append("pattern").attr("id", "hatch").attr("patternUnits", "userSpaceOnUse")
+          .attr("width", 5).attr("height", 5).attr("patternTransform", "rotate(45)");
+        pat.append("line").attr("x1", 0).attr("y1", 0).attr("x2", 0).attr("y2", 5).attr("stroke", "#334155")
+          .attr("stroke-width", 1).attr("opacity", .5);
+        svg.insert("rect", "path").attr("x", x(Math.max(xc, 0.025))).attr("y", m.t).attr("width", x(1) - x(Math.max(xc, 0.025)))
+          .attr("height", H - m.b - m.t).attr("fill", "url(#hatch)");
+      }
+      const rs = co.filter(r => +r.x >= 0.025).sort((a, b) => a.x - b.x).map(r => ({ x: +r.x, r0: +r.value }));
+      rs.forEach((q, i) => { const w = i >= 3 && i < rs.length - 3 ? rs.slice(i - 3, i + 4).map(z => z.r0) : []; q.r = w.length ? d3.mean(w) : q.r0; });
+      const [lo, hi] = d3.extent(rs, q => q.r);
+      rs.forEach(q => q.r = hi > lo ? (q.r - lo) / (hi - lo) : 0);
+      svg.append("path").attr("d", line(rs)).attr("fill", "none").attr("stroke", "#7B3294").attr("stroke-width", 2);
+      chipBox.html(chips.concat([`<span class="li"><span style="display:inline-block;width:14px;border-top:2px solid #7B3294"></span>crossovers</span>`],
+        Number.isFinite(xc) ? [`<span class="li"><svg width="12" height="9" style="vertical-align:middle"><rect width="12" height="9" fill="url(#hatch)" stroke="#94A3B8"/></svg>crossover-cold</span>`] : []).join(""));
+      host.select(".note").node().insertAdjacentHTML("beforeend", ` Purple: crossover density (${rec.data}), scaled 0–1 within
+        the genome${Number.isFinite(xc) ? "; hatched: from the median boundary of the crossover-cold region (density below a quarter of the chromosome mean) to the centromere" : ""};
+        crossover density inside the call is ${(+rec.in_out_pooled).toFixed(2)} × that outside. Data:
+        <a href="${REPO}/tree/main/data/recombination/${g}" target="_blank">data/recombination/${g}/</a> (Fig. S2, Table S3).`);
+    }).catch(() => {});
     host.append("div").attr("class", "note").html(`Mean over chromosome arms from telomere (TEL) to centromere (CEN); each feature scaled
       to its 99th percentile and smoothed over 7 of 100 bins, as in Fig. 2. Grey: from the median pericentromere boundary to the centromere.
       ${teRows.length ? "" : "No TE annotation exists for this genome, so there is no transposon line. "}Data:
