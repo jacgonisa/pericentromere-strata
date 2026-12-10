@@ -44,7 +44,7 @@ rcanina	Rosa canina	generated	centromere intervals	rcanina.tsv	data/centromeres/
 rcanina	Rosa canina	generated	TEL→CEN profile	rcanina.tsv	data/profiles/rcanina.tsv	100 bins from telomere (0) to centromere (1), mean over arms	Figs 2, 3a
 rcanina	Rosa canina	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = rcanina; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 rcanina	Rosa canina	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
-stuberosum_t2t	Solanum tuberosum	fetched	gene annotation	SolTub_3.0, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/solanum_tuberosum/	transferred to De_hap2 with Liftoff	check of the Helixer models (Methods S1)
+stuberosum_t2t	Solanum tuberosum	fetched	gene annotation	SolTub_3.0, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/solanum_tuberosum/	transferred to De_hap2 with Liftoff	profile (DM SolTub_3.0); check of the Helixer models (Methods S1)
 stuberosum_t2t	Solanum tuberosum	fetched	assembly	GCA_049996055.1		De_hap2 T2T haplotype	calls
 stuberosum_t2t	Solanum tuberosum	generated	tandem-repeat arrays	tandem_arrays/stuberosum_t2t.bed.gz	data/tandem_arrays/stuberosum_t2t.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
 stuberosum_t2t	Solanum tuberosum	generated	tandem-repeat arrays	trash_arrays/stuberosum_t2t.bed.gz	data/trash_arrays/stuberosum_t2t.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
@@ -56,12 +56,12 @@ stuberosum_t2t	Solanum tuberosum	generated	TEL→CEN profile	stuberosum.tsv	data
 stuberosum_t2t	Solanum tuberosum	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = stuberosum_t2t; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 stuberosum_t2t	Solanum tuberosum	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
 slycopersicum	Solanum lycopersicum	fetched	assembly	SL3.0, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/fasta/solanum_lycopersicum/dna/	soft-masked	profile; calls
-slycopersicum	Solanum lycopersicum	fetched	TE annotation	Ensembl soft-mask (RepeatMasker + Red)		no TE annotation used: soft-masked repeats stand in for transposons (proxy)	profile; calls (LTR term)
 slycopersicum	Solanum lycopersicum	fetched	gene annotation	SL3.0, Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/solanum_lycopersicum/		check of the Helixer models (Methods S1)
 slycopersicum	Solanum lycopersicum	fetched	CENH3 ChIP-seq	SRR32058434		PRJNA1201608	profile; centromere
 slycopersicum	Solanum lycopersicum	fetched	ChIP input	SRR32058433		for CENH3	profile; centromere
 slycopersicum	Solanum lycopersicum	fetched	H3K9me2 ChIP-seq	SRR24709431,SRR24709430			profile
 slycopersicum	Solanum lycopersicum	fetched	DNA methylation (WGBS)	SRR24733354			profile
+slycopersicum	Solanum lycopersicum	generated	TE annotation	EDTA 2.3.0, this study	data/te_annotations/slycopersicum.EDTA.TEanno.gff3.gz	EDTA 2.3.0 (--sensitive 0 --anno 1), whole genome; also .TEanno.sum and .TElib.fa.gz	profile; calls (LTR term)
 slycopersicum	Solanum lycopersicum	generated	gene annotation	Helixer 0.3.6, this study	data/gene_spans/slycopersicum.helixer.bed.gz	gene spans of Helixer 0.3.6 gene models (land_plant model, whole genome); full GFF3 on Zenodo with the paper	profile; calls (gene term)
 slycopersicum	Solanum lycopersicum	generated	tandem-repeat arrays	tandem_arrays/slycopersicum.bed.gz	data/tandem_arrays/slycopersicum.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
 slycopersicum	Solanum lycopersicum	generated	tandem-repeat arrays	trash_arrays/slycopersicum.bed.gz	data/trash_arrays/slycopersicum.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls
@@ -70,9 +70,9 @@ slycopersicum	Solanum lycopersicum	generated	TEL→CEN profile	slycopersicum.tsv
 slycopersicum	Solanum lycopersicum	generated	pericentromere calls	pericentromere_calls.tsv	data/pericentromere_calls.tsv	rows with species = slycopersicum; v2 (primary) and v1 per chromosome	Figs 1d, 2, 3; Table S1
 slycopersicum	Solanum lycopersicum	generated	summary	Table_S1.tsv	data/Table_S1.tsv	breadth, contrast, core satellite share	Table S1, Fig. 3b
 oaustraliensis	Oryza australiensis	fetched	assembly	GCA_057379705.1		T2T	profile; calls
-oaustraliensis	Oryza australiensis	generated	TE annotation	WindowMasker soft-mask, run here		no TE annotation on this assembly: WindowMasker repeats stand in for transposons (proxy)	profile; calls (LTR term)
 oaustraliensis	Oryza australiensis	fetched	gene annotation	IRGSP-1.0 (O. sativa), Ensembl Plants 60	http://ftp.ensemblgenomes.org/pub/plants/release-60/gff3/oryza_sativa/	transferred with Liftoff	check of the Helixer models (Methods S1)
 oaustraliensis	Oryza australiensis	fetched	CENH3 ChIP-seq	DRR848186			profile; centromere
+oaustraliensis	Oryza australiensis	generated	TE annotation	EDTA 2.3.0, this study	data/te_annotations/oaustraliensis.EDTA.TEanno.gff3.gz	EDTA 2.3.0 (--sensitive 0 --anno 1), whole genome; also .TEanno.sum and .TElib.fa.gz	profile; calls (LTR term)
 oaustraliensis	Oryza australiensis	generated	gene annotation	Helixer 0.3.6, this study	data/gene_spans/oaustraliensis.helixer.bed.gz	gene spans of Helixer 0.3.6 gene models (land_plant model, whole genome); full GFF3 on Zenodo with the paper	profile; calls (gene term)
 oaustraliensis	Oryza australiensis	generated	tandem-repeat arrays	tandem_arrays/oaustraliensis.bed.gz	data/tandem_arrays/oaustraliensis.bed.gz	FasTAN arrays >= 1 kb: chromosome, start, end, period, identity	core satellite share
 oaustraliensis	Oryza australiensis	generated	tandem-repeat arrays	trash_arrays/oaustraliensis.bed.gz	data/trash_arrays/oaustraliensis.bed.gz	TRASH 2.7.2 arrays (-m 1000 -i 7): chromosome, start, end, period (median repeat width), class, repeats	calls

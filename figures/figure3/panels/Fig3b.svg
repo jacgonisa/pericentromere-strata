@@ -26,7 +26,7 @@
   </clipPath>
 </defs>
 <g clip-path='url(#cpMC4wMHw0NzkuMDZ8MC4wMHwyMDkuNzY=)'>
-<rect x='0.000000000000064' y='0.00' width='479.06' height='209.76' style='stroke-width: 0.68; stroke: #FFFFFF; fill: #FFFFFF;' />
+<rect x='0.00' y='0.00' width='479.06' height='209.76' style='stroke-width: 0.68; stroke: #FFFFFF; fill: #FFFFFF;' />
 </g>
 <defs>
   <clipPath id='cpMzMuMjd8Mzg1LjUxfDUuNjd8MTg2LjY3'>
@@ -43,38 +43,38 @@
 <text x='383.37' y='125.54' text-anchor='end' style='font-size: 7.00px;fill: #475569; font-family: "Liberation Sans";' textLength='64.20px' lengthAdjust='spacingAndGlyphs'>Walled, satellite core</text>
 <text x='147.10' y='185.88' text-anchor='end' style='font-size: 7.00px;fill: #475569; font-family: "Liberation Sans";' textLength='48.44px' lengthAdjust='spacingAndGlyphs'>Naked, TE core</text>
 <text x='383.37' y='185.88' text-anchor='end' style='font-size: 7.00px;fill: #475569; font-family: "Liberation Sans";' textLength='49.31px' lengthAdjust='spacingAndGlyphs'>Walled, TE core</text>
-<circle cx='188.73' cy='27.61' r='3.58' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
-<circle cx='286.84' cy='62.46' r='2.93' style='stroke-width: 0.53; stroke: #C2410C; stroke-opacity: 0.90;' />
-<circle cx='240.15' cy='60.97' r='3.32' style='stroke-width: 0.53; stroke: #C2410C; stroke-opacity: 0.90;' />
-<circle cx='316.01' cy='163.35' r='1.65' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
-<circle cx='298.23' cy='159.52' r='3.32' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
-<circle cx='355.96' cy='167.62' r='3.68' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
-<circle cx='314.38' cy='150.52' r='3.05' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
-<circle cx='216.78' cy='91.42' r='2.77' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
-<circle cx='371.08' cy='104.98' r='2.77' style='stroke-width: 0.53; stroke: #2563EB; stroke-opacity: 0.90;' />
-<circle cx='356.09' cy='162.22' r='3.25' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
+<circle cx='188.73' cy='27.61' r='3.68' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
+<circle cx='286.84' cy='62.46' r='3.00' style='stroke-width: 0.53; stroke: #C2410C; stroke-opacity: 0.90;' />
+<circle cx='240.15' cy='60.97' r='3.40' style='stroke-width: 0.53; stroke: #C2410C; stroke-opacity: 0.90;' />
+<circle cx='316.01' cy='163.35' r='1.67' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
+<circle cx='298.23' cy='159.52' r='3.41' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
+<circle cx='371.38' cy='167.62' r='3.08' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
+<circle cx='302.26' cy='150.52' r='3.09' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
+<circle cx='216.78' cy='91.42' r='2.83' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
+<circle cx='371.08' cy='104.98' r='2.83' style='stroke-width: 0.53; stroke: #2563EB; stroke-opacity: 0.90;' />
+<circle cx='356.09' cy='162.22' r='3.33' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
 <circle cx='122.02' cy='167.62' r='1.12' style='stroke-width: 0.53; stroke: none; fill: #6B8E23; fill-opacity: 0.90;' />
-<circle cx='76.32' cy='167.62' r='2.08' style='stroke-width: 0.53; stroke: #6B8E23; stroke-opacity: 0.90;' />
-<circle cx='65.08' cy='167.62' r='2.74' style='stroke-width: 0.53; stroke: none; fill: #00897B; fill-opacity: 0.90;' />
-<circle cx='67.64' cy='167.62' r='2.63' style='stroke-width: 0.53; stroke: none; fill: #00897B; fill-opacity: 0.90;' />
-<circle cx='329.28' cy='10.85' r='2.77' style='stroke-width: 0.53; stroke: #B7791F; stroke-opacity: 0.90;' />
-<circle cx='65.76' cy='167.62' r='2.48' style='stroke-width: 0.53; stroke: #6B8E23; stroke-opacity: 0.90;' />
-<circle cx='252.52' cy='102.54' r='2.54' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
-<circle cx='131.51' cy='167.62' r='2.01' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
-<line x1='182.82' y1='30.96' x2='186.76' y2='28.73' style='stroke-width: 0.50; stroke: #737373;' />
-<line x1='285.53' y1='67.67' x2='286.47' y2='63.96' style='stroke-width: 0.50; stroke: #737373;' />
-<line x1='242.59' y1='55.80' x2='240.84' y2='59.51' style='stroke-width: 0.50; stroke: #737373;' />
-<line x1='216.29' y1='86.24' x2='216.64' y2='89.92' style='stroke-width: 0.50; stroke: #737373;' />
-<line x1='366.98' y1='104.61' x2='368.19' y2='104.72' style='stroke-width: 0.50; stroke: #737373;' />
+<circle cx='76.32' cy='167.62' r='2.11' style='stroke-width: 0.53; stroke: #6B8E23; stroke-opacity: 0.90;' />
+<circle cx='65.08' cy='167.62' r='2.81' style='stroke-width: 0.53; stroke: none; fill: #00897B; fill-opacity: 0.90;' />
+<circle cx='67.64' cy='167.62' r='2.68' style='stroke-width: 0.53; stroke: none; fill: #00897B; fill-opacity: 0.90;' />
+<circle cx='329.28' cy='10.85' r='2.84' style='stroke-width: 0.53; stroke: #B7791F; stroke-opacity: 0.90;' />
+<circle cx='65.76' cy='167.62' r='2.53' style='stroke-width: 0.53; stroke: #6B8E23; stroke-opacity: 0.90;' />
+<circle cx='252.52' cy='102.54' r='2.60' style='stroke-width: 0.53; stroke: none; fill: #2563EB; fill-opacity: 0.90;' />
+<circle cx='131.51' cy='167.62' r='2.04' style='stroke-width: 0.53; stroke: none; fill: #C2410C; fill-opacity: 0.90;' />
+<line x1='182.89' y1='30.92' x2='186.76' y2='28.73' style='stroke-width: 0.50; stroke: #737373;' />
+<line x1='285.66' y1='67.56' x2='286.50' y2='63.96' style='stroke-width: 0.50; stroke: #737373;' />
+<line x1='242.74' y1='55.73' x2='240.87' y2='59.51' style='stroke-width: 0.50; stroke: #737373;' />
+<line x1='216.41' y1='86.28' x2='216.67' y2='89.92' style='stroke-width: 0.50; stroke: #737373;' />
+<line x1='367.08' y1='104.84' x2='368.16' y2='104.88' style='stroke-width: 0.50; stroke: #737373;' />
 <line x1='329.28' y1='22.48' x2='329.28' y2='12.35' style='stroke-width: 0.50; stroke: #737373;' />
-<line x1='258.36' y1='105.85' x2='254.49' y2='103.65' style='stroke-width: 0.50; stroke: #737373;' />
-<text x='174.71' y='36.88' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #C2410C; font-family: "Liberation Sans";' textLength='28.25px' lengthAdjust='spacingAndGlyphs'>A. thaliana</text>
-<text x='272.77' y='71.76' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #C2410C; font-family: "Liberation Sans";' textLength='21.94px' lengthAdjust='spacingAndGlyphs'>A. lyrata</text>
-<text x='254.03' y='55.87' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #C2410C; font-family: "Liberation Sans";' textLength='19.28px' lengthAdjust='spacingAndGlyphs'>B. rapa</text>
-<text x='202.69' y='86.24' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #2563EB; font-family: "Liberation Sans";' textLength='23.61px' lengthAdjust='spacingAndGlyphs'>O. sativa</text>
-<text x='354.54' y='106.67' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #2563EB; font-family: "Liberation Sans";' textLength='21.28px' lengthAdjust='spacingAndGlyphs'>Z. mays</text>
+<line x1='258.55' y1='105.96' x2='254.49' y2='103.65' style='stroke-width: 0.50; stroke: #737373;' />
+<text x='174.87' y='36.84' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #C2410C; font-family: "Liberation Sans";' textLength='28.25px' lengthAdjust='spacingAndGlyphs'>A. thaliana</text>
+<text x='272.89' y='71.68' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #C2410C; font-family: "Liberation Sans";' textLength='21.94px' lengthAdjust='spacingAndGlyphs'>A. lyrata</text>
+<text x='254.18' y='55.83' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #C2410C; font-family: "Liberation Sans";' textLength='19.28px' lengthAdjust='spacingAndGlyphs'>B. rapa</text>
+<text x='202.81' y='86.28' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #2563EB; font-family: "Liberation Sans";' textLength='23.61px' lengthAdjust='spacingAndGlyphs'>O. sativa</text>
+<text x='354.64' y='106.90' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #2563EB; font-family: "Liberation Sans";' textLength='21.28px' lengthAdjust='spacingAndGlyphs'>Z. mays</text>
 <text x='329.28' y='28.40' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #B7791F; font-family: "Liberation Sans";' textLength='30.23px' lengthAdjust='spacingAndGlyphs'>A. fimbriata</text>
-<text x='266.42' y='111.77' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #2563EB; font-family: "Liberation Sans";' textLength='35.92px' lengthAdjust='spacingAndGlyphs'>B. distachyon</text>
+<text x='266.69' y='111.88' text-anchor='middle' style='font-size: 6.00px; font-style: italic;fill: #2563EB; font-family: "Liberation Sans";' textLength='35.92px' lengthAdjust='spacingAndGlyphs'>B. distachyon</text>
 <line x1='63.34' y1='171.90' x2='67.64' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='84.81' y1='138.56' x2='65.08' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='59.04' y1='145.39' x2='65.76' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
@@ -82,7 +82,7 @@
 <line x1='138.51' y1='146.66' x2='131.51' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='286.71' y1='162.85' x2='316.01' y2='163.35' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='299.60' y1='153.80' x2='298.23' y2='159.52' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
-<line x1='321.08' y1='175.08' x2='355.96' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
+<line x1='321.08' y1='175.08' x2='371.38' y2='167.62' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <line x1='361.89' y1='155.39' x2='356.09' y2='162.22' style='stroke-width: 0.50; stroke: #737373; stroke-linecap: butt;' />
 <text x='44.01' y='176.82' style='font-size: 6.00px; font-style: italic;fill: #00897B; font-family: "Liberation Sans";' textLength='38.27px' lengthAdjust='spacingAndGlyphs'>C. sorokiniana</text>
 <text x='84.81' y='137.92' style='font-size: 6.00px; font-style: italic;fill: #00897B; font-family: "Liberation Sans";' textLength='33.92px' lengthAdjust='spacingAndGlyphs'>C. reinhardtii</text>
@@ -119,42 +119,39 @@
 <text x='364.04' y='194.63' text-anchor='middle' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='13.61px' lengthAdjust='spacingAndGlyphs'>0.75</text>
 <text x='209.39' y='202.64' text-anchor='middle' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='178.05px' lengthAdjust='spacingAndGlyphs'>Pericentromere breadth (median fraction of chromosome)</text>
 <text transform='translate(13.32,96.17) rotate(-90)' text-anchor='middle' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='104.97px' lengthAdjust='spacingAndGlyphs'>Satellite share of centromere core</text>
-<rect x='392.49' y='36.00' width='53.23' height='52.28' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<text x='392.49' y='41.54' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='18.30px' lengthAdjust='spacingAndGlyphs'>Clade</text>
-<rect x='392.49' y='45.75' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<circle cx='396.74' cy='50.01' r='2.40' style='stroke-width: 0.53; stroke: #00897B; stroke-opacity: 0.90; fill: #00897B; fill-opacity: 0.90;' />
-<rect x='392.49' y='54.26' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<circle cx='396.74' cy='58.51' r='2.40' style='stroke-width: 0.53; stroke: #6B8E23; stroke-opacity: 0.90; fill: #6B8E23; fill-opacity: 0.90;' />
-<rect x='392.49' y='62.76' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<circle cx='396.74' cy='67.01' r='2.40' style='stroke-width: 0.53; stroke: #B7791F; stroke-opacity: 0.90; fill: #B7791F; fill-opacity: 0.90;' />
-<rect x='392.49' y='71.27' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<circle cx='396.74' cy='75.52' r='2.40' style='stroke-width: 0.53; stroke: #C2410C; stroke-opacity: 0.90; fill: #C2410C; fill-opacity: 0.90;' />
-<rect x='392.49' y='79.77' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<circle cx='396.74' cy='84.02' r='2.40' style='stroke-width: 0.53; stroke: #2563EB; stroke-opacity: 0.90; fill: #2563EB; fill-opacity: 0.90;' />
-<text x='404.48' y='52.41' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='41.23px' lengthAdjust='spacingAndGlyphs'>Chlorophytes</text>
-<text x='404.48' y='60.92' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='35.00px' lengthAdjust='spacingAndGlyphs'>Bryophytes</text>
-<text x='404.48' y='69.42' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='29.97px' lengthAdjust='spacingAndGlyphs'>Magnoliid</text>
-<text x='404.48' y='77.93' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='26.84px' lengthAdjust='spacingAndGlyphs'>Eudicots</text>
-<text x='404.48' y='86.43' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='30.33px' lengthAdjust='spacingAndGlyphs'>Monocots</text>
-<rect x='392.49' y='91.11' width='78.06' height='35.63' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<text x='392.49' y='96.65' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='78.06px' lengthAdjust='spacingAndGlyphs'>Wall contrast (Cohen's d)</text>
-<rect x='392.49' y='100.87' width='8.87' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<circle cx='396.92' cy='105.12' r='2.41' style='stroke-width: 0.53; stroke: #000000; stroke-opacity: 0.90; fill: #000000; fill-opacity: 0.90;' />
-<rect x='392.49' y='109.37' width='8.87' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<circle cx='396.92' cy='113.62' r='3.10' style='stroke-width: 0.53; stroke: #000000; stroke-opacity: 0.90; fill: #000000; fill-opacity: 0.90;' />
-<rect x='392.49' y='117.87' width='8.87' height='8.87' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<circle cx='396.92' cy='122.31' r='3.60' style='stroke-width: 0.53; stroke: #000000; stroke-opacity: 0.90; fill: #000000; fill-opacity: 0.90;' />
-<text x='404.84' y='107.53' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='3.89px' lengthAdjust='spacingAndGlyphs'>2</text>
-<text x='404.84' y='116.03' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='3.89px' lengthAdjust='spacingAndGlyphs'>3</text>
-<text x='404.84' y='124.72' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='3.89px' lengthAdjust='spacingAndGlyphs'>4</text>
-<rect x='392.49' y='129.58' width='51.29' height='26.77' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<text x='392.49' y='135.12' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='39.30px' lengthAdjust='spacingAndGlyphs'>CENH3 data</text>
-<rect x='392.49' y='139.34' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<circle cx='396.74' cy='143.59' r='2.40' style='stroke-width: 0.53; stroke: none; fill: #000000; fill-opacity: 0.90;' />
-<rect x='392.49' y='147.84' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<circle cx='396.74' cy='152.09' r='2.40' style='stroke-width: 0.53; stroke: #000000; stroke-opacity: 0.90;' />
-<text x='404.48' y='146.00' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='27.64px' lengthAdjust='spacingAndGlyphs'>available</text>
-<text x='404.48' y='154.50' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='39.30px' lengthAdjust='spacingAndGlyphs'>not available</text>
+<rect x='392.49' y='40.43' width='53.23' height='52.28' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<text x='392.49' y='45.97' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='18.30px' lengthAdjust='spacingAndGlyphs'>Clade</text>
+<rect x='392.49' y='50.19' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<circle cx='396.74' cy='54.44' r='2.40' style='stroke-width: 0.53; stroke: #00897B; stroke-opacity: 0.90; fill: #00897B; fill-opacity: 0.90;' />
+<rect x='392.49' y='58.69' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<circle cx='396.74' cy='62.94' r='2.40' style='stroke-width: 0.53; stroke: #6B8E23; stroke-opacity: 0.90; fill: #6B8E23; fill-opacity: 0.90;' />
+<rect x='392.49' y='67.20' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<circle cx='396.74' cy='71.45' r='2.40' style='stroke-width: 0.53; stroke: #B7791F; stroke-opacity: 0.90; fill: #B7791F; fill-opacity: 0.90;' />
+<rect x='392.49' y='75.70' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<circle cx='396.74' cy='79.95' r='2.40' style='stroke-width: 0.53; stroke: #C2410C; stroke-opacity: 0.90; fill: #C2410C; fill-opacity: 0.90;' />
+<rect x='392.49' y='84.20' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<circle cx='396.74' cy='88.46' r='2.40' style='stroke-width: 0.53; stroke: #2563EB; stroke-opacity: 0.90; fill: #2563EB; fill-opacity: 0.90;' />
+<text x='404.48' y='56.85' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='41.23px' lengthAdjust='spacingAndGlyphs'>Chlorophytes</text>
+<text x='404.48' y='65.35' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='35.00px' lengthAdjust='spacingAndGlyphs'>Bryophytes</text>
+<text x='404.48' y='73.86' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='29.97px' lengthAdjust='spacingAndGlyphs'>Magnoliid</text>
+<text x='404.48' y='82.36' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='26.84px' lengthAdjust='spacingAndGlyphs'>Eudicots</text>
+<text x='404.48' y='90.86' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='30.33px' lengthAdjust='spacingAndGlyphs'>Monocots</text>
+<rect x='392.49' y='95.54' width='78.06' height='26.77' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<text x='392.49' y='101.09' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='78.06px' lengthAdjust='spacingAndGlyphs'>Wall contrast (Cohen's d)</text>
+<rect x='392.49' y='105.30' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<circle cx='396.74' cy='109.55' r='2.46' style='stroke-width: 0.53; stroke: #000000; stroke-opacity: 0.90; fill: #000000; fill-opacity: 0.90;' />
+<rect x='392.49' y='113.80' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<circle cx='396.74' cy='118.06' r='3.18' style='stroke-width: 0.53; stroke: #000000; stroke-opacity: 0.90; fill: #000000; fill-opacity: 0.90;' />
+<text x='404.48' y='111.96' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='3.89px' lengthAdjust='spacingAndGlyphs'>2</text>
+<text x='404.48' y='120.47' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='3.89px' lengthAdjust='spacingAndGlyphs'>3</text>
+<rect x='392.49' y='125.14' width='51.29' height='26.77' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<text x='392.49' y='130.69' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='39.30px' lengthAdjust='spacingAndGlyphs'>CENH3 data</text>
+<rect x='392.49' y='134.90' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<circle cx='396.74' cy='139.15' r='2.40' style='stroke-width: 0.53; stroke: none; fill: #000000; fill-opacity: 0.90;' />
+<rect x='392.49' y='143.41' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<circle cx='396.74' cy='147.66' r='2.40' style='stroke-width: 0.53; stroke: #000000; stroke-opacity: 0.90;' />
+<text x='404.48' y='141.56' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='27.64px' lengthAdjust='spacingAndGlyphs'>available</text>
+<text x='404.48' y='150.07' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='39.30px' lengthAdjust='spacingAndGlyphs'>not available</text>
 </g>
 </g>
 </svg>

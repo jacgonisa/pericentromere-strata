@@ -4,8 +4,8 @@ Arabidopsis lyrata	sat	centromeric-satellite peak	CEN180:165-182	classified (EDT
 Brassica rapa	sat	centromeric-satellite peak	CentBr:170-182; CentBr:345-360	classified (EDTA)	10/10	0.46 (0.42-0.50)	3.4	0.45	0.67	0.31	0.81
 Rosa canina	sat+te	centromeric-satellite peak (approx. on ATHILA-type chromosomes)	CANR4:145-165	classified (EDTA)	28/28	0.64 (0.47-0.74)	1.38	0.33	0.03	0.04	0.07
 Solanum tuberosum	te	CENH3 ChIP-seq peak (HuaShu4 reads on Desiree hap2; 9 of 12 chromosomes, 1-3 have no peak)	-	classified (EDTA)	12/12	0.60 (0.52-0.61)	3.41	0.41	0.05	0.59	0.87
-Solanum lycopersicum	te	CENH3 ChIP-seq peak	-	soft-mask proxy	12/12	0.73 (0.67-0.76)	4.17	0.27	0.0	0.78	0.94
-Oryza australiensis	sat	CENH3 ChIP-seq peak	CentO:150-160	soft-mask proxy	10/12	0.63 (0.59-0.81)	2.92	0.24	0.11	0.62	0.89
+Solanum lycopersicum	te	CENH3 ChIP-seq peak	-	classified (EDTA)	12/12	0.77 (0.69-0.80)	2.83	0.23	0.0	0.35	0.47
+Oryza australiensis	sat	CENH3 ChIP-seq peak	CentO:150-160	classified (EDTA)	10/12	0.61 (0.58-0.73)	2.85	0.32	0.11	0.7	0.86
 Oryza sativa	sat	centromeric-satellite peak	CentO:150-168	classified (EDTA)	12/12	0.41 (0.32-0.49)	2.46	0.59	0.48	0.32	0.8
 Zea mays	sat	centromeric-satellite peak	CentC:150-160	soft-mask proxy	10/10	0.77 (0.66-0.84)	2.46	0.17	0.39	0.27	0.34
 Triticum aestivum	te	published coordinates (CENH3 ChIP-seq; CS-IAAS, Nature Genetics 2025)	-	RepeatMasker RL* classes	21/21	0.73 (0.67-0.78)	3.27	0.25	0.03	0.11	0.15
