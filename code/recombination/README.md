@@ -11,6 +11,8 @@ recomb_prep_<genome>.py   download one study's crossovers / map, convert it, lif
                           Yan et al. 2022 F1 reads (running; not in the tables yet)
 recomb_lift.py            move positions from the study's assembly onto ours: +-250 bp around each position aligned with
                           minimap2 -x sr, kept at MAPQ >= 30 over >= 80% of the flank, placed by walking the alignment
+recomb_spans.py           marker datasets: first-last marker per chromosome -> span.bed (density is computed
+                          within it; windows outside and chromosomes without markers are missing, not zero)
 recomb_profile.py         per-window crossover density, folded TEL->CEN; per chromosome: inside/outside the call, and the
                           crossover-cold region (smoothed density < 0.25 x chromosome mean, outward from the centromere)
                           -> co_profile.tsv, compare_chrom.tsv, co_fold.tsv
