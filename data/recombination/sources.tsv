@@ -10,3 +10,4 @@ bdistachyon	genetic map, Bd21 x Bd1-1 RILs	Woods et al. 2017, doi:10.1104/pp.16.
 creinhardtii	crossovers, sequenced tetrads	Liu et al. 2018, doi:10.1038/s41559-017-0372-7	v5.5	crossovers
 ppatens	genetic map, 188 haploid lines, 194 markers	Kamisugi et al. 2008, doi:10.1111/j.1365-313X.2008.03637.x	marker sequences	cM from marker intervals
 mpolymorpha	population recombination rate, 104 accessions	Beaulieu et al. 2025, doi:10.1038/s41588-024-02071-4	v6.1	LD-based rate (ReLERNN)
+zjujuba	crossovers re-called from F1 reads, JMS2 x Jiaocheng 5 (135 F1, both parents)	Yan et al. 2022, doi:10.3389/fpls.2022.1001850 (reads PRJNA877294)	none (reads aligned to our assembly)	crossovers

@@ -8,7 +8,7 @@ with the v2 pericentromere calls (Fig. S2, Table S3, Methods S1). Results and pe
 ```
 recomb_prep_<genome>.py   download one study's crossovers / map, convert it, lift it -> data/recombination/<genome>/events.tsv
                           (Marchantia: rate.bed); jujube: recomb_prep_zjujuba*.{sh,py} re-call crossovers from the
-                          Yan et al. 2022 F1 reads (running; not in the tables yet)
+                          Yan et al. 2022 F1 reads (no lift)
 recomb_lift.py            move positions from the study's assembly onto ours: +-250 bp around each position aligned with
                           minimap2 -x sr, kept at MAPQ >= 30 over >= 80% of the flank, placed by walking the alignment
 recomb_spans.py           marker datasets: first-last marker per chromosome -> span.bed (density is computed

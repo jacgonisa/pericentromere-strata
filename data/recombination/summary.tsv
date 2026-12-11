@@ -7,6 +7,7 @@ zmays_t2t	Z. mays	IBM Syn10 DH (B73 x Mo17; Liu 2015), B73 v2 -> Mo17	30372.2	10
 creinhardtii	C. reinhardtii	tetrads (Liu 2018), v5.5 -> v6	494.0	17	0.111	0.039	0.322	0.003	0.052	2.429	0.05405	0.9583	
 osativa	O. sativa	rice NAM RIL crossovers (Chen 2026), IRGSP-1.0 -> T2T-NIP	491066.0	12	0.4	0.212	0.404	0.39	0.208	2.459	0.4072	0.5947	0.918
 bdistachyon	B. distachyon	Bd21 x Bd1-1 RILs (Woods 2017), Bd21 v2 -> T2T	3326.3	5	0.467	0.265	0.411	0.341	0.195	2.156	0.4904	0.4951	0.8966
+zjujuba	Z. jujuba	JMS2 x Jiaocheng 5 F1, crossovers re-called from reads (Yan 2022), no lift	2423.1	12	0.221	0.137	0.562	0.481	0.01	1.607	0.2087	0.7849	0.9962
 athaliana	A. thaliana	Col x Ler F2 crossovers (Lian 2022), TAIR10 -> Col-CEN	13166.0	5	0.337	0.244	0.635	0.646	0.49	3.956	0.3419	0.6878	0.8546
 ppatens	P. patens	188 haploid lines, 194 markers (Kamisugi 2008)	2795.8	22	0.302	0.301	0.996	0.726	0.011	1.254	0.1866	0.573	
 mpolymorpha	M. polymorpha	LD-based rate, 104 accessions (Beaulieu 2025), v6.1 -> v7.1	32.6	8	0.13	0.134	1.037	0.898	0.0	1.661	0.08022		
