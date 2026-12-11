@@ -1,20 +1,20 @@
-Species	Mode	Centromere interval	Centromeric satellite (period band, bp)	LTR term	Chromosomes called	Breadth, median (IQR)	Contrast d, median	Folded boundary	Core satellite share	v1 breadth, median	v1-v2 Jaccard, median
-Arabidopsis thaliana	sat	centromeric-satellite peak	CEN178:170-186	classified (EDTA)	5/5	0.34 (0.33-0.35)	3.96	0.69	0.88	0.22	0.66
-Arabidopsis lyrata	sat	centromeric-satellite peak	CEN180:165-182	classified (EDTA)	8/8	0.57 (0.52-0.59)	2.71	0.5	0.66	0.31	0.57
-Brassica rapa	sat	centromeric-satellite peak	CentBr:170-182; CentBr:345-360	classified (EDTA)	10/10	0.46 (0.42-0.50)	3.4	0.45	0.67	0.31	0.81
-Rosa canina	sat+te	centromeric-satellite peak (approx. on ATHILA-type chromosomes)	CANR4:145-165	classified (EDTA)	28/28	0.64 (0.47-0.74)	1.38	0.33	0.03	0.04	0.07
-Solanum tuberosum	te	CENH3 ChIP-seq peak (HuaShu4 reads on Desiree hap2; 9 of 12 chromosomes, 1-3 have no peak)	-	classified (EDTA)	12/12	0.60 (0.52-0.61)	3.41	0.41	0.05	0.59	0.87
-Solanum lycopersicum	te	CENH3 ChIP-seq peak	-	classified (EDTA)	12/12	0.77 (0.69-0.80)	2.83	0.23	0.0	0.35	0.47
-Oryza australiensis	sat	CENH3 ChIP-seq peak	CentO:150-160	classified (EDTA)	10/12	0.61 (0.58-0.73)	2.85	0.32	0.11	0.7	0.86
-Oryza sativa	sat	centromeric-satellite peak	CentO:150-168	classified (EDTA)	12/12	0.41 (0.32-0.49)	2.46	0.59	0.48	0.32	0.8
-Zea mays	sat	centromeric-satellite peak	CentC:150-160	soft-mask proxy	10/10	0.77 (0.66-0.84)	2.46	0.17	0.39	0.27	0.34
-Triticum aestivum	te	published coordinates (CENH3 ChIP-seq; CS-IAAS, Nature Genetics 2025)	-	RepeatMasker RL* classes	21/21	0.73 (0.67-0.78)	3.27	0.25	0.03	0.11	0.15
-Physcomitrium patens	te	CENH3 ChIP-seq peak (GSA CRA010943/44 IP, CRA010946/47 input; 26 of 27 chromosomes)	-	classified (EDTA)	27/27	0.19 (0.10-0.42)	1.25	0.57	0.0	0.21	0.66
-Marchantia polymorpha	te	181/165-bp satellite arrays (CentroMiner; Hi-C centromere clustering, low mCHG)	-	classified (EDTA)	8/8	0.08 (0.05-0.17)	1.66		0.0	0.07	0.42
-Chlamydomonas reinhardtii	te	CENH3 ChIP-seq peak	-	classified (EDTA), LTR + LINE	17/17	0.05 (0.05-0.09)	2.43	0.96	0.0	0.11	0.3
-Chlorella sorokiniana	te	CENH3 ChIP-seq peak	-	classified (EDTA)	12/12	0.06 (0.05-0.07)	2.26	0.94	0.0	0.16	0.3
-Luzula sylvatica	holo	none (holocentric)	Lusy1:120-128; Lusy2:170-178	classified (EDTA)	6/6	0.39 (0.36-0.41)				0.39	1.0
-Aristolochia fimbriata	sat	published coordinates	CEN34:30-38	classified (EDTA)	7/7	0.67 (0.66-0.69)	2.47	0.33	0.99	0.5	0.77
-Anthoceros agrestis	te	chromosome midpoint (approx.)	-	classified (EDTA)	6/6	0.06 (0.04-0.11)	2.07	0.37	0.0	0.05	0.64
-Brachypodium distachyon	sat	centromeric-satellite peak (matches CENH3 ChIP-seq)	CentBd:150-165	classified (EDTA)	5/5	0.49 (0.45-0.50)	2.16	0.5	0.41	0.16	0.35
-Ziziphus jujuba	te	CENH3 ChIP-seq peak (Dongzao reads, GSA CRA037441; 12 of 12 chromosomes)	-	classified (EDTA)	12/12	0.21 (0.15-0.30)	1.61	0.78	0.0	0.23	0.89
+Species	Mode	Centromere interval	Centromeric satellite (period band, bp)	LTR term	Chromosomes called	Breadth, median (IQR)	Contrast d, median	Folded boundary	Core satellite share
+Arabidopsis thaliana	sat	centromeric-satellite peak	CEN178:170-186	classified (EDTA)	5/5	0.34 (0.33-0.35)	3.96	0.69	0.88
+Arabidopsis lyrata	sat	centromeric-satellite peak	CEN180:165-182	classified (EDTA)	8/8	0.57 (0.52-0.59)	2.71	0.5	0.66
+Brassica rapa	sat	centromeric-satellite peak	CentBr:170-182; CentBr:345-360	classified (EDTA)	10/10	0.46 (0.42-0.50)	3.4	0.45	0.67
+Rosa canina	sat+te	centromeric-satellite peak (approx. on ATHILA-type chromosomes)	CANR4:145-165	classified (EDTA)	28/28	0.64 (0.47-0.74)	1.38	0.33	0.03
+Solanum tuberosum	te	CENH3 ChIP-seq peak (HuaShu4 reads on Desiree hap2; 9 of 12 chromosomes, 1-3 have no peak)	-	classified (EDTA)	12/12	0.60 (0.52-0.61)	3.41	0.41	0.05
+Solanum lycopersicum	te	CENH3 ChIP-seq peak	-	classified (EDTA)	12/12	0.77 (0.69-0.80)	2.83	0.23	0.0
+Oryza australiensis	sat	CENH3 ChIP-seq peak	CentO:150-160	classified (EDTA)	10/12	0.61 (0.58-0.73)	2.85	0.32	0.11
+Oryza sativa	sat	centromeric-satellite peak	CentO:150-168	classified (EDTA)	12/12	0.41 (0.32-0.49)	2.46	0.59	0.48
+Zea mays	sat	centromeric-satellite peak	CentC:150-160	soft-mask proxy	10/10	0.77 (0.66-0.84)	2.46	0.17	0.39
+Triticum aestivum	te	published coordinates (CENH3 ChIP-seq; CS-IAAS, Nature Genetics 2025)	-	RepeatMasker RL* classes	21/21	0.73 (0.67-0.78)	3.27	0.25	0.03
+Physcomitrium patens	te	CENH3 ChIP-seq peak (GSA CRA010943/44 IP, CRA010946/47 input; 26 of 27 chromosomes)	-	classified (EDTA)	27/27	0.19 (0.10-0.42)	1.25	0.57	0.0
+Marchantia polymorpha	te	181/165-bp satellite arrays (CentroMiner; Hi-C centromere clustering, low mCHG)	-	classified (EDTA)	8/8	0.08 (0.05-0.17)	1.66		0.0
+Chlamydomonas reinhardtii	te	CENH3 ChIP-seq peak	-	classified (EDTA), LTR + LINE	17/17	0.05 (0.05-0.09)	2.43	0.96	0.0
+Chlorella sorokiniana	te	CENH3 ChIP-seq peak	-	classified (EDTA)	12/12	0.06 (0.05-0.07)	2.26	0.94	0.0
+Luzula sylvatica	holo	none (holocentric)	Lusy1:120-128; Lusy2:170-178	classified (EDTA)	6/6	0.39 (0.36-0.41)			
+Aristolochia fimbriata	sat	published coordinates	CEN34:30-38	classified (EDTA)	7/7	0.67 (0.66-0.69)	2.47	0.33	0.99
+Anthoceros agrestis	te	chromosome midpoint (approx.)	-	classified (EDTA)	6/6	0.06 (0.04-0.11)	2.07	0.37	0.0
+Brachypodium distachyon	sat	centromeric-satellite peak (matches CENH3 ChIP-seq)	CentBd:150-165	classified (EDTA)	5/5	0.49 (0.45-0.50)	2.16	0.5	0.41
+Ziziphus jujuba	te	CENH3 ChIP-seq peak (Dongzao reads, GSA CRA037441; 12 of 12 chromosomes)	-	classified (EDTA)	12/12	0.21 (0.15-0.30)	1.61	0.78	0.0

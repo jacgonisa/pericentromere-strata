@@ -26,32 +26,32 @@
   </clipPath>
 </defs>
 <g clip-path='url(#cpMC4wMHw0NzkuMDZ8MC4wMHwzMS4xOA==)'>
-<rect x='31.79' y='7.22' width='160.89' height='16.73' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<text x='37.46' y='12.71' style='font-size: 7.00px; font-weight: bold; font-family: "Liberation Sans";' textLength='67.66px' lengthAdjust='spacingAndGlyphs'>Genomic annotation</text>
-<rect x='37.46' y='16.87' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<line x1='38.59' y1='20.41' x2='47.66' y2='20.41' style='stroke-width: 0.75; stroke: #1B9E77; stroke-linecap: butt;' />
-<rect x='75.64' y='16.87' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<line x1='76.77' y1='20.41' x2='85.84' y2='20.41' style='stroke-width: 0.75; stroke: #377EB8; stroke-linecap: butt;' />
-<rect x='134.81' y='16.87' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<line x1='135.95' y1='20.41' x2='145.02' y2='20.41' style='stroke-width: 0.75; stroke: #E41A1C; stroke-linecap: butt;' />
-<text x='51.06' y='22.82' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='17.11px' lengthAdjust='spacingAndGlyphs'>Gene</text>
-<text x='89.24' y='22.82' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='36.69px' lengthAdjust='spacingAndGlyphs'>Transposon</text>
-<text x='148.42' y='22.82' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='24.91px' lengthAdjust='spacingAndGlyphs'>Satellite</text>
-<rect x='195.51' y='7.22' width='132.89' height='16.73' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<text x='201.18' y='12.71' style='font-size: 7.00px; font-weight: bold; font-family: "Liberation Sans";' textLength='77.39px' lengthAdjust='spacingAndGlyphs'>Epigenomic annotation</text>
-<rect x='201.18' y='16.87' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<line x1='202.31' y1='20.41' x2='211.39' y2='20.41' style='stroke-width: 0.75; stroke-linecap: butt;' />
-<rect x='242.86' y='16.87' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<line x1='243.99' y1='20.41' x2='253.07' y2='20.41' style='stroke-width: 0.75; stroke: #D95F02; stroke-linecap: butt;' />
-<rect x='291.54' y='16.87' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<line x1='292.67' y1='20.41' x2='301.75' y2='20.41' style='stroke-width: 0.75; stroke: #8C510A; stroke-linecap: butt;' />
-<text x='214.79' y='22.82' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='23.75px' lengthAdjust='spacingAndGlyphs'>CENH3</text>
-<text x='256.47' y='22.82' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='31.12px' lengthAdjust='spacingAndGlyphs'>H3K9me2</text>
-<text x='305.15' y='22.82' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='16.33px' lengthAdjust='spacingAndGlyphs'>mCG</text>
-<rect x='331.24' y='7.22' width='116.03' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<rect x='336.91' y='7.22' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
-<rect x='337.36' y='7.67' width='10.44' height='6.18' style='stroke-width: 0.68; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #94A3B8; fill-opacity: 0.35;' />
-<text x='350.51' y='13.18' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='73.48px' lengthAdjust='spacingAndGlyphs'>pericentromere (v2 call)</text>
+<rect x='40.54' y='7.22' width='160.89' height='16.73' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<text x='46.21' y='12.71' style='font-size: 7.00px; font-weight: bold; font-family: "Liberation Sans";' textLength='67.66px' lengthAdjust='spacingAndGlyphs'>Genomic annotation</text>
+<rect x='46.21' y='16.87' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<line x1='47.34' y1='20.41' x2='56.41' y2='20.41' style='stroke-width: 0.75; stroke: #1B9E77; stroke-linecap: butt;' />
+<rect x='84.39' y='16.87' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<line x1='85.52' y1='20.41' x2='94.59' y2='20.41' style='stroke-width: 0.75; stroke: #377EB8; stroke-linecap: butt;' />
+<rect x='143.56' y='16.87' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<line x1='144.70' y1='20.41' x2='153.77' y2='20.41' style='stroke-width: 0.75; stroke: #E41A1C; stroke-linecap: butt;' />
+<text x='59.81' y='22.82' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='17.11px' lengthAdjust='spacingAndGlyphs'>Gene</text>
+<text x='97.99' y='22.82' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='36.69px' lengthAdjust='spacingAndGlyphs'>Transposon</text>
+<text x='157.17' y='22.82' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='24.91px' lengthAdjust='spacingAndGlyphs'>Satellite</text>
+<rect x='204.26' y='7.22' width='132.89' height='16.73' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<text x='209.93' y='12.71' style='font-size: 7.00px; font-weight: bold; font-family: "Liberation Sans";' textLength='77.39px' lengthAdjust='spacingAndGlyphs'>Epigenomic annotation</text>
+<rect x='209.93' y='16.87' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<line x1='211.06' y1='20.41' x2='220.14' y2='20.41' style='stroke-width: 0.75; stroke-linecap: butt;' />
+<rect x='251.61' y='16.87' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<line x1='252.74' y1='20.41' x2='261.82' y2='20.41' style='stroke-width: 0.75; stroke: #D95F02; stroke-linecap: butt;' />
+<rect x='300.29' y='16.87' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<line x1='301.42' y1='20.41' x2='310.50' y2='20.41' style='stroke-width: 0.75; stroke: #8C510A; stroke-linecap: butt;' />
+<text x='223.54' y='22.82' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='23.75px' lengthAdjust='spacingAndGlyphs'>CENH3</text>
+<text x='265.22' y='22.82' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='31.12px' lengthAdjust='spacingAndGlyphs'>H3K9me2</text>
+<text x='313.90' y='22.82' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='16.33px' lengthAdjust='spacingAndGlyphs'>mCG</text>
+<rect x='339.99' y='7.22' width='98.53' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<rect x='345.66' y='7.22' width='11.34' height='7.09' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<rect x='346.11' y='7.67' width='10.44' height='6.18' style='stroke-width: 0.68; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #94A3B8; fill-opacity: 0.35;' />
+<text x='359.26' y='13.18' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='59.50px' lengthAdjust='spacingAndGlyphs'>pericentromere call</text>
 </g>
 </g>
 </svg>

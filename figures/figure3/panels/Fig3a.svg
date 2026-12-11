@@ -846,7 +846,7 @@
 <text x='341.57' y='360.70' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='23.69px' lengthAdjust='spacingAndGlyphs'>CENH3</text>
 <text x='395.43' y='360.70' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='35.38px' lengthAdjust='spacingAndGlyphs'>Crossovers</text>
 <rect x='0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000' y='367.09' width='9.92' height='6.24' style='stroke-width: 0.50; stroke: #222222; stroke-linecap: butt; stroke-linejoin: miter; fill: #94A3B8; fill-opacity: 0.30;' />
-<text x='12.76' y='372.61' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='74.19px' lengthAdjust='spacingAndGlyphs'>Pericentromere (v2 call)</text>
+<text x='12.76' y='372.61' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='60.20px' lengthAdjust='spacingAndGlyphs'>Pericentromere call</text>
 <circle cx='117.64' cy='370.20' r='1.21' style='stroke-width: 0.71; stroke: #334155; fill: #334155;' />
 <text x='123.31' y='372.61' style='font-size: 7.00px; font-family: "Liberation Sans";' textLength='41.95px' lengthAdjust='spacingAndGlyphs'>Chromosome</text>
 <line x1='178.58' y1='373.32' x2='178.58' y2='367.09' style='stroke-width: 1.00; stroke: #B91C1C; stroke-linecap: butt;' />

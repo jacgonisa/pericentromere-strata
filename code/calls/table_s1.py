@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Table S1: per-species pericentromere calls (v2) with run settings and the v1 check.
+"""Table S1: per-species pericentromere calls (current mapper) with run settings.
 Joins code/calls/species.tsv, data/supporting/pericentromere_summary.tsv and
 data/pericentromere_species_metrics.tsv -> data/Table_S1.tsv."""
 from pathlib import Path
@@ -51,8 +51,6 @@ out = pd.DataFrame({
     "Contrast d, median": t.contrast_median.round(2),
     "Folded boundary": t.x_peri_median.round(2),
     "Core satellite share": t.core_sat_share.round(2),
-    "v1 breadth, median": t.peri_frac_v1_median.round(2),
-    "v1-v2 Jaccard, median": t.v1_v2_jaccard_median.round(2),
 })
 (ROOT / "data").mkdir(parents=True, exist_ok=True)
 out.to_csv(ROOT / "data/Table_S1.tsv", sep="\t", index=False)
