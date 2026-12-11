@@ -1,12 +1,12 @@
 genome	species	data	crossovers	chromosomes	call_share_len	call_share_co	in_out_pooled	in_out_median	jaccard_lrr_call_median	contrast_d	breadth	x_peri_median	x_co_median
 slycopersicum	S. lycopersicum	pollen crossovers, 5 hybrids (Fuentes 2024), SL4.0 -> SL3.0	6303.0	12	0.732	0.11	0.045	0.039	0.485	2.832	0.7671	0.2345	0.5104
-stuberosum_t2t	S. tuberosum	DM x M6 F2 (Endelman & Jansky 2016), DM v4 -> Desiree hap2	2677.0	12	0.571	0.118	0.1	0.078	0.772	3.414	0.5968	0.4136	0.554
-taestivum	T. aestivum	Chinese Spring x Renan RILs (Kitt 2021), RefSeq v1.0 -> CS-IAAS	25753.0	21	0.696	0.205	0.113	0.092	0.47	3.268	0.7315	0.2547	0.6336
-brapa	B. rapa	R500 x IMB211 RILs (Markelz 2017), Chiifu v1.5 -> Mizuna	2354.0	10	0.453	0.087	0.115	0.088	0.736	3.4	0.4616	0.4483	
-zmays_t2t	Z. mays	IBM Syn10 DH (B73 x Mo17; Liu 2015), B73 v2 -> Mo17	30375.0	10	0.704	0.371	0.248	0.209	0.231	2.463	0.7664	0.1735	0.8159
+stuberosum_t2t	S. tuberosum	DM x M6 F2 (Endelman & Jansky 2016), DM v4 -> Desiree hap2	2670.5	12	0.576	0.118	0.098	0.082	0.78	3.414	0.5968	0.4136	0.5513
+brapa	B. rapa	R500 x IMB211 RILs (Markelz 2017), Chiifu v1.5 -> Mizuna	2353.0	10	0.462	0.087	0.111	0.141	0.721	3.4	0.4616	0.4483	
+taestivum	T. aestivum	Chinese Spring x Renan RILs (Kitt 2021), RefSeq v1.0 -> CS-IAAS	25719.9	21	0.699	0.206	0.111	0.091	0.47	3.268	0.7315	0.2547	0.6312
+zmays_t2t	Z. mays	IBM Syn10 DH (B73 x Mo17; Liu 2015), B73 v2 -> Mo17	30372.2	10	0.709	0.371	0.242	0.204	0.231	2.463	0.7664	0.1735	0.8155
 creinhardtii	C. reinhardtii	tetrads (Liu 2018), v5.5 -> v6	494.0	17	0.111	0.039	0.322	0.003	0.052	2.429	0.05405	0.9583	
-osativa	O. sativa	rice NAM RIL crossovers (Chen 2026), IRGSP-1.0 -> T2T-NIP	491066.0	12	0.4	0.212	0.403	0.39	0.208	2.459	0.4072	0.5947	0.918
-bdistachyon	B. distachyon	Bd21 x Bd1-1 RILs (Woods 2017), Bd21 v2 -> T2T	3328.0	5	0.463	0.265	0.417	0.349	0.195	2.156	0.4904	0.4951	0.8966
-athaliana	A. thaliana	Col x Ler F2 crossovers (Lian 2022), TAIR10 -> Col-CEN	13166.0	5	0.337	0.244	0.634	0.646	0.49	3.956	0.3419	0.6878	0.8546
-mpolymorpha	M. polymorpha	LD-based rate, 104 accessions (Beaulieu 2025), v6.1 -> v7.1	32.6	8	0.142	0.134	0.935	0.898	0.0	1.661	0.08022		
-ppatens	P. patens	188 haploid lines, 194 markers (Kamisugi 2008)	2820.0	27	0.252	0.299	1.262	0.194	0.062	1.254	0.1866	0.573	
+osativa	O. sativa	rice NAM RIL crossovers (Chen 2026), IRGSP-1.0 -> T2T-NIP	491066.0	12	0.4	0.212	0.404	0.39	0.208	2.459	0.4072	0.5947	0.918
+bdistachyon	B. distachyon	Bd21 x Bd1-1 RILs (Woods 2017), Bd21 v2 -> T2T	3326.3	5	0.467	0.265	0.411	0.341	0.195	2.156	0.4904	0.4951	0.8966
+athaliana	A. thaliana	Col x Ler F2 crossovers (Lian 2022), TAIR10 -> Col-CEN	13166.0	5	0.337	0.244	0.635	0.646	0.49	3.956	0.3419	0.6878	0.8546
+ppatens	P. patens	188 haploid lines, 194 markers (Kamisugi 2008)	2795.8	22	0.302	0.301	0.996	0.726	0.011	1.254	0.1866	0.573	
+mpolymorpha	M. polymorpha	LD-based rate, 104 accessions (Beaulieu 2025), v6.1 -> v7.1	32.6	8	0.13	0.134	1.037	0.898	0.0	1.661	0.08022		

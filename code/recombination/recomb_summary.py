@@ -46,7 +46,7 @@ for sp, (lab, src) in SRC.items():
         continue
     t = pd.read_csv(f, sep="\t")
     co_in = (t.crossovers * t.call_share_co).sum(); co_all = t.crossovers.sum()
-    len_in = t.call_mb.sum(); len_all = t.size_mb.sum()
+    len_in, len_all = (t.call_span_mb.sum(), t.span_mb.sum()) if "span_mb" in t else (t.call_mb.sum(), t.size_mb.sum())
     pooled = (co_in / len_in) / ((co_all - co_in) / (len_all - len_in)) if co_all > co_in else np.nan
     cf = O / sp / "co_fold.tsv"
     xco = pd.read_csv(cf, sep="\t").x_co.median() if (sp in BOUNDARY and cf.exists()) else np.nan

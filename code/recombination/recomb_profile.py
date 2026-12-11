@@ -21,7 +21,10 @@ of data/pericentromere_calls.tsv for SPECIES (default SP; potato: stuberosum_t2t
     co_profile.tsv      folded TEL(0)->CEN(1) by scripts/metaprofile.py (feature "crossover"), 100 bins
     co_fold.tsv         per arm: the folded call boundary (x_peri, as data/pericentromere_fold.tsv) and the folded
                         LRR boundary (x_co), TEL = 0, CEN = 1; only chromosomes whose call contains the centromere
-    compare_chrom.tsv   per chromosome: crossovers; share inside the v2 call vs the call's share of the chromosome;
+    span.bed (input)    optional, marker datasets (scripts/recomb_spans.py): windows outside the first-last marker span of
+                        each chromosome, and chromosomes without markers, are left out (density missing, not zero)
+    compare_chrom.tsv   per chromosome: crossovers; share inside the v2 call vs the call's share of the chromosome
+                        (both within the span: span_mb, call_span_mb);
                         density inside / outside the call; the low-recombination region (LRR) around the centromere
                         = run of windows, outward from the centromere, whose smoothed density (SMOOTH windows) stays
                         below FRAC x the chromosome mean (SMOOTH: see --smooth); its Jaccard with the call and the distance between their
@@ -78,6 +81,16 @@ for c, g in ([] if RATE else ev.groupby("chrom")):
     w.loc[wi, "co"] = acc
 w["mb"] = (w.end - w.start) / 1e6
 w["dens"] = w.co / w.mb if meioses is None else w.co / meioses * 100 / w.mb
+# marker datasets: crossovers are only visible between the first and last marker of a chromosome
+# (results/recombination/<SP>/span.bed, scripts/recomb_spans.py); outside it, and on chromosomes without markers,
+# density is missing, not zero (Jacob, 2026-12-10: "the p.patens profile is a bit different right")
+SPAN = None
+if (O / "span.bed").exists():
+    SPAN = pd.read_csv(O / "span.bed", sep="\t", header=None, names=["chrom", "s", "e", "n"],
+                       dtype={"chrom": str}).set_index("chrom")
+    wm = (w.start + w.end) / 2
+    ok = w.chrom.map(SPAN.s).lt(wm) & w.chrom.map(SPAN.e).gt(wm)
+    w.loc[~ok.fillna(False).astype(bool), "dens"] = np.nan
 unit = "rate map units" if RATE else ("crossovers per Mb" if meioses is None else "cM/Mb")
 w[["chrom", "start", "end"]].assign(v=w.dens.round(6)).to_csv(O / "co_windows.bed", sep="\t", header=False, index=False)
 subprocess.run(["/home/jg2070/miniforge3/bin/python3", str(R / "scripts/metaprofile.py"), "--dir", str(O),
@@ -92,16 +105,24 @@ rows, fold = [], []
 for c, g in w.groupby("chrom", sort=False):
     if c not in calls.index:
         continue
+    if SPAN is not None and c not in SPAN.index:
+        continue                      # no markers on this chromosome: nothing to compare
     k = calls.loc[c]; L = k["size"]; ps, pe = k.peri_start, k.peri_end
+    g = g[g.dens.notna()]             # windows where crossovers can be seen (all, except outside a marker span)
+    if g.empty:
+        continue
     mid = (g.start + g.end) / 2
     inside = (mid >= ps) & (mid <= pe)
     tot = g.co.sum()
+    span_mb, call_span_mb = g.mb.sum(), g.mb[inside].sum()
     r = dict(chrom=c, size_mb=round(L / 1e6, 2), crossovers=round(tot, 1), call_mb=round((pe - ps) / 1e6, 2),
-             call_share_len=round((pe - ps) / L, 3),
+             span_mb=round(span_mb, 2), call_span_mb=round(call_span_mb, 2),
+             call_share_len=round(call_span_mb / span_mb, 3),
              call_share_co=round(g.co[inside].sum() / tot, 3) if tot else np.nan,
              dens_in=round(g.dens[inside].mean(), 3), dens_out=round(g.dens[~inside].mean(), 3))
     r["in_out_ratio"] = round(r["dens_in"] / r["dens_out"], 3) if r["dens_out"] else np.nan
-    if c in cen.index and tot > 0:
+    cm_ = (cen.loc[c].cen_start + cen.loc[c].cen_end) / 2 if c in cen.index else np.nan
+    if c in cen.index and tot > 0 and g.start.min() <= cm_ <= g.end.max():   # centromere within the visible span
         cm = (cen.loc[c].cen_start + cen.loc[c].cen_end) / 2
         k = a.smooth or (5 if RATE else int(np.clip(np.ceil(20 / max(tot / len(g), 1e-9)), 5, max(5, len(g) // 4))))
         sm = g.dens.rolling(k, center=True, min_periods=1).mean().to_numpy()
