@@ -31,6 +31,7 @@ SRC = {  # genome: (label, data)
     "creinhardtii": ("C. reinhardtii", "tetrads (Liu 2018), v5.5 -> v6"),
     "ppatens": ("P. patens", "188 haploid lines, 194 markers (Kamisugi 2008)"),
     "mpolymorpha": ("M. polymorpha", "LD-based rate, 104 accessions (Beaulieu 2025), v6.1 -> v7.1"),
+    "zjujuba": ("Z. jujuba", "JMS2 x Jiaocheng 5 F1, crossovers re-called from reads (Yan 2022), no lift"),
 }
 TRACK = {"zmays_t2t": "zmays", "stuberosum_t2t": "stuberosum"}
 # genomes whose data are dense enough to place the low-recombination boundary per chromosome; the others (sparse

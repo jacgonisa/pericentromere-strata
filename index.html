@@ -19,7 +19,7 @@ a { color:#283593; }
 .stat { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.18); border-radius:6px; padding:5px 4px; text-align:center; }
 .stat b { display:block; font-size:13px; line-height:1; }
 .stat span { display:block; font-size:8.5px; opacity:.8; margin-top:2px; }
-.view-nav { display:grid; grid-template-columns:repeat(3,1fr); gap:4px; margin-top:9px; }
+.view-nav { display:grid; grid-template-columns:repeat(4,1fr); gap:4px; margin-top:9px; }
 .view-nav button { color:#fff; font-size:10.5px; border:1px solid rgba(255,255,255,.25); border-radius:5px; padding:5px 3px;
   background:rgba(255,255,255,.09); cursor:pointer; }
 .view-nav button:hover, .view-nav button.active { background:rgba(255,255,255,.26); }
@@ -76,6 +76,16 @@ a { color:#283593; }
 #compass h2 { font-size:13px; color:#1a237e; }
 #compass .chips { padding:6px 0 0; font-size:10.5px; }
 #compass .note { padding:6px 0 0; max-width:720px; font-size:10.5px; }
+#method { position:absolute; inset:0; overflow:auto; display:none; padding:18px 26px 40px; background:#fff; }
+#method .mw { max-width:860px; font-size:13px; line-height:1.55; color:#263238; }
+#method h2 { font-size:17px; color:#1a237e; margin:0 0 6px; }
+#method h3 { font-size:13.5px; color:#1a237e; margin:20px 0 4px; }
+#method p { margin:6px 0; }
+#method ol { margin:6px 0; padding-left:22px; }
+#method li { margin:4px 0; }
+#method img { width:100%; max-width:860px; border:1px solid #eceff1; margin:8px 0 2px; }
+#method .cap { font-size:11px; color:#607d8b; }
+#method code { background:#f5f5f5; padding:0 3px; border-radius:3px; font-size:12px; }
 .cpt { cursor:pointer; }
 .cpt text { font-size:11px; font-style:italic; }
 .cpt:hover text, .cpt.sel text { font-weight:700; }
@@ -100,6 +110,7 @@ a { color:#283593; }
       <button id="b-tree" class="active">Tree</button>
       <button id="b-compass">Compass</button>
       <button id="b-table">Table</button>
+      <button id="b-method">Method</button>
     </div>
   </div>
   <div id="swrap"><input id="sbox" type="text" placeholder="Search species, accession or data type…"><div id="scount"></div></div>
@@ -112,23 +123,7 @@ a { color:#283593; }
     Fig. 3b. <b>Table</b> lists every row of
     <a href="https://github.com/jacgonisa/pericentromere-strata/blob/main/datasets.tsv">datasets.tsv</a>.
     The page reads the repository's tables directly, so it always shows the committed numbers.
-    <details><summary>How the calls and profiles were made</summary>
-      <p>Pericentromeres were called with the pericentromere mapper of Piotr Włodzimierz (version 2; version 1 as a
-      check). Each chromosome is cut into equal windows, each window is scored from its LTR-retrotransposon,
-      tandem-repeat and gene cover (Fig. 1d), and the pericentromere is the single interval around the centromeric core
-      that best separates high- from low-scoring windows (Otsu). Wall contrast is Cohen's <i>d</i> between the window
-      scores inside and outside it.</p>
-      <p>Tandem arrays are from TRASH 2.7.2 (<i>Anthoceros agrestis</i> has no tandem-repeat run yet); the
-      centromeric satellite is each species' dominant monomer band, in arrays ≥ 10 kb (≥ 1 kb for <i>Luzula</i>).
-      Where the assembly has no classified TE annotation, soft-masked repeats minus tandem arrays stand in for LTR
-      retrotransposons (pale squares in the TEs column). Genes are Helixer 0.3.6 models made for this study, so that
-      every genome is annotated the same way (<i>Luzula</i>: the Helixer models of the Darwin Tree of Life centromere
-      atlas), except <i>Rosa canina</i> (the S27 authors' models) and <i>Anthoceros agrestis</i> (the published
-      models); the published annotations of the other genomes are kept for comparison.</p>
-      <p>Profiles: every chromosome arm is oriented from telomere to centromere, cut into 100 bins and averaged over
-      arms; each feature is scaled to its 99th percentile and smoothed over 7 bins, as in Fig. 2. The satellite lines
-      of the profiles and the core satellite share use FasTAN arrays. Methods S1 of the paper has the details.</p>
-    </details>
+    <b>Method</b> explains how the pericentromeres are called and checked against crossovers.
   </div></div>
 </div>
 <div id="main">
@@ -136,6 +131,73 @@ a { color:#283593; }
   <div id="legend"></div>
   <div id="compass"></div>
   <div id="table"></div>
+  <div id="method"><div class="mw">
+    <h2>How the pericentromeres are called</h2>
+    <p>The pericentromere here is the <b>genomic</b> one: the stretch around each centromere where repeats replace genes.
+    It is called from the assembly and its annotations alone, with the pericentromere mapper of Piotr Włodzimierz
+    (in preparation), so that every genome, from a 12-Mb alga to wheat, is measured the same way.</p>
+
+    <h3>Inputs</h3>
+    <p>For each genome: the chromosome sequences; a transposable-element (TE) annotation, from which the long terminal
+    repeat (LTR) retrotransposons are taken (EDTA 2.3.0 run here, or the assembly's classified annotation; where neither
+    exists, soft-masked repeats minus tandem arrays stand in, shown pale in the TEs column); gene models (Helixer 0.3.6
+    run here, so every genome is annotated the same way, except <i>Rosa canina</i> and <i>Anthoceros agrestis</i>, whose
+    published models are used); and tandem-repeat arrays from TRASH 2.7.2. The centromeric satellite is each species'
+    dominant monomer, in arrays of at least 10 kb (1 kb for the holocentric <i>Luzula</i>). Where CENH3 ChIP-seq exists,
+    it places the centromere used to orient the profiles and to check the calls.</p>
+
+    <h3>Four steps</h3>
+    <ol>
+      <li><b>Equal windows.</b> Each chromosome is cut into equal windows, from 100 on chromosomes of 1 Mb or less to
+      10,000 on chromosomes of 1 Gb or more (logarithmic in between), so windows scale with the chromosome.</li>
+      <li><b>Fractions outside the satellite.</b> In each window, the share of the non-satellite sequence covered by LTR
+      retrotransposons, by other tandem repeats and by genes. Windows that are mostly centromeric satellite are not scored.</li>
+      <li><b>Weighted rank score.</b> Each fraction becomes a percentile rank among all windows of the genome, and
+      score = 2.5 × rank(LTR) + 1.0 × rank(other tandem repeats) − 0.5 × rank(genes), smoothed over 1% of the
+      chromosome. Ranks make the score a comparison of the genome with itself, so genomes of very different size and
+      repeat content remain comparable.</li>
+      <li><b>Pericentromere call.</b> The centromeric core is the cluster of satellite arrays around the median
+      centromeric repeat (arrays within 100 kb merged); without a satellite, it is the peak of the score smoothed over
+      10% of the chromosome. The pericentromere is the single interval containing the core that best separates high-
+      from low-scoring windows (Otsu's criterion, maximal between-class variance).</li>
+    </ol>
+    <img src="figures/figure1/panels/Fig1d.png" alt="The four steps on Arabidopsis thaliana chromosome 1 (Fig. 1d)">
+    <div class="cap">The four steps on <i>Arabidopsis thaliana</i> chromosome 1 (Fig. 1d): window fractions (top) and
+    window score (bottom), with the call in grey around the CEN178 core.</div>
+
+    <h3>Two numbers per chromosome</h3>
+    <p><b>Breadth</b>: the fraction of the chromosome inside the call. <b>Wall contrast</b>: Cohen's <i>d</i> between the
+    window scores inside and outside the call, i.e. how sharply the pericentromere stands out from the arms. A genome is
+    summarised by the medians over its chromosomes (Table S1). Broad, high-contrast calls are <i>walled</i>; narrow,
+    low-contrast ones are <i>naked</i>.</p>
+
+    <h3>Special cases</h3>
+    <p><i>Rosa canina</i> uses its CANR4 satellite as the core where CANR4 arrays exist and the satellite-free mode on the
+    other chromosomes. In the holocentric <i>Luzula sylvatica</i>, each satellite island is flanked by a pericentromere of
+    half its size on each side; this is a definition rather than an inference, so no contrast is reported.</p>
+
+    <h3>From calls to profiles</h3>
+    <p>Each chromosome arm is oriented from telomere (TEL) to centromere (CEN), cut into 100 bins and averaged over arms;
+    each feature is scaled to its 99th percentile and smoothed over 7 bins (Fig. 2). Each call's edge is placed on the
+    same TEL→CEN axis, and the grey band in the profiles runs from the species' median edge to the centromere. The
+    satellite lines of the profiles and the core satellite share (Compass) use FasTAN arrays.</p>
+
+    <h3>Checking the calls against crossovers</h3>
+    <p>Because pericentromeres were first defined by suppressed recombination, the calls were tested against published
+    crossover and genetic maps of eleven genomes, moved onto our assemblies by aligning the sequence around each
+    position, and against crossovers called here from the sequenced F1 of a jujube cross. Crossover density is computed
+    per window, only where crossovers can be seen (between the first and last marker of a map). The <b>crossover-cold
+    region</b> is the run of windows around the centromere whose smoothed density stays below a quarter of the
+    chromosome mean; it is hatched in the profiles and on the chromosomes. It lies inside the genomic call and is
+    narrower than it: the genomic pericentromere holds a crossover-cold core and extends beyond it into a band where
+    crossovers are reduced but not absent (Fig. S2, Table S3).</p>
+
+    <h3>Code and data</h3>
+    <p>The calls are in <a href="https://github.com/jacgonisa/pericentromere-strata/blob/main/data/pericentromere_calls.tsv">data/pericentromere_calls.tsv</a>,
+    the input conversions and figures in <a href="https://github.com/jacgonisa/pericentromere-strata/tree/main/code">code/</a>,
+    and the crossover data in <a href="https://github.com/jacgonisa/pericentromere-strata/tree/main/data/recombination">data/recombination/</a>.
+    Methods S1 of the paper has every parameter.</p>
+  </div></div>
 </div>
 <div id="tt"></div>
 <script>
@@ -154,12 +216,14 @@ const COLS = [   // matrix columns: label, test on a dataset row, colour
   ["H3K4me3",      r => /H3K4me3/.test(r.type), "#e7298a"],
   ["Methylation",  r => /methylation/.test(r.type), "#8c510a"],
   ["CEN coords",   r => r.kind==="fetched" && r.type==="centromere coordinates", "#e41a1c"],
+  ["Crossovers",   r => r.kind==="fetched" && r.type==="crossover data", "#7B3294"],
   ["Arrays",       r => r.kind==="generated" && r.type==="tandem-repeat arrays", "#5c6bc0"],
   ["Centromeres",  r => r.kind==="generated" && r.type==="centromere intervals", "#5c6bc0"],
   ["Profile",      r => r.kind==="generated" && /profile|window tracks/.test(r.type), "#5c6bc0"],
   ["Calls",        r => r.kind==="generated" && r.type==="pericentromere calls", "#5c6bc0"],
+  ["Crossover map", r => r.kind==="generated" && r.type==="crossovers on our assembly", "#5c6bc0"],
 ];
-const NGEN = 4;   // last NGEN columns are generated here
+const NGEN = 5;   // last NGEN columns are generated here
 let DATA = [], S1 = {}, MET = {}, CALLS = {}, SPOF = {}, REC = {}, SEL = null, VIEW = "tree";
 // telomere-to-centromere profile in the species card, processed as in Fig. 2 (code/figures/fig2.R)
 const PROFILE_FILE = { stuberosum_t2t: "stuberosum", zmays_t2t: "zmays" };
@@ -289,7 +353,7 @@ function select(sp) {
   const kv = [["Mode", {sat: "satellite core", te: "satellite-free core", holo: "holocentric", "sat+te": "satellite and TE cores"}[s.Mode] || s.Mode],
     ["Centromere interval", s["Centromere interval"]], ["Transposon (LTR) input", s["LTR term"]], ["Chromosomes called", s["Chromosomes called"]],
     ["Pericentromere breadth", s["Breadth, median (IQR)"]], ["Wall contrast (Cohen's d)", s["Contrast d, median"]],
-    ["Core satellite share", s["Core satellite share"]], ["v1–v2 agreement (Jaccard)", s["v1-v2 Jaccard, median"]]]
+    ["Core satellite share", s["Core satellite share"]]]
     .filter(([, v]) => v && v !== "nan" && v !== "-");
   d3.select("#panel").html(`<div class="sp-header" style="border-color:${col}"><h2 style="color:${col}">${sp}</h2>
     <div class="sub">${cladeOf[sp] || ""} · key <code>${g}</code></div>
@@ -298,7 +362,7 @@ function select(sp) {
     <div class="section-title">Pericentromere calls per chromosome</div><div id="calls"></div>
     <div class="section-title">Fetched · ${rows.filter(r => r.kind === "fetched").length}</div>${rows.filter(r => r.kind === "fetched").map(item).join("")}
     <div class="section-title">Generated here · ${rows.filter(r => r.kind === "generated").length}</div>${rows.filter(r => r.kind === "generated").map(item).join("")}
-    <div class="note">Breadth and contrast are medians over chromosomes of the v2 calls (Table S1). Approximate centromere intervals
+    <div class="note">Breadth and contrast are medians over chromosomes of the calls (Table S1). Approximate centromere intervals
       are drawn with open symbols in the compass and in Fig. 3b.</div>`);
   document.getElementById("panel").scrollTop = 0;
   if (g) { drawProfile(g, rows); drawCalls(g); }
@@ -349,7 +413,7 @@ function drawProfile(g, rows) {
     svg.append("text").attr("x", m.l).attr("y", 10).attr("font-size", 10).attr("fill", "#555")
       .text(Number.isFinite(dd) ? `wall contrast d = ${dd.toFixed(1)}` : "");
     const chips = series.map(s => `<span class="li"><span style="display:inline-block;width:14px;border-top:2px ${s.gen ? "solid" : "dashed"} ${s.col}"></span>${s.lab}</span>`)
-      .concat(Number.isFinite(xp) ? [`<span class="li"><span style="display:inline-block;width:12px;height:9px;background:#94A3B8;opacity:.5"></span>pericentromere (v2 call)</span>`] : []);
+      .concat(Number.isFinite(xp) ? [`<span class="li"><span style="display:inline-block;width:12px;height:9px;background:#94A3B8;opacity:.5"></span>pericentromere</span>`] : []);
     const chipBox = host.append("div").attr("class", "chips").html(chips.join(""));
     // crossovers (Fig. S2, Table S3): density line scaled 0-1 within the genome, and the crossover-cold region hatched
     // from its median folded boundary to the centromere (genomes whose data resolve it per chromosome)
@@ -386,50 +450,107 @@ function drawProfile(g, rows) {
 
 // each chromosome of the genome on one row (data/pericentromere_calls.tsv), drawn to scale
 function drawCalls(g) {
-  const host = d3.select("#calls"), all = CALLS[g] || [], v2 = all.filter(r => r.version === "v2");
+  // the mapper's current version only (rows with version = v2 in data/pericentromere_calls.tsv)
+  const host = d3.select("#calls"), v2 = (CALLS[g] || []).filter(r => r.version === "v2");
   if (!v2.length) { host.html(`<div class="note">No pericentromere calls for this genome.</div>`); return; }
-  const v1 = new Map(all.filter(r => r.version === "v1").map(r => [r.chromosome, r]));
   const holo = v2.every(r => r.mode === "holo"), called = r => num(r.peri_end) > num(r.peri_start);
   const pairs = (a, b) => { const e = (b || "").split(";");
     return (a || "").split(";").map((v, i) => [num(v), num(e[i])]).filter(([s, t]) => t > s); };
   const arrays = r => { const a = pairs(r.cen_arrays_starts, r.cen_arrays_ends);
     return a.length ? a : num(r.cen_end) > 0 ? [[num(r.cen_start), num(r.cen_end)]] : []; };
-  const W = 372, rh = 12, m = { l: 80, r: 14, t: 4, b: 30 }, H = m.t + m.b + rh * v2.length;
+  const rec = holo ? null : REC[g], off = rec ? 14 : 0;   // crossover trace above each bar (Fig. S2, Table S3)
+  const W = 372, rh = 12 + off, m = { l: 80, r: 14, t: 4, b: 30 }, H = m.t + m.b + rh * v2.length;
   const x = d3.scaleLinear([0, d3.max(v2, r => num(r.size))], [m.l, W - m.r]);
   const svg = host.html("").append("svg").attr("width", W).attr("height", H).style("display", "block").style("margin", "4px 6px 0");
-  const bar = (sel, a, b, y0, h) => sel.append("rect").attr("x", x(a)).attr("y", y0).attr("width", Math.max(1, x(b) - x(a))).attr("height", h);
+  const bar = (sel, a, b, y0, h) => sel.append("rect").attr("x", x(a)).attr("y", off + y0).attr("width", Math.max(1, x(b) - x(a))).attr("height", h);
   let peakCores = false;
+  const rowOf = new Map();
   v2.forEach((r, i) => {
-    const o = v1.get(r.chromosome), arr = arrays(r), row = svg.append("g").attr("transform", `translate(0,${m.t + i * rh})`);
-    row.append("text").attr("x", m.l - 5).attr("y", rh / 2).attr("dy", ".35em").attr("text-anchor", "end").attr("font-size", 9.5)
+    const arr = arrays(r), row = svg.append("g").attr("transform", `translate(0,${m.t + i * rh})`);
+    row.append("text").attr("x", m.l - 5).attr("y", off + 6).attr("dy", ".35em").attr("text-anchor", "end").attr("font-size", 9.5)
       .attr("fill", "#444").text(r.chromosome);
-    bar(row, 0, num(r.size), rh * .3, rh * .4).attr("rx", 2).attr("fill", "#e5e7eb");
-    if (!holo && called(r)) bar(row, num(r.peri_start), num(r.peri_end), rh * .15, rh * .7).attr("fill", "#377eb8").attr("opacity", .55);
-    arr.forEach(([a, b]) => bar(row, a, b, rh * .15, rh * .7).attr("fill", "#e41a1c"));
-    if (!holo && o && called(o)) bar(row, num(o.peri_start), num(o.peri_end), rh * .04, rh * .92).attr("fill", "none")
-      .attr("stroke", "#222").attr("stroke-width", 1);
+    bar(row, 0, num(r.size), 3.6, 4.8).attr("rx", 2).attr("fill", "#e5e7eb");
+    if (!holo && called(r)) bar(row, num(r.peri_start), num(r.peri_end), 1.8, 8.4).attr("fill", "#377eb8").attr("opacity", .55);
+    arr.forEach(([a, b]) => bar(row, a, b, 1.8, 8.4).attr("fill", "#e41a1c"));
     let h = `<b>${r.chromosome}</b> · ${mb(r.size)} Mb<br>`;
     if (holo) h += `${r.n_peri_intervals} intervals around satellite arrays, ${pct(r.peri_frac)} of the chromosome`;
-    else if (called(r)) h += `v2 pericentromere ${mb(r.peri_start)}–${mb(r.peri_end)} Mb, ${pct(r.peri_frac)}` +
+    else if (called(r)) h += `pericentromere ${mb(r.peri_start)}–${mb(r.peri_end)} Mb, ${pct(r.peri_frac)}` +
       (ok(r.contrast) ? `, d = ${num(r.contrast).toFixed(2)}` : "");
     else h += "not called (no centromeric satellite array found)";
-    if (!holo && o && called(o)) h += `<br>v1 pericentromere ${mb(o.peri_start)}–${mb(o.peri_end)} Mb, ${pct(o.peri_frac)}`;
     if (called(r) && arr.length) h += `<br>${arr.length} centromeric satellite array${arr.length > 1 ? "s" : ""}, ` +
       `${mb(d3.min(arr, z => z[0]))}–${mb(d3.max(arr, z => z[1]))} Mb`;
     else if (called(r)) { h += "<br>no satellite core: the core is the peak of the window score"; peakCores = true; }
-    row.append("rect").attr("width", W).attr("height", rh).attr("fill", "transparent").on("mousemove", e => tip(e, h)).on("mouseleave", untip);
+    const hov = { h };
+    row.append("rect").attr("class", "hov").attr("width", W).attr("height", rh).attr("fill", "transparent")
+      .on("mousemove", e => tip(e, hov.h)).on("mouseleave", untip);
+    rowOf.set(r.chromosome, { row, hov, r });
   });
   svg.append("g").attr("transform", `translate(0,${H - m.b + 2})`).call(d3.axisBottom(x).ticks(5).tickFormat(v => v / 1e6).tickSizeOuter(0))
     .call(a => a.selectAll("text").attr("font-size", 9.5));
   svg.append("text").attr("x", (m.l + W - m.r) / 2).attr("y", H - 2).attr("text-anchor", "middle").attr("font-size", 9.5)
     .attr("fill", "#555").text("Position (Mb)");
   const chip = (st, lab) => `<span class="li"><span style="display:inline-block;width:12px;height:8px;${st}"></span>${lab}</span>`;
-  host.append("div").attr("class", "chips").html((holo ? [] : [chip("background:#377eb8;opacity:.55", "pericentromere (v2)")])
-    .concat([chip("background:#e41a1c", "centromeric satellite arrays")], holo ? [] : [chip("border:1px solid #222", "pericentromere (v1)")]).join(""));
+  host.append("div").attr("class", "chips").html((holo ? [] : [chip("background:#377eb8;opacity:.55", "pericentromere")])
+    .concat([chip("background:#e41a1c", "centromeric satellite arrays")]).join(""));
   host.append("div").attr("class", "note").html((holo
     ? "Holocentric: the mapper calls an interval around each cluster of satellite arrays; hover a chromosome for their number and summed share. "
     : (peakCores ? "Without a satellite core, the call is centred on the peak of the window score (Fig. 1d). " : "") + "Hover a chromosome for its numbers. ")
     + `Data: <a href="${REPO}/blob/main/data/pericentromere_calls.tsv" target="_blank">data/pericentromere_calls.tsv</a>`);
+  if (rec) drawCallsCrossovers(g, rec, svg, host, x, rowOf, off);
+}
+
+// crossover density along each chromosome (data/recombination/<g>/co_windows.bed, scripts/recomb_profile.py): purple
+// trace above the bar, running mean (each chromosome's smoothing width) scaled to the genome's 99th percentile, gaps where crossovers cannot be
+// seen (outside a marker map's span); crossover-cold region hatched on the bar where the data resolve it
+function drawCallsCrossovers(g, rec, svg, host, x, rowOf, off) {
+  const sp = SEL;
+  Promise.all([d3.text(`data/recombination/${g}/co_windows.bed`), d3.tsv(`data/recombination/${g}/compare_chrom.tsv`),
+               d3.tsv("data/recombination/sources.tsv").catch(() => [])])
+    .then(([bed, cmp, src]) => {
+    if (SEL !== sp) return;
+    const unit = (src.find(r => r.genome === g) || {}).unit || "crossovers", isCO = unit === "crossovers";
+    const W = new Map();
+    d3.tsvParseRows(bed).forEach(([c, a, b, v]) => {
+      (W.has(c) ? W : W.set(c, [])).get(c).push({ a: +a, b: +b, v: v === "" || v === "NA" || v === "nan" ? NaN : +v });
+    });
+    const C = new Map(cmp.map(r => [r.chrom, r])), cold = Number.isFinite(parseFloat(rec.x_co_median));
+    // running mean over each chromosome's own smoothing width, the one that defines its crossover-cold region
+    W.forEach((ws, c) => { ws.sort((p, q) => p.a - q.a);
+      const k = Math.max(1, Math.round(parseFloat((C.get(c) || {}).smooth_windows)) || 5), h0 = Math.floor((k - 1) / 2);
+      ws.forEach((q, i) => {
+        const w = ws.slice(Math.max(0, i - h0), i - h0 + k).map(z => z.v).filter(Number.isFinite);
+        q.s = Number.isFinite(q.v) && w.length ? d3.mean(w) : NaN; }); });
+    const allS = [...W.values()].flat().map(q => q.s).filter(Number.isFinite).sort(d3.ascending);
+    let sc = d3.quantile(allS, 0.99); if (!(sc > 0)) sc = d3.max(allS) || 1;
+    if (cold) {
+      const pat = svg.append("defs").append("pattern").attr("id", "hatchc").attr("patternUnits", "userSpaceOnUse")
+        .attr("width", 4).attr("height", 4).attr("patternTransform", "rotate(45)");
+      pat.append("line").attr("x1", 0).attr("y1", 0).attr("x2", 0).attr("y2", 4).attr("stroke", "#1e293b").attr("stroke-width", 1.2);
+    }
+    rowOf.forEach(({ row, hov }, chr) => {
+      const ws = W.get(chr) || [], c = C.get(chr);
+      const y = d3.scaleLinear([0, sc], [off - 0.5, 0.5]).clamp(true);
+      const area = d3.area().defined(q => Number.isFinite(q.s)).x(q => x((q.a + q.b) / 2)).y0(off - 0.5).y1(q => y(q.s));
+      row.insert("path", ".hov").attr("d", area(ws)).attr("fill", "#7B3294").attr("fill-opacity", .25)
+        .attr("stroke", "#7B3294").attr("stroke-width", 1);
+      if (!c) { hov.h += "<br><i>no crossover data on this chromosome</i>"; return; }
+      const ls = parseFloat(c.lrr_start_mb), le = parseFloat(c.lrr_end_mb), io = parseFloat(c.in_out_ratio);
+      if (cold && le > ls) row.insert("rect", ".hov").attr("x", x(ls * 1e6)).attr("y", off + 1.8)
+        .attr("width", Math.max(1.5, x(le * 1e6) - x(ls * 1e6))).attr("height", 8.4).attr("fill", "url(#hatchc)");
+      const n = parseFloat(c.crossovers);
+      hov.h += (isCO ? `<br><span style="color:#7B3294">crossovers</span>: ${Number.isFinite(n) ? Math.round(n) : "–"}`
+                     : `<br><span style="color:#7B3294">crossovers</span> (${unit})`) +
+        (Number.isFinite(io) ? `; density inside the call ${io.toFixed(2)} × that outside` : "; the call lies outside the stretch where crossovers can be seen") +
+        (cold && le > ls ? `<br>crossover-cold region ${ls.toFixed(1)}–${le.toFixed(1)} Mb (${(le - ls).toFixed(1)} Mb)` : "");
+    });
+    const chip = (st, lab) => `<span class="li"><span style="display:inline-block;width:12px;height:8px;${st}"></span>${lab}</span>`;
+    host.select(".chips").node().insertAdjacentHTML("beforeend", chip("background:#7B3294;opacity:.45", "crossover density") +
+      (cold ? `<span class="li"><svg width="12" height="9" style="vertical-align:middle"><rect width="12" height="9" fill="url(#hatchc)" stroke="#94A3B8"/></svg>crossover-cold</span>` : ""));
+    host.select(".note").node().insertAdjacentHTML("beforeend", ` Purple: crossover density along the chromosome (${rec.data}),
+      smoothed as for the crossover-cold region and scaled to the genome's 99th percentile; gaps are stretches where crossovers
+      cannot be seen${cold ? "; hatched: crossover-cold region (smoothed density below a quarter of the chromosome mean, outward from the centromere)" : ""}.
+      Data: <a href="${REPO}/tree/main/data/recombination/${g}" target="_blank">data/recombination/${g}/</a> (co_windows.bed, compare_chrom.tsv).`);
+  }).catch(() => {});
 }
 
 // compass: Fig. 3b as an interactive scatter, from data/pericentromere_species_metrics.tsv
@@ -498,7 +619,7 @@ function drawCompass() {
   d3.selectAll(".cpt").classed("sel", p => p.sp === SEL);
   const key = [d3.min(ds), (d3.min(ds) + d3.max(ds)) / 2, d3.max(ds)].map(v => { const r = rs(v);
     return `<svg width="${2 * r + 2}" height="${2 * r + 2}" style="vertical-align:middle"><circle cx="${r + 1}" cy="${r + 1}" r="${r}" fill="#90a4ae"/></svg> ${v.toFixed(1)}`; }).join(" &nbsp; ");
-  host.append("div").attr("class", "note").html(`Point size shows wall contrast (Cohen's <i>d</i>, median over chromosomes): ${key}<br>x: median fraction of each chromosome inside the v2 pericentromere. y: share of each centromere interval covered by FasTAN
+  host.append("div").attr("class", "note").html(`Point size shows wall contrast (Cohen's <i>d</i>, median over chromosomes): ${key}<br>x: median fraction of each chromosome inside the pericentromere. y: share of each centromere interval covered by FasTAN
     tandem arrays ≥ 10 kb (median over chromosomes). Filled: CENH3 ChIP-seq data used to place or check the centromere;
     open: no CENH3 data (including the two approximate centromere intervals). The same numbers as Fig. 3b
     (<a href="${REPO}/blob/main/data/pericentromere_species_metrics.tsv" target="_blank">data/pericentromere_species_metrics.tsv</a>);
@@ -524,16 +645,17 @@ function setURL() {
   history.replaceState(null, "", u.toString() ? "?" + u : location.pathname);
 }
 function setView(v) {
-  VIEW = ["compass", "table"].includes(v) ? v : "tree";
+  VIEW = ["compass", "table", "method"].includes(v) ? v : "tree";
   d3.selectAll(".view-nav button").classed("active", function () { return this.id === "b-" + VIEW; });
   d3.select("#tree").style("display", VIEW === "tree" ? null : "none");
   d3.select("#legend").style("display", VIEW === "tree" ? null : "none");
   d3.select("#table").style("display", VIEW === "table" ? "block" : "none");
   d3.select("#compass").style("display", VIEW === "compass" ? "block" : "none");
+  d3.select("#method").style("display", VIEW === "method" ? "block" : "none");
   if (VIEW === "compass") drawCompass();
   untip(); setURL();
 }
-["tree", "compass", "table"].forEach(v => d3.select("#b-" + v).on("click", () => setView(v)));
+["tree", "compass", "table", "method"].forEach(v => d3.select("#b-" + v).on("click", () => setView(v)));
 addEventListener("resize", () => { if (VIEW === "compass") drawCompass(); });
 d3.select("#sbox").on("input", function () {
   const q = this.value.trim().toLowerCase();
