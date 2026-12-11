@@ -118,8 +118,8 @@ dg <- dl[feature %in% gfeat][, feature := factor(feature, levels = gfeat)]
 de <- dl[feature %in% efeat][, feature := factor(feature, levels = efeat)]
 pl <- ggplot() +
   geom_rect(data = data.table(x = 0), aes(xmin = 0, xmax = 1, ymin = 0, ymax = 1,
-                                          fill = "pericentromere (v2 call)")) +
-  scale_fill_manual(values = c(`pericentromere (v2 call)` = "#94A3B8"), name = NULL,
+                                          fill = "pericentromere call")) +
+  scale_fill_manual(values = c(`pericentromere call` = "#94A3B8"), name = NULL,
                     guide = guide_legend(order = 3, override.aes = list(alpha = 0.35))) +
   two_scale(dg, de, LW) + theme_nature(legend.position = "bottom") +
   theme(legend.box = "horizontal", legend.title = element_text(size = BODY_PT, face = "bold"),

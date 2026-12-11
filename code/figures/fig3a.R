@@ -270,7 +270,7 @@ p <- ggplot() +
   # legend row 2: shading, dots, medians, tree marks
   annotate("rect", xmin = 0, xmax = 3.5, ymin = L2 - 1.1, ymax = L2 + 1.1, fill = "#94A3B8", alpha = 0.3,
            colour = "#222222", linewidth = pt) +
-  annotate("text", x = 4.5, y = L2, label = "Pericentromere (v2 call)", size = sz(7), hjust = 0) +
+  annotate("text", x = 4.5, y = L2, label = "Pericentromere call", size = sz(7), hjust = 0) +
   annotate("point", x = 41.5, y = L2, size = 0.8, colour = "#334155") +
   annotate("text", x = 43.5, y = L2, label = "Chromosome", size = sz(7), hjust = 0) +
   annotate("segment", x = 63, xend = 63, y = L2 - 1.1, yend = L2 + 1.1, colour = "#B91C1C", linewidth = lw(1)) +

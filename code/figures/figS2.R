@@ -1,6 +1,6 @@
 # Fig. S2: crossovers against the pericentromere calls (Table S3, code/recombination/).
 #   (a) TEL->CEN profiles of crossover density, gene and TE cover (each scaled to its maximum within the genome),
-#       grey = folded v2 call (species median boundary), hatched = crossover-cold region (smoothed density below
+#       grey = folded pericentromere call (species median boundary), hatched = crossover-cold region (smoothed density below
 #       0.25 x the chromosome mean; genomes with dense data only)
 #   The per-chromosome and per-species numbers (inside/outside density, its correlation with d) are in Table S3.
 # Inputs: data/recombination/summary.tsv and <sp>/co_profile.tsv (code/recombination/recomb_profile.py,
