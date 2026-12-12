@@ -9,5 +9,6 @@ O. sativa	osativa	crossovers, rice NAM RILs	Chen et al. 2026, doi:10.1111/nph.71
 B. distachyon	bdistachyon	genetic map, Bd21 x Bd1-1 RILs	Woods et al. 2017, doi:10.1104/pp.16.01178	Bd21 v2	cM from marker intervals	3326.3	5	0.467	0.265	0.411	2.156	0.4951	0.8966	0.19
 Z. jujuba	zjujuba	crossovers re-called from F1 reads, JMS2 x Jiaocheng 5 (135 F1, both parents)	Yan et al. 2022, doi:10.3389/fpls.2022.1001850 (reads PRJNA877294)	none (reads aligned to our assembly)	crossovers	2423.1	12	0.221	0.137	0.562	1.607	0.7849	0.9962	0.02
 A. thaliana	athaliana	crossovers, Col x Ler F2	Lian et al. 2022, doi:10.1038/s41467-022-31509-8	TAIR10	crossovers	13166.0	5	0.337	0.244	0.635	3.956	0.6878	0.8546	0.49
+A. lyrata	alyrata	crossovers called from F2 genotypes, Karhumäki x Mayodan (2 families, 299 F2, ddRAD SNPs)	Hämälä et al. 2017, doi:10.1111/mec.14135 (Dryad doi:10.5061/dryad.q713h)	A. lyrata v1.0 (MN47)	cM	4004.6	8	0.559	0.472	0.705	2.709	0.4995	0.9624	0.08
 P. patens	ppatens	genetic map, 188 haploid lines, 194 markers	Kamisugi et al. 2008, doi:10.1111/j.1365-313X.2008.03637.x	marker sequences	cM from marker intervals	2795.8	22	0.302	0.301	0.996	1.254	0.573		
 M. polymorpha	mpolymorpha	population recombination rate, 104 accessions	Beaulieu et al. 2025, doi:10.1038/s41588-024-02071-4	v6.1	LD-based rate (ReLERNN)	32.6	8	0.13	0.134	1.037	1.661			

@@ -32,6 +32,8 @@ def markers(g):
         m = pd.concat([m.assign(c=m.chrom, p=m.mizuna_lo), m.assign(c=m.chrom, p=m.mizuna_hi)])
     elif g == "ppatens":
         m = m.assign(c=m.chrom, p=m.pos)
+    elif g == "alyrata":            # both F2 families' used SNPs
+        m = m.assign(c=m.chrom, p=m.mn47_pos)
     m = m.dropna(subset=["c", "p"])
     m["p"] = pd.to_numeric(m.p, errors="coerce")
     return m.dropna(subset=["p"])[["c", "p"]]
@@ -52,7 +54,7 @@ def jujube_span():
     return pd.DataFrame(rows, columns=["chrom", "start", "end", "n_markers"])
 
 
-GENOMES = sys.argv[1:] or ["taestivum", "zmays_t2t", "stuberosum_t2t", "brapa", "bdistachyon", "ppatens", "zjujuba"]
+GENOMES = sys.argv[1:] or ["taestivum", "zmays_t2t", "stuberosum_t2t", "brapa", "bdistachyon", "ppatens", "zjujuba", "alyrata"]
 for g in GENOMES:
     sizes = pd.read_csv(R / "scratch" / g / "chrom.sizes", sep="\t", header=None, names=["c", "L"], dtype={"c": str})
     if g == "zjujuba":

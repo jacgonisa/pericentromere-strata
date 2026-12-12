@@ -11,3 +11,4 @@ creinhardtii	crossovers, sequenced tetrads	Liu et al. 2018, doi:10.1038/s41559-0
 ppatens	genetic map, 188 haploid lines, 194 markers	Kamisugi et al. 2008, doi:10.1111/j.1365-313X.2008.03637.x	marker sequences	cM from marker intervals
 mpolymorpha	population recombination rate, 104 accessions	Beaulieu et al. 2025, doi:10.1038/s41588-024-02071-4	v6.1	LD-based rate (ReLERNN)
 zjujuba	crossovers re-called from F1 reads, JMS2 x Jiaocheng 5 (135 F1, both parents)	Yan et al. 2022, doi:10.3389/fpls.2022.1001850 (reads PRJNA877294)	none (reads aligned to our assembly)	crossovers
+alyrata	crossovers called from F2 genotypes, Karhumäki x Mayodan (2 families, 299 F2, ddRAD SNPs)	Hämälä et al. 2017, doi:10.1111/mec.14135 (Dryad doi:10.5061/dryad.q713h)	A. lyrata v1.0 (MN47)	cM

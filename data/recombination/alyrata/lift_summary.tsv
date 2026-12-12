@@ -1,0 +1,26 @@
+item	n
+Family1: SNPs	1520
+Family1: F2 plants (> 100 typed markers)	146
+Family1: SNP linkage group = name chromosome	1520
+Family1: placed (anchors +-5 kb)	1518
+Family1: linkage group -> scaffold	1->scaffold_1; 2->scaffold_2; 3->scaffold_3; 4->scaffold_4; 5->scaffold_5; 6->scaffold_6; 7->scaffold_7; 8->scaffold_8
+Family1: dropped, unplaced or off the group's scaffold	2
+Family1: dropped, cM > 10 from its physical neighbours	6
+Family1: dropped, disagree with the HMM path in > 15% of plants	51
+Family1: SNPs used	1461
+Family1: crossovers on our assembly	1954
+Family1: crossovers per meiosis (published map: 6.98)	6.69
+Family2: SNPs	1794
+Family2: F2 plants (> 100 typed markers)	153
+Family2: SNP linkage group = name chromosome	1794
+Family2: placed (anchors +-5 kb)	1792
+Family2: linkage group -> scaffold	1->scaffold_1; 2->scaffold_2; 3->scaffold_3; 4->scaffold_4; 5->scaffold_5; 6->scaffold_6; 7->scaffold_7; 8->scaffold_8
+Family2: dropped, unplaced or off the group's scaffold	2
+Family2: dropped, cM > 10 from its physical neighbours	10
+Family2: dropped, disagree with the HMM path in > 15% of plants	34
+Family2: SNPs used	1748
+Family2: crossovers on our assembly	2052
+Family2: crossovers per meiosis (published map: 7.00)	6.71
+crossovers (events.tsv)	4006
+meioses (2 per F2)	598
+crossovers per meiosis	6.7

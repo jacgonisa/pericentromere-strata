@@ -48,6 +48,6 @@ pa <- ggplot() +
   theme(strip.text = element_blank(), panel.spacing.y = unit(1.2, "mm"), panel.spacing.x = unit(5, "mm"),
         panel.border = element_rect(fill = NA, colour = "#222222", linewidth = pt),
         legend.key.width = unit(4, "mm"), legend.margin = margin(0, 0, 0, 0))
-HA <- 6 * ROWH + 10
+HA <- ceiling(nrow(S) / 2) * ROWH + 10
 save_panel(pa, "FigS2a", 169, HA, dir = "figures/figureS2/panels")
 cat(sprintf("FigS_recomb: %d genomes; 169 x %.0f mm\n", nrow(S), HA))

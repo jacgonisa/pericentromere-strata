@@ -1,14 +1,15 @@
 # Crossover check of the pericentromere calls
 
 Published crossover positions, genetic maps and recombination-rate maps were placed on our assemblies and compared
-with the v2 pericentromere calls (Fig. S2, Table S3, Methods S1). Results and per-genome notes are in
+with the pericentromere calls (Fig. S2, Table S3, Methods S1). Results and per-genome notes are in
 [`data/recombination/`](../../data/recombination/); the sources are listed in
 [`data/recombination/sources.tsv`](../../data/recombination/sources.tsv).
 
 ```
 recomb_prep_<genome>.py   download one study's crossovers / map, convert it, lift it -> data/recombination/<genome>/events.tsv
                           (Marchantia: rate.bed); jujube: recomb_prep_zjujuba*.{sh,py} re-call crossovers from the
-                          Yan et al. 2022 F1 reads (no lift)
+                          Yan et al. 2022 F1 reads (no lift); A. lyrata: an F2 hidden Markov model on the
+                          Hämälä et al. 2017 ddRAD genotypes (raw genotype switches double the crossover count)
 recomb_lift.py            move positions from the study's assembly onto ours: +-250 bp around each position aligned with
                           minimap2 -x sr, kept at MAPQ >= 30 over >= 80% of the flank, placed by walking the alignment
 recomb_spans.py           marker datasets: first-last marker per chromosome -> span.bed (density is computed

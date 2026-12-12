@@ -32,13 +32,14 @@ SRC = {  # genome: (label, data)
     "ppatens": ("P. patens", "188 haploid lines, 194 markers (Kamisugi 2008)"),
     "mpolymorpha": ("M. polymorpha", "LD-based rate, 104 accessions (Beaulieu 2025), v6.1 -> v7.1"),
     "zjujuba": ("Z. jujuba", "JMS2 x Jiaocheng 5 F1, crossovers re-called from reads (Yan 2022), no lift"),
+    "alyrata": ("A. lyrata", "Karhumäki x Mayodan F2, 2 families, ddRAD (Hämälä 2017), v1.0 -> MN47 long-read"),
 }
 TRACK = {"zmays_t2t": "zmays", "stuberosum_t2t": "stuberosum"}
 # genomes whose data are dense enough to place the low-recombination boundary per chromosome; the others (sparse
 # tetrads, marker maps with gaps in the calls, an LD-based rate around calls that miss the centromere) give the
 # crossover line and the inside/outside contrast only
 BOUNDARY = {"athaliana", "slycopersicum", "osativa", "taestivum", "zmays_t2t", "stuberosum_t2t", "bdistachyon",
-            "zjujuba"}
+            "zjujuba", "alyrata"}
 met = pd.read_csv(R / "data/pericentromere_species_metrics.tsv", sep="\t").set_index("species")
 rows = []
 for sp, (lab, src) in SRC.items():
